@@ -3,7 +3,6 @@
 ---
 
 
-# Aleph א
 
 **o Aleph (א) : Signe de la « clôture de toute brèche », principe d'unité qui retient l'énergie divine.**
 

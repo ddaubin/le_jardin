@@ -3,7 +3,6 @@
 ---
 
 
-# 3  Ésotérisme Kabbale & Alchimie Spirituelle
 
 **3 Ésotérisme, Kabbale & Alchimie Spirituelle**
 

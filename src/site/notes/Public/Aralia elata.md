@@ -3,7 +3,6 @@
 ---
 
 
-# Aralia elata
 
 **Aralia elata / Aralia spinosa ("Bâton du diable") : Tige épineuse, plumeau de grandes feuilles, ombelles blanches en fin d'été.**
 

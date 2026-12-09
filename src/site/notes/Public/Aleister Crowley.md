@@ -3,7 +3,6 @@
 ---
 
 
-# Aleister Crowley
 
 **Aleister Crowley / Teilhard deChardin / 2. Personnages et figures religieuses / mythologiques**
 

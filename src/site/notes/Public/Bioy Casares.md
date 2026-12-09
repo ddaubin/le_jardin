@@ -3,7 +3,6 @@
 ---
 
 
-# Bioy Casares
 
 L'Invention de Morel (Bioy Casares)
 Un fugitif échoue sur une île qu'il croit déserte, avant d'y voir apparaître des silhouettes qui répètent, en boucle parfaite, les mêmes scènes, les mêmes gestes, semaine après semaine — sans jamais le voir ni l'entendre. Il découvre finalement le secret : une machine a enregistré une semaine entière de la vie de ces personnes — sons, images, présence complète — et la rejoue perpétuellement en projection tridimensionnelle. Les silhouettes ne sont pas des fantômes, mais un enregistrement total, une semaine capturée devenue éternelle, indifférente à quiconque l'observe depuis.

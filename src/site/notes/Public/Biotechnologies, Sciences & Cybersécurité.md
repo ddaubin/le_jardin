@@ -3,7 +3,6 @@
 ---
 
 
-# Biotechnologies, Sciences & Cybersécurité
 
 **P4 & P5 : Biotechnologies, Sciences & Cybersécurité**  
 **Laurent Simons — Laboratoire de Fusion Homme-Machine (Octobre 2026)**  

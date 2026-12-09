@@ -3,7 +3,6 @@
 ---
 
 
-# Ancrage symbolique   Saussure
 
 **3. Ancrage symbolique (Signifiant / Signifié - Saussure) : Basculement dans le gyrus angulaire, l'aire de Wernicke et le cortex préfrontal. Le signifiant agit comme une étiquette de compression de l'information sensorielle.**
 

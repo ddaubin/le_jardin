@@ -3,7 +3,6 @@
 ---
 
 
-# Architectures physiques état de l'art 2026
 
 **Architectures physiques (état de l'art 2026) :**
 

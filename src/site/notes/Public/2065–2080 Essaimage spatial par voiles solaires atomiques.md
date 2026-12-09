@@ -3,7 +3,6 @@
 ---
 
 
-# 2065–2080 Essaimage spatial par voiles solaires atomiques
 
 **2065–2080 Essaimage spatial par voiles solaires atomiques**
 

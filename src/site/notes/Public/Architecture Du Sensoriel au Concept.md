@@ -3,7 +3,6 @@
 ---
 
 
-# Architecture Du Sensoriel au Concept
 
 **2.1 Architecture de la Mémoire & Du Sensoriel au Concept**
 

@@ -3,7 +3,6 @@
 ---
 
 
-# Archéologie Locale  Lattara
 
 **4.2 Archéologie Locale : Lattara (Lattes, Hérault) #Lattara #Archéologie**
 

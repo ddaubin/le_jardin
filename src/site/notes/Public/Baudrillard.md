@@ -3,7 +3,6 @@
 ---
 
 
-# Baudrillard
 
 **Baudrillard / Magritte / Adam / Ève/ Prométhée / Pandore / Zeus / Méphistophélès**
 

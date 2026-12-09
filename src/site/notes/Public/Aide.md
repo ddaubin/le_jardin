@@ -3,7 +3,6 @@
 ---
 
 
-# Aide
 
 Pour vous lancer en toute sécurité, voici comment configurer **Duplicate Cleaner Free** pour un nettoyage efficace et sans risque pour vos fichiers personnels :
 

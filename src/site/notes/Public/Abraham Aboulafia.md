@@ -3,7 +3,6 @@
 ---
 
 
-# Abraham Aboulafia
 
 Que représente la clôture chez aboulafia
 Chez Abraham Aboulafia, le terme **clôture** n'est pas un concept central comme dans certaines traditions monastiques ou juridiques, mais il peut être compris à plusieurs niveaux dans sa pensée mystique. Aboulafia développe surtout une voie d'union avec le divin par la **méditation des lettres hébraïques**, la combinaison des lettres (*tserouf*) et la transformation de la conscience. (\[Wikipédia\]\[1\])

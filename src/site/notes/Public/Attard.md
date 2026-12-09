@@ -3,7 +3,6 @@
 ---
 
 
-# Attard
 
 Le Cantique des Oiseaux, Farîd ud-Dîn 'Attâr (XIIe s.)
 Grand poème mystique persan (env. 4 700 distiques), pierre angulaire de la pensée soufie. La huppe, messagère de Salomon, rassemble des milliers d'oiseaux — métaphore des âmes — pour les mener vers Sîmorgh, oiseau mythique incarnant le Divin.

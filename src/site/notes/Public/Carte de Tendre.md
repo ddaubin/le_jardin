@@ -3,7 +3,6 @@
 ---
 
 
-# Carte de Tendre
 
 Connais tu la carte de tendre que j ai étudié a l école
 Oui, je la connais bien — c'est un classique du patrimoine scolaire français, et elle referme magnifiquement ce fil sur les architectures qu'on croit fixes et qu'on peut pourtant redessiner.

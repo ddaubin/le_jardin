@@ -3,7 +3,6 @@
 ---
 
 
-# Abraham  biblique cf de Melchisédek
 
 **Abraham – personnage biblique,contemporain de Melchisédek**
 

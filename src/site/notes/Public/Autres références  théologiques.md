@@ -3,7 +3,6 @@
 ---
 
 
-# Autres références  théologiques
 
 **Autres références religieuses ou théologiques / Christ / Platon / La République / L’Atlantide**
 

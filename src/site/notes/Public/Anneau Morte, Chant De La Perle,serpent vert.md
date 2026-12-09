@@ -3,7 +3,6 @@
 ---
 
 
-# Anneau Morte, Chant De La Perle,serpent vert
 
 Oui — et là, vous faites apparaître une **constellation symbolique beaucoup plus vaste** : le serpent de Goethe n'est plus isolé. Il entre en résonance avec le **dragon de l’anneau de la Morte** et avec le **serpent du *Chant de la Perle*** attribué à l'apôtre Thomas.
 Mais je dois d'abord vérifier un point : **« l’Anneau de la Morte »**, avec ce titre exact, ne me permet pas d'identifier avec certitude le texte ou l'œuvre auquel vous faites référence. Je préfère ne pas inventer une interprétation.

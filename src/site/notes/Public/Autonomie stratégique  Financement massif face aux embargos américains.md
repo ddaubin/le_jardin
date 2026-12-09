@@ -3,7 +3,6 @@
 ---
 
 
-# Autonomie stratégique  Financement massif face aux embargos américains
 
 **Autonomie stratégique : Financement massif face aux embargos américains et menace de contrôles à l'exportation chinois sur l'IA et les biotechnologies.**
 

@@ -3,7 +3,6 @@
 ---
 
 
-# Abiram Akyrop
 
 **Abiram Akyrop / Jubulum Akyrop / Hoben/ Sterkin / Jubella Guibs / Oterfut / Jubello Gravelot**
 

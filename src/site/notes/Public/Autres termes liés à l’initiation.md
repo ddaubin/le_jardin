@@ -3,7 +3,6 @@
 ---
 
 
-# Autres termes liés à l’initiation
 
 **Autres termes liés à l’initiationou à la lumière : / SOI / L’ÊTRE / LUMIÈRE / ESPRIT**
 

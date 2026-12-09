@@ -3,7 +3,6 @@
 ---
 
 
-# Audit Logithèque Historique 1990–2000 Sécurité
 
 **3. Audit de Logithèque Historique (Années 1990–2000) & Sécurité**  
 * **Dazzle DVD Complete :** Ancien logiciel d'authoring DVD (Dazzle Multimedia / Pinnacle) pour numériser des cassettes VHS/Hi8 via boîtier matériel, créer des menus interactifs et imprimer des jaquettes. Obsolète sous Windows 10/11 (manuels PDF parfois présents sur le CD-ROM d'origine).  

@@ -3,7 +3,6 @@
 ---
 
 
-# Anthropologie
 
 gpt
 G. Anthropologie – Sacré – Sociétés

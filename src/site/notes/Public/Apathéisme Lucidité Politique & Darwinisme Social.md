@@ -3,7 +3,6 @@
 ---
 
 
-# Apathéisme Lucidité Politique & Darwinisme Social
 
 **4. Apathéisme, Lucidité Politique & Darwinisme Social**  
 #Philo #Apathéisme #Politique #Société  

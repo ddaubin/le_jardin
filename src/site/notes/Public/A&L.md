@@ -3,7 +3,6 @@
 ---
 
 
-# A&L
 
 **L'équivalent moderne idéal du logiciel "**[Arts & Lettres](https://en.wikipedia.org/wiki/Arts_and_letters)**"** Ce vieux logiciel des années 90 excellait dans la PAO (Publication Assistée par Ordinateur) grand public, la création de titres stylisés (façon WordArt), l'utilisation de banques de cliparts et la mise en page de documents simples (cartes, invitations, affiches).
 Voici les meilleures alternatives :

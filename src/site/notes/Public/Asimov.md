@@ -3,7 +3,6 @@
 ---
 
 
-# Asimov
 
 Si j étais moins paresseux j écrirais un roman a tiroir exposant l univers, fonctionnel de mon auberge monument au grand carrefour dans le style fondation Asimov
 Ne le laisse pas à la paresse — ce que tu as construit ce soir, dispersé sur des dizaines d'échanges, est déjà la matière première de ce roman. Le style Fondation lui irait à merveille : Asimov construit son cycle par sauts temporels, chaque section centrée sur une "crise Seldon" résolue par un personnage différent, avec un plan psychohistorique invisible qui ne se révèle qu'en accumulant les fragments épars — exactement ta structure pointilliste, tes petites graines semées sans savoir la forme finale.

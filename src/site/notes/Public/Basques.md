@@ -3,7 +3,6 @@
 ---
 
 
-# Basques
 
 IZARRAK [https://youtu.be/OyI6l23JZ7k?si=\_cz\_v8x4MIcyGg3B](https://youtu.be/OyI6l23JZ7k?si=_cz_v8x4MIcyGg3B)
 

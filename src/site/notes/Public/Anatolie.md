@@ -3,7 +3,6 @@
 ---
 
 
-# Anatolie
 
 **Anatolie / Élam / Syrie / Levant / Occident(Europe occidentale) / Œuvres et textes :**
 

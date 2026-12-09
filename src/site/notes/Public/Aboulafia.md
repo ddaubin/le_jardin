@@ -3,7 +3,6 @@
 ---
 
 
-# Aboulafia
 
 Le Jardin Clos: Gan Naoûl (La Voix d'Aboulâfia) parle t il de cloture dans cet ouvrage ou en d'autre. Quel processus est symbolisé par Aboulafia quand il parle de cloture ?
 Voici une synthèse claire, fondée sur les textes d’Abraham Aboulafia et l’exégèse cabalistique, à propos du Jardin clos / Gan Na’oul et du symbole de la clôture chez lui.

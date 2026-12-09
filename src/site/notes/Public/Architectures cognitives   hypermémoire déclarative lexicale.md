@@ -3,7 +3,6 @@
 ---
 
 
-# Architectures cognitives   hypermémoire déclarative lexicale
 
 **Architectures cognitives : Opposition entre hypermémoire déclarative/lexicale (stockage linéaire rapide) et intelligence générative en arborescence (analyse structurelle, déconstruction/recomposition, forte consommation énergétique).**
 

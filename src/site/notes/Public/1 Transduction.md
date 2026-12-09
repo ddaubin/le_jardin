@@ -3,7 +3,6 @@
 ---
 
 
-# 1 Transduction
 
 **1 Transduction : Conversion de l'énergie physique/chimique en influx nerveux.**
 

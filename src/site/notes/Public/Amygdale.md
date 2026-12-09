@@ -3,7 +3,6 @@
 ---
 
 
-# Amygdale
 
 **Amygdale / amygdales (cérébrales etpalatines) / Striatum ventral / Aire tegmentale ventrale**
 

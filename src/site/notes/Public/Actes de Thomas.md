@@ -3,7 +3,6 @@
 ---
 
 
-# Actes de Thomas
 
 L'Hymne de la Perle (Actes de Thomas)
 Aussi appelé Hymne de l'Âme ou Hymne de la Robe de Gloire, ce texte gnostique (probablement IIe siècle, attribué possiblement à Bardesane d'Édesse) est inséré dans les Actes de Thomas, apocryphe chrétien racontant la mission de l'apôtre en Inde.

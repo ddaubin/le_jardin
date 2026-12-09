@@ -3,7 +3,6 @@
 ---
 
 
-# Alain Chevalier
 
 **Chevalier (Alain Chevalier) / JulesBoucher / Antoine de Saint-Exupéry / Arnaud Desjardins**
 

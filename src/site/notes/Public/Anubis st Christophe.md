@@ -3,7 +3,6 @@
 ---
 
 
-# Anubis st Christophe
 
 Claude
 Sirius Anubis st Christophe cynophale st jacques de compostelle

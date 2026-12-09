@@ -3,7 +3,6 @@
 ---
 
 
-# Alchimie
 
 **Alchimie, Rose-Croix & Franc-Maçonnerie**
 

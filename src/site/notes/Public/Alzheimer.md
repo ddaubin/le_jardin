@@ -3,7 +3,6 @@
 ---
 
 
-# Alzheimer
 
 
 le traitement par lecanemab

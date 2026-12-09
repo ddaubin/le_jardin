@@ -3,7 +3,6 @@
 ---
 
 
-# Astrologie à venir
 
 GPT
 Astrologie et crises mondiales

@@ -3,7 +3,6 @@
 ---
 
 
-# 2030–2035 Autonomie cybernétique code stéganographique récursif
 
 **2030–2035 : Autonomie cybernétique code stéganographique récursif.**
 

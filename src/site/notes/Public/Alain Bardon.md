@@ -3,7 +3,6 @@
 ---
 
 
-# Alain Bardon
 
 **Alain Bardon Tubalcain / Jubal / Hiram Abif**
 

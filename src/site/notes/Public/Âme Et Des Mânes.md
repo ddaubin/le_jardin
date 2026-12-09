@@ -3,7 +3,6 @@
 ---
 
 
-# Âme Et Des Mânes
 
 Claude
 Vocabulaire grec de l'âme et des mânes

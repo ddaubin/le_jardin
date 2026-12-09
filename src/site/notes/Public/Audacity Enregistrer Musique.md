@@ -3,7 +3,6 @@
 ---
 
 
-# Audacity Enregistrer Musique
 
 . La configuration de la carte son (À faire une seule fois)
 Une fois Audacity installé et ouvert, regardez la barre d'outils située juste au-dessus de la zone grise centrale. Vous allez y configurer 3 options de gauche à droite :

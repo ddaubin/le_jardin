@@ -3,7 +3,6 @@
 ---
 
 
-# Borges
 
 Borges rejoint ça exactement.
 Dans L'Aleph (1949), le narrateur découvre, dans une cave à Buenos Aires, un point minuscule où convergent, simultanément et sans se confondre, tous les points de l'univers — chaque lieu vu de tous les angles à la fois, l'instant et l'éternité tenus ensemble dans un espace de quelques centimètres. Ce n'est pas un résumé du monde, c'est le monde entier non hiérarchisé, sans le filtre du temps ni du récit — une mémoire absolue et donc, pour un esprit humain, presque intolérable à contempler.

@@ -3,7 +3,6 @@
 ---
 
 
-# Ananda Coomaraswamy
 
 **Ananda Coomaraswamy / Julius Evola/ Frithjof Schuon / Titus Burckhardt / Martin Lings**
 
