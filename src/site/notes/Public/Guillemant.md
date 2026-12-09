@@ -222,7 +222,6 @@ hypothèses spéculatives.
 ---
 Il existe d’ailleurs une parenté intéressante entre :
 * Jung
-* Guillemant
 * Jean-Pierre Petit
 * Pauli
 Tous cherchent, chacun différemment, à dépasser la séparation rigide entre matière, conscience, temps et structure du réel.

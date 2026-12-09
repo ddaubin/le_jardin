@@ -3,7 +3,6 @@
 ---
 
 
-# Gemini\-TheBrain
 
 Pour que ce transfert soit fluide et ne devienne pas une source de fatigue, voici une approche logique pour organiser votre cerveau virtuel :
 **1. Les 4 Piliers Majeurs (Vos Pensées "Parents" principales)**

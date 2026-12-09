@@ -30,7 +30,6 @@ Principaux pays producteurs : Vietnam, Cambodge, Indonésie, Myanmar, Laos.
 GPT
 Encens et symbolique
 user
-ENCENS
 ChatGPT
 **Encens**
 — **Matière**
