@@ -2,7 +2,9 @@
 {"dg-publish":true,"permalink":"/public/jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-
+CECI est un site d'apprentissage
+de manipulation de fichier md , import export entre multiples sources
+produisant de multiples dechets
 
  ![Image OneDrive|236](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png)
 
