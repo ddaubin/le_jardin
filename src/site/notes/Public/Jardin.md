@@ -13,12 +13,8 @@
 
 </div>
 Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
+![ARN.png\|center\|350](/img/user/md-images/ARN.png)
 
-<div align="center">
-
-<img src="md-images/ARN.png" width="350"> 
-
-</div>
 **Au seuil du Grand Carrefour, je ne pus choisir.**
 <div align="center">
 
