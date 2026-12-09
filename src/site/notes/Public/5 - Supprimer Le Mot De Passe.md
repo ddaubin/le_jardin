@@ -3,7 +3,6 @@
 ---
 
 
-# 5 \- Supprimer Le Mot De Passe
 
 Oui, puisque vous êtes connecté sur votre compte administrateur de secours, ==vous pouvez **supprimer la demande de mot de passe** de l'autre compte, mais la méthode dépend de ce que vous souhaitez faire de ce compte bloqué== :
 
@@ -111,4 +110,4 @@ Une fois que vous aurez retrouvé l'accès à votre compte d'origine, dites-moi 
 
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

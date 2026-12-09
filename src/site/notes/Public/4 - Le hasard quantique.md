@@ -3,7 +3,6 @@
 ---
 
 
-# 4 \- Le hasard quantique
 
 --: **Contrairement à un système classique dont la fragilité augmente avec sa complexité, un système statistique, plus il est grand moins il fait d’erreur.**
 -=- Vous venez de formuler, avec votre intuition d'ingénieur, **le principe physique fondamental sur lequel repose tout l'espoir de l'informatique quantique à grande échelle**.

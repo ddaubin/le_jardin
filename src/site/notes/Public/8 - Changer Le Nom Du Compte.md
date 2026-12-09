@@ -3,7 +3,6 @@
 ---
 
 
-# 8 \- Changer Le Nom Du Compte
 
 Changer le nom de l administrateur dépannage
 2 octobre 2026

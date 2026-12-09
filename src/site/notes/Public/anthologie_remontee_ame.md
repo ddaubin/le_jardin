@@ -3,7 +3,6 @@
 ---
 
 
-# anthologie\_remontee\_ame
 
 SOMMATION ET SYNTHÈSE ABSOLUE : LA REMONTÉE DE L'ÂME À TRAVERS LES STATIONS PLANÉTAIRES 
 

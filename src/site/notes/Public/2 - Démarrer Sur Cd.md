@@ -3,7 +3,6 @@
 ---
 
 
-# 2 \- Démarrer Sur Cd
 
 Pour forcer votre PC ASUS à démarrer sur un CD ou un DVD, la méthode la plus rapide consiste à ==utiliser le **Menu de démarrage (Boot Menu)** sans entrer dans les réglages complexes du BIOS==. \[[1](https://www.asus.com/be-fr/support/faq/1013017/), [2](https://rog.asus.com/be-fr/support/faq/1013017/)\]
 

@@ -3,7 +3,6 @@
 ---
 
 
-# 3 \- Creer Un Administrateur Local
 
 Supprimer avant de rentrer dans Windows
 2 octobre 2026
@@ -52,4 +51,4 @@ Rencontrez-vous un **message d'erreur** spécifique lors de la saisie de ces com
 
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

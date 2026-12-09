@@ -3,7 +3,6 @@
 ---
 
 
-# 4 \- Créer un nouveau compte
 
 Net user me dit que le mot de passe est lié au compte Windows
 2 octobre 2026
@@ -43,4 +42,4 @@ Une fois vos fichiers sauvés, vous pourrez choisir de réinitialiser proprement
 
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

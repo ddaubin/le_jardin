@@ -3,7 +3,6 @@
 ---
 
 
-# 2 \- Porte Logique et Localisation
 
 -=- J'ai du mal a me représenter 2 choses
 -=- **1 une porte logique quantique** 

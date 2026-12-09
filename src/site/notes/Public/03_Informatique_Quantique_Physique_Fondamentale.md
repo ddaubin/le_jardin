@@ -3,7 +3,6 @@
 ---
 
 
-# 03\_Informatique\_Quantique\_Physique\_Fondamentale
 
 **Informatique Quantique et Physique Fondamentale**  
    

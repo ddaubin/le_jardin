@@ -3,7 +3,6 @@
 ---
 
 
-# Algis Budrys\- Abellio
 
 Claude
 La Guerre est finie abellio (Algis Budrys, 1957)

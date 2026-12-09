@@ -3,7 +3,6 @@
 ---
 
 
-# 07\_Biblio\-Dico
 
 **07\_Biblio-Dico**
 

@@ -3,7 +3,6 @@
 ---
 
 
-# \$03\-Le Jardin
 
 **:{🌱:(style="font-family:Segoe UI Emoji, sans-serif"):}: Le jardin de l’auberge**
 Dehors, derrière la maison,

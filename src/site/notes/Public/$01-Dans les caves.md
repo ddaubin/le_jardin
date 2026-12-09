@@ -3,7 +3,6 @@
 ---
 
 
-# \$01\-Dans les caves
 
 [TheBrain](https://bra.in/2qee2y)
 

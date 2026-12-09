@@ -3,7 +3,6 @@
 ---
 
 
-# 02\_Metaphysique
 
 # Métaphysique : Le Diélectrique d'Atoum, Maât et l'Hymne de la Perle
 

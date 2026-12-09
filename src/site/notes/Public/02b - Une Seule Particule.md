@@ -3,7 +3,6 @@
 ---
 
 
-# 02b \- Une Seule Particule
 
 -=- **Le flash de micro-ondes modifie une seule particule et pas les voisines ?**
 -=- C’est une question absolument cruciale, et vous touchez du doigt l’un des plus grands défis de l’ingénierie quantique. La réponse est **oui, le flash cible une seule particule (ou un seul qubit)**, mais pour y parvenir, les ingénieurs d’IBM et d'ailleurs doivent ruser.

@@ -3,7 +3,6 @@
 ---
 
 
-# Aix\-la\-Chapelle
 
 **Aix-la-Chapelle / Biarritz / Arcangues/ Saturne / La Voie Lactée / La Lune / Le Cimetière d’Arcangues**
 

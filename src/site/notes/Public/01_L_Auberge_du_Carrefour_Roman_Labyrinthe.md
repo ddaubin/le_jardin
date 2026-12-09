@@ -3,7 +3,6 @@
 ---
 
 
-# 01\_L\_Auberge\_du\_Carrefour\_Roman\_Labyrinthe
 
 Mes lamelles d'or<br>
 **Arbres identifiés au jardin** 

@@ -3,7 +3,6 @@
 ---
 
 
-# 1 \- Ordinateur Quantique Ibm
 
 -=- Dans ma jeunesse j’ai construit des processeurs que j’ai programmé en langage machine et assembleur. Je viens de lire un compte rendu sur les progrès d’IBM en informatique quantique. Comment programme-t-on un ordinateur quantique.
 -=- Votre expérience avec le langage machine, les registres et l'assembleur classique vous donne d'ailleurs d'excellentes fondations pour comprendre cette transition.

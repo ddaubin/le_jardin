@@ -3,7 +3,6 @@
 ---
 
 
-# 3 \- Usage Pratique
 
 --: **Je suppose qu’il n y a pas encore d'usages pratiques ?**
 -=- C'est une excellente conclusion, et votre intuition est très juste. À l'heure actuelle, il n'y a pas encore d'usages pratiques au sens commercial ou industriel direct. Si vous dirigez une banque ou une usine de logistique, vous ne pouvez pas remplacer vos serveurs par un ordinateur quantique pour économiser de l'argent ou du temps aujourd'hui. 

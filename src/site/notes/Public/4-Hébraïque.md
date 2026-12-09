@@ -3,7 +3,6 @@
 ---
 
 
-# 4\-Hébraïque
 
 **4-Hébraïque**
 

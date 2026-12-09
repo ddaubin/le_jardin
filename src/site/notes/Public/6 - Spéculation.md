@@ -3,7 +3,6 @@
 ---
 
 
-# 6 \- Spéculation
 
 **6 - Spéculation**
 

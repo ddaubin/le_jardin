@@ -3,7 +3,6 @@
 ---
 
 
-# 1\-Egypte
 
 **1-Egypte**
 

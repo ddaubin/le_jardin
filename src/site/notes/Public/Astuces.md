@@ -4,7 +4,6 @@
 
 
 
-**Astuces**
 
 ---
 **Parents :** [[Public/08_Divers\|08_Divers]]

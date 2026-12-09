@@ -3,7 +3,6 @@
 ---
 
 
-# 9 \- Supprimer mail associé au compte
 
 Supprimer mail associé a mon compte
 23:01
@@ -190,4 +189,4 @@ Redémarrez votre ordinateur après ces manipulations : le logiciel aura enfin t
 
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

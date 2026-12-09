@@ -3,7 +3,6 @@
 ---
 
 
-# 2045–2055   Maternités moléculaires auto\-assemblage 3D
 
 **o 2045–2055 : Maternités moléculaires et auto-assemblage 3D.**
 

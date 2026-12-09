@@ -3,7 +3,6 @@
 ---
 
 
-# 04\_Conscience\_Automate\_Catharsis
 
 # La Conscience, l'Automate et la Catharsis
 

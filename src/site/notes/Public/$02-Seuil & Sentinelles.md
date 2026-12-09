@@ -3,7 +3,6 @@
 ---
 
 
-# \$02\-Seuil & Sentinelles
 
 **Le Seuil des Cynocéphales et de Sirius Sentinelles de l'Auberge Orphique**  
 #RomanBrain #Symbolisme #Orphisme  

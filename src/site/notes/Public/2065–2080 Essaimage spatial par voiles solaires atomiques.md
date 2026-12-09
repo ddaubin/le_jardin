@@ -4,7 +4,6 @@
 
 
 
-**2065–2080 Essaimage spatial par voiles solaires atomiques**
 
 ---
 **Parents :** [[Public/Fictions\|Fictions]]

@@ -3,7 +3,6 @@
 ---
 
 
-# \$05\-Mémoire
 
 Palais de mémoire IA
 

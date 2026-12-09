@@ -3,7 +3,6 @@
 ---
 
 
-# 7 \- Transfert d'un compte sur l'autre
 
 N a pas fonctionné
 2 octobre 2026
@@ -122,4 +121,4 @@ Une fois le transfert terminé, voulez-vous que l'on vérifie ensemble comment *
 
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

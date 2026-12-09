@@ -3,7 +3,6 @@
 ---
 
 
-# 10\_Actu\-Politique
 
 **10\_Actu-Politique**
 

@@ -3,7 +3,6 @@
 ---
 
 
-# 4 Subversion du Code \- Tantrisme Tibétain vs Kabbale d'Aboulafia
 
 **P2 4. Subversion du Code : Tantrisme Tibétain vs Kabbale d'Aboulafia**  
 * **Abraham Aboulafia (Tserouf) :** Piratage du code source par permutation accélérée des lettres hébraïques jusqu'à la surchauffe et au crash du mental.  

@@ -3,7 +3,6 @@
 ---
 
 
-# 1 \- Supprimer Mot De Passe
 
 Pour enlever le mot de passe sur **Windows 10 ou Windows 11**, la méthode dépend du type de compte que vous utilisez (un compte local ou un compte Microsoft connecté à Internet). \[[1](https://www.reddit.com/r/LegionGo/comments/1qtmt3t/how_to_remove_password_windows_11_im_the_only_one/?tl=fr)\]
 Voici les solutions pas à pas pour supprimer la demande de mot de passe au démarrage :
@@ -95,4 +94,4 @@ Une fois dans Windows, il est fortement conseillé de refaire la manipulation in
 Rencontrez-vous un **message d'erreur** spécifique lors de la saisie de ces commandes, ou préférez-vous une méthode de **réinitialisation totale d'usine** si vous n'avez pas de données importantes à garder ?
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

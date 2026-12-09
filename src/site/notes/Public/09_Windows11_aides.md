@@ -3,7 +3,6 @@
 ---
 
 
-# 09\_Windows11\_aides
 
 **Administration Windows 11, Stockage et Boîte à Outils Logicielle**  
 

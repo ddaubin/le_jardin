@@ -3,7 +3,6 @@
 ---
 
 
-# 6 \- Super Administrateur
 
 Refus le fournisseur etc
 2 octobre 2026
@@ -51,4 +50,4 @@ Dites-moi si la commande `control userpasswords2` a fonctionné pour **effacer l
 
 
 ---
-**Parents :** [[Public/Ordi Dépannage\|Ordi Dépannage]]
+**Parents :** [[Ordi Dépannage]]

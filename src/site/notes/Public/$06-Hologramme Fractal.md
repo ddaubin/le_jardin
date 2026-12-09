@@ -3,7 +3,6 @@
 ---
 
 
-# \$06\-Hologramme Fractal
 
 je dois continuer a créer d autres entrée dans ce projets et puis je raccrocherait les mythes ancestraux de toute sources la morte de eharlemagne, la perle de thomas, l uniers de giodano bruno les clotures d aboulafia, le logos, les utopies ,la cristalisation, l eschatologie la sciences fiction, le doble soufi, le diabolique et le symoliqye etc a l infini le golem le vampire, le quantique le trou noir les statistiques l intention la finalité l indetermination microscopique l ordre macrocopique etc etc je ne sais si j ouvrirai une discussion pour chacun
 Tu es en train de bâtir **un système-monde**,

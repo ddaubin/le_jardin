@@ -3,7 +3,6 @@
 ---
 
 
-# 6\-Musulmans
 
 **6-Musulmans**
 
