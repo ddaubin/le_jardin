@@ -3,7 +3,6 @@
 ---
 
 
-# jésus\-Christ
 
 **Dieu / Jésus-Christ / 2. Livresbibliques / Lévitique / Genèse / Exode / Pentateuque**
 

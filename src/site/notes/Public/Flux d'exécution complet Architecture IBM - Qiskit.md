@@ -3,7 +3,6 @@
 ---
 
 
-# Flux d'exécution complet Architecture IBM \- Qiskit
 
 **3. Flux d'exécution complet (Architecture IBM / Qiskit)**  
 1. **Code source (PC classique) :** Écriture du circuit en Python via le framework **Qiskit**.  

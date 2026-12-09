@@ -3,7 +3,6 @@
 ---
 
 
-# Géopolitique  Moyen\-Orient Nov 2026
 
 **P2 (Suite) : Géopolitique — Moyen-Orient & États-Unis (Octobre–Novembre 2026)** `#Géopolitique`  
 **1. Escalade Militaire au Yémen (Coalition Saoudienne vs Houthis)**  

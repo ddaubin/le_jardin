@@ -4,7 +4,6 @@
 
 
 
-**BLOB** 
 **[https://fr.m.wikipedia.org/wiki/Physarum\_polycephalum](https://fr.m.wikipedia.org/wiki/Physarum_polycephalum)**
 
 ---

@@ -3,7 +3,6 @@
 ---
 
 
-# Bulwer\-Lytton
 
 La Race à venir (Bulwer-Lytton, 1870)
 Un explorateur découvre, dans les profondeurs de la Terre, une race matriarcale — les Vril-ya — retirée sous terre depuis des temps antédiluviens pour échapper à un déluge. Ayant abandonné le monde de surface, ils ont perfectionné en isolement leur sagesse jusqu'à un état de civilisation supérieur : sans guerre, sans crime, sans cupidité — mais aussi sans art véritable, sans passion, dans une paix presque mortifère. Leur pouvoir tient au Vril, une énergie vitale maîtrisée qu'ils peuvent canaliser pour voler, tuer à distance, détruire des villes entières — une force à côté de laquelle, dit-on, la bombe nucléaire ne serait "qu'un pétard de carnaval". Le narrateur, terrifié, comprend que cette race, un jour, remontera à la surface — et nous exterminera, ou nous absorbera, sans que nous ayons la moindre chance.

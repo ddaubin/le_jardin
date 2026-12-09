@@ -4,7 +4,6 @@
 
 
 
-**Le Lac de Mémoire Mnémosyne**
 
 ---
 **Parents :** [[Public/2-Grec\|2-Grec]]

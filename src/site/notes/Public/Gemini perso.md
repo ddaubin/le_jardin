@@ -4,7 +4,6 @@
 
 
 
-**Gemini perso**
 [utiliser Cerebro l ia de the brain](https://share.google/aimode/FquKBnXuRWvRuK9Fb)
 
 

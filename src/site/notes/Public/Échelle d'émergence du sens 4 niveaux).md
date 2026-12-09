@@ -3,7 +3,6 @@
 ---
 
 
-# Échelle d'émergence du sens 4 niveaux\)
 
 **Échelle d'émergence du sens 4 niveaux)**
 

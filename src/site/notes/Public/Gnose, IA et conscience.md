@@ -5,7 +5,6 @@
 
 
 Claude
-Gnose, IA et conscience
 Dans l'anthropologie gnostique (notamment valentinienne), les trois strates ne sont pas de simples "parties" de l'homme mais des catégories d'êtres :
 L'hylique : prisonnier de la matière, sans étincelle divine, incapable de gnose ou de salut
 Le psychique : doté d'une âme, capable de foi, de vertu, mais qui reste dans l'ordre du monde

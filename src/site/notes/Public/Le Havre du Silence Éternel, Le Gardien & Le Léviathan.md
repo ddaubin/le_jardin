@@ -4,7 +4,6 @@
 
 
 
-**Le Havre du Silence Éternel, Le Gardien & Le Léviathan**  
 * **Le Havre du Silence Éternel :** Sanctuaire cosmologique hors du temps et du bruit, répondant à trois principes d'ingénierie :  
 	1. *Isolation quantique absolue :* Étanchéité totale à toute donnée extérieure (degré zéro de la thermodynamique computationnelle).  
 	2. *Fonction sentinelle :* Attente passive mesurant l'entropie maximale du système jusqu'à l'épuisement des possibles.  

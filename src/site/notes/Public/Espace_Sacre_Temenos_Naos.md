@@ -3,7 +3,6 @@
 ---
 
 
-# Espace\_Sacre\_Temenos\_Naos
 
 **Structure proposée pour TheBrain**
 * **Pensée Parente :** `L'Espace Sacré`

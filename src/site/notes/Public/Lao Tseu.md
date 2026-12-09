@@ -4,7 +4,6 @@
 
 
 
-**Lao Tseu**
 
 ---
 **Parents :** [[Public/AA - Bibliotheque  Livres\|AA - Bibliotheque  Livres]]

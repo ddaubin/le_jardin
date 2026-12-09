@@ -3,7 +3,6 @@
 ---
 
 
-# Bio\_Philo
 
 **P1 : Biographie & Parcours Technique**  
 #Bio #Électronique #Mémoire  

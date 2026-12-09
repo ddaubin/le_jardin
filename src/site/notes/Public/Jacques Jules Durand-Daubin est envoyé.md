@@ -3,7 +3,6 @@
 ---
 
 
-# Jacques Jules Durand\-Daubin est envoyé
 
 **Jacques Jules Durand-Daubin est envoyé**
 

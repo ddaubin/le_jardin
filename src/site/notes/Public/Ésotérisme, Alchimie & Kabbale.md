@@ -4,7 +4,6 @@
 
 
 
-**Ésotérisme, Alchimie & Kabbale**  
 **L'Épuration de l'Âme (« Embartadissement » & Densification)**  
 * **Concept central :** Pessimisme cosmologique et dualisme anthropologique. L'étincelle spirituelle est capturée dans la matière dense à la suite d'une faute ou d'une tragédie cosmique (« race mixte » ou métissage impur) et doit être filtrée pour retrouver sa patrie céleste.  
 * **L'Orphisme et le *Sôma-Sèma* :** Dionysos démembré et mangé par les Titans foudroyés par Zeus ; l'humanité naît de leurs cendres, mêlant une part titanique (le corps-tombeau, *Sôma / Sèma*) et une étincelle divine dionysiaque.  

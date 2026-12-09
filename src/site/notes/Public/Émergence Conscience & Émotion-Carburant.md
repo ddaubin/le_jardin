@@ -3,7 +3,6 @@
 ---
 
 
-# Émergence Conscience & Émotion\-Carburant
 
 **Émergence Conscience & Émotion-Carburant**
 

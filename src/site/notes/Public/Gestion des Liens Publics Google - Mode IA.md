@@ -3,7 +3,6 @@
 ---
 
 
-# Gestion des Liens Publics Google \- Mode IA
 
 **1. Gestion des Liens Publics Google / Mode IA & Automatisation**  
 *Tags : `#Tech` `#IA` `#Automatisation` `#Python` `#Windows`*  
@@ -61,4 +60,4 @@ import requests
 
 
 ---
-**Parents :** [[Public/09_Windows11_aides\|09_Windows11_aides]]
+**Parents :** [[09_Windows11_aides]]

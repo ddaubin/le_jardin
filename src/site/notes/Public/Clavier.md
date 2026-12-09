@@ -4,7 +4,6 @@
 
 
 
-CLAVIER
 WW CT M session web<br>WW L changer de session tout fermer
 WW G jeux
 WW T barre de tache

@@ -4,7 +4,6 @@
 
 
 
-Chihiro et le garçon et le héron
 Je viens de revisionner le voyage de chihiro et le garçon et le héron. Ce sont des chefs d œuvre par le scénario et l esthétique.
 Oui. Et les deux films ont quelque chose d’assez rare : **ils ne sont pas seulement beaux, leur beauté fait partie de la pensée du scénario**.
 Dans *Le Voyage de Chihiro*, tout semble d’abord appartenir au conte — les parents transformés en porcs, les esprits, le Sans-Visage, les bains — mais derrière cette profusion se trouve une construction extraordinairement précise. Chihiro traverse un monde où **les choses ont une âme, un prix, une mémoire et un nom**. Elle grandit sans qu'on lui fasse subir le schéma classique du « héros qui devient puissant ». Elle devient plutôt capable de voir.

@@ -176,7 +176,6 @@ On peut maintenant voir une progression :
 → fournit une métaphysique de la lumière et des mondes intermédiaires.
 **Ibn 'Arabî**
 → développe une métaphysique de l'Imaginal et de la manifestation.
-**Corbin**
 → met ces traditions en dialogue et construit la notion moderne de **mundus imaginalis**.
 Et c'est ici que Simnânî devient particulièrement intéressant par rapport à notre conversation précédente.
 Tu avais parlé de la possibilité de **« déplacer son centre de gravité dans le cœur de la cellule »**, plutôt que de vouloir assurer l'immortalité du pseudopode.

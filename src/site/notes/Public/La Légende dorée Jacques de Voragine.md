@@ -4,7 +4,6 @@
 
 
 
-**La Légende dorée Jacques de Voragine**
 
 ---
 **Parents :** [[Public/13_Orphelins\|13_Orphelins]]

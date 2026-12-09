@@ -3,7 +3,6 @@
 ---
 
 
-# Informatique\_Windows11\_TheBrain
 
 **P6 : Informatique, Système & Outils (Extrait 5)**  
 #Tech #Windows11 #Outils #TheBrain  

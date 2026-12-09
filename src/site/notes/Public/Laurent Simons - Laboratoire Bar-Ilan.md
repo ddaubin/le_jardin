@@ -3,7 +3,6 @@
 ---
 
 
-# Laurent Simons \- Laboratoire Bar\-Ilan
 
 *Tags : #Science #Biotechnologie #Prodiges*
 Prodige belge de 16 ans (Ostende), surnommé l'Einstein de Belgique.

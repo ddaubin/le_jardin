@@ -4,7 +4,6 @@
 
 
 
-**Le Double Disque Dur Copie d'efférence & Neurones miroirs** 
 
 ---
 **Parents :** [[Public/13_Orphelins\|13_Orphelins]]

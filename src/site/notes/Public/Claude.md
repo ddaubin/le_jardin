@@ -4,7 +4,6 @@
 
 
 
-Claude
 Anthropic :
 Le contexte brut (le contenu exact des conversations) n'est pas automatiquement partagé entre les conversations d'un même projet, sauf ce que vous ajoutez explicitement à la base de connaissances du projet.
 à l'échelle du projet : chaque projet maintient sa propre historique de conversation et son propre contexte, et toutes les conversations dans un projet contribuent à la compréhension de ce projet. Claude analyse périodiquement les conversations de chaque projet et met à jour la mémoire du projet — mais c'est une synthèse de patterns et préférences, pas le texte intégral.

@@ -3,7 +3,6 @@
 ---
 
 
-# Jalâl ad\-Dîn Rûmî
 
 **Jalâl ad-Dîn Rûmî / Shams ad-DînTabrîzî (Shams de Tabriz) / Sultan Walad / Husam al-Dîn Chalabi**
 

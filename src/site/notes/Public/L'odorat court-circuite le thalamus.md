@@ -3,7 +3,6 @@
 ---
 
 
-# L'odorat court\-circuite le thalamus
 
 **Clé sensorielle : L'odorat ("madeleine de Proust") court-circuite le thalamus et se connecte directement au système limbique (amygdale + hippocampe). Les traditions orales multiplient les canaux (chant, geste, goût amer, encens).**
 

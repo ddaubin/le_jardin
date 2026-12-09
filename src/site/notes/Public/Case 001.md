@@ -4,7 +4,6 @@
 
 
 
-**Case 001**
 ![](/img/user/md-images/160dfb5a-1654-5620-a87a-83ee74c9faa0.png)
 
 ---

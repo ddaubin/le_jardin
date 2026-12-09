@@ -3,7 +3,6 @@
 ---
 
 
-# BB \- Dico
 
 [Portail lexical](https://www.portail-lexical.fr/lexique?letter=A&index=0)
 [Centre National de Ressources Textuelles et Lexicales](https://www.cnrtl.fr/)

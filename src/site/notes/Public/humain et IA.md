@@ -4,7 +4,6 @@
 
 
 
-**humain et IA**
 
 ---
 **Parents :** [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]], [[Public/IA\|IA]]

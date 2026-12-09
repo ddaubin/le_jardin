@@ -3,7 +3,6 @@
 ---
 
 
-# Informatique\_TheBrain15
 
 **P6 : Informatique, Système & Outils (Lot 4 - TheBrain 15 & Migration Windows 11)**  
 #Tech #TheBrain15 #Windows11 #Cloud #Outils  
