@@ -9,7 +9,7 @@ produisant de multiples dechets
  ![Image OneDrive|236](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png)
 
 Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
- [![195](md-images/ccc8a557-9249-463b-8b7b-8aae10f890df.png)](https://1drv.ms/i/c/8ab82dbd7532587a/IQCTrOHbmgEqTq36B5OqQe9xARJREYFWd5DADobpOSx0vUU?e=uNAUlI)
+ [![195](md-images/ccc8a557-9249-463b-8b7b-8aae10f890df.png)]
 Au seuil du Grand Carrefour, je ne pus choisir.<br>
 J'ai posé ma tente. <br>
 Sur un tronc abattu deux souvenirs contemplaient l'horizon.<br>
