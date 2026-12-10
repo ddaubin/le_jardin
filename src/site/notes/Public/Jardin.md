@@ -20,9 +20,9 @@ Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit �
  
  Je traie la substantifique moelle.
  ![traire.png\|350](/img/user/md-images/traire.png)
-(frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatillaà
+<p align="justify">(frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatillaà
 Oui je traie comme un assoiffé au puit de la samaritaine.
-Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.
+Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.</p>
 ![samaritaine.png\|350](/img/user/md-images/samaritaine.png)
 <p align="justify">
 Une chromolithographie ancienne, au style académique du XIXe siècle, représentant la Samaritaine au puits (Jean 4) : le Christ auréolé, assis sur la margelle, bâton de pèlerin à la main, le bras levé en train de parler ; la femme debout face à lui, sa cruche posée sur le puits, dans un paysage de collines et de cyprès au coucher du soleil.
@@ -38,4 +38,16 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
 
 ---
-**Enfants :** [[Public/02_Metaphysique\|02_Metaphysique]], [[Prive/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]], [[Public/09_Windows11_aides\|09_Windows11_aides]], [[Public/12_Trier\|12_Trier]], [[Public/10_Actu-Politique\|10_Actu-Politique]], [[Public/11_Art\|11_Art]], [[Public/07_Biblio-Dico\|07_Biblio-Dico]], [[Public/01_L_Auberge_du_Carrefour_Roman_Labyrinthe\|01_L_Auberge_du_Carrefour_Roman_Labyrinthe]], [[Public/08_Divers\|08_Divers]], [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]], [[Public/13_Orphelins\|13_Orphelins]], [[Public/03_Informatique_Quantique_Physique_Fondamentale\|03_Informatique_Quantique_Physique_Fondamentale]]
+**Enfants :** 
+[[Public/01_L_Auberge_du_Carrefour_Roman_Labyrinthe\|01_L_Auberge_du_Carrefour_Roman_Labyrinthe]], 
+[[Public/02_Metaphysique\|02_Metaphysique]], 
+[[Public/03_Physique et Informatique_Quantique\|03_Physique et Informatique_Quantique]], 
+[[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]], 
+[[Prive/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]], 
+[[Public/07_Biblio-Dico\|07_Biblio-Dico]], 
+[[Public/08_Divers\|08_Divers]], 
+[[Public/09_Windows11_aides\|09_Windows11_aides]], 
+[[Public/10_Actu-Politique\|10_Actu-Politique]], 
+[[Public/11_Art\|11_Art]], 
+[[Public/12_Trier\|12_Trier]], 
+[[Public/13_Orphelins\|13_Orphelins]], 
