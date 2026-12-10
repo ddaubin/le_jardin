@@ -2,7 +2,8 @@
 {"dg-publish":true,"permalink":"/public/03-informatique-quantique-physique-fondamentale/","dg-note-properties":{}}
 ---
 
-**Informatique Quantique et Physique Fondamentale**  
+Vers l'ordinateur quantique ?
+Support des futures IA ?
    
 
 
