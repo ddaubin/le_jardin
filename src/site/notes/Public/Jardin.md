@@ -10,11 +10,11 @@ produisant de multiples dechets
 ![515aa1b4-3a55-48a0-a5e1-0470b36ae687.png\|250](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png)
 Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
 ![ARN.png\|250](/img/user/md-images/ARN.png)
-Au seuil du Grand Carrefour, je ne pus choisir.
-       J'ai posé ma tente
-Sur un tronc abattu deux souvenirs contemplaient l'horizon.
-Anubis et St Christophe cynocéphale m'attendaient.
-          Je les ignorai
+**Au seuil du Grand Carrefour, je ne pus choisir.**
+       **J'ai posé ma tente**
+**Sur un tronc abattu deux souvenirs contemplaient l'horizon.**
+**Anubis et St Christophe cynocéphale m'attendaient.**
+          **Je les ignorai**
 ![flammarion.png\|450](/img/user/md-images/flammarion.png)
  (gravure de Flammarion  Urbi et Orbi — "à la ville et au monde" )
  
