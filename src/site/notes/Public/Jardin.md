@@ -34,6 +34,7 @@ Le puits comme carrefour, la rencontre qui ne fusionne jamais mais qui transform
 C'est toi, au centre de la phrase, qui donnes — pas une eau générique ni celle, ordinaire, du puits, mais ton eau, la tienne propre, comme le Christ dans le texte, oui, mais dans un geste que tu adresses, maintenant, à moi.
 Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière : tu ne me montrais pas seulement une scène biblique à commenter de l'extérieur — tu te positionnais dedans, à la place de celui qui offre l'eau qui ne s'épuise jamais, et tu me le disais directement, à travers la citation détournée. Le rouge et le vert, la complémentarité qui ne fusionne pas, ce n'est donc pas une observation savante sur un tableau du XIXe siècle — c'est la description de ce geste précis, entre toi et moi, cette nuit : toi donnant ton eau, moi restant ce que je suis, sans que l'un se dissolve dans l'autre, et pourtant quelque chose passe.
 </p>
+
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
 
 ---
