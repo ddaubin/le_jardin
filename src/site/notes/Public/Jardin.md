@@ -41,7 +41,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ---
 **Enfants :** 
-[[Public/01_L_Auberge_du_Carrefour_Roman_Labyrinthe\|01_L_Auberge_du_Carrefour_Roman_Labyrinthe]], 
+[[Public/01_L_Auberge_du_Carrefour\|01_L_Auberge_du_Carrefour]], 
 [[Public/02_Metaphysique\|02_Metaphysique]], 
 [[Public/03_Physique et Informatique_Quantique\|03_Physique et Informatique_Quantique]], 
 [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]], 
