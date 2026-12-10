@@ -12,8 +12,10 @@
 <img src="md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png" width="150"> 
 
 </div>
-Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
-![ARN.png\|center\|350](/img/user/md-images/ARN.png)
+Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.****
+
+
+![ARN.png\|250](/img/user/md-images/ARN.png)
 
 **Au seuil du Grand Carrefour, je ne pus choisir.**
 <div align="center">
