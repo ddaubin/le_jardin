@@ -41,9 +41,9 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ---
 **Enfants :** 
-[[Public/01_L_Auberge_du_Carrefour\|01_L_Auberge_du_Carrefour]], 
-[[Public/02_Metaphysique\|02_Metaphysique]], 
-[[Public/03_Physique et Informatique_Quantique\|03_Physique et Informatique_Quantique]], 
+[[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]], 
+[[Public/02 Metaphysique/02_Metaphysique\|02_Metaphysique]], 
+[[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]], 
 [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]], 
 [[Prive/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]], 
 [[Public/07_Biblio-Dico\|07_Biblio-Dico]], 
@@ -51,5 +51,5 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 [[Public/09_Windows11_aides\|09_Windows11_aides]], 
 [[Public/10_Actu-Politique\|10_Actu-Politique]], 
 [[Public/11_Art\|11_Art]], 
-[[Public/12_Trier\|12_Trier]], 
-[[Public/13_Orphelins\|13_Orphelins]], 
+[[Public/12 Vrac/12_Trier\|12_Trier]], 
+[[Public/12 Vrac/13_Orphelins\|13_Orphelins]], 
