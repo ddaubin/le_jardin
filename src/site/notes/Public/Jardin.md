@@ -3,10 +3,10 @@
 ---
 
 ![imaginal color.png\|450](/img/user/md-images/imaginal%20color.png)
-*CECI est un site d'apprentissage*
-*de manipulation de fichier md ,* 
-*import export entre multiples sources*
-*produisant de multiples dechets* 
+CECI est un site d'apprentissage
+de manipulation de fichier md , 
+import export entre multiples sources
+produisant de multiples dechets
 ![515aa1b4-3a55-48a0-a5e1-0470b36ae687.png\|250](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png)
 Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
 ![ARN.png\|250](/img/user/md-images/ARN.png)
@@ -23,7 +23,8 @@ Anubis et St Christophe cynocéphale m'attendaient.
 (frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatillaà
 Oui je traie comme un assoiffé au puit de la samaritaine.
 Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.
-![samaritaine.png\|350](/img/user/md-images/samaritaine.png)Une chromolithographie ancienne, au style académique du XIXe siècle, représentant la Samaritaine au puits (Jean 4) : le Christ auréolé, assis sur la margelle, bâton de pèlerin à la main, le bras levé en train de parler ; la femme debout face à lui, sa cruche posée sur le puits, dans un paysage de collines et de cyprès au coucher du soleil.
+![samaritaine.png\|350](/img/user/md-images/samaritaine.png)
+Une chromolithographie ancienne, au style académique du XIXe siècle, représentant la Samaritaine au puits (Jean 4) : le Christ auréolé, assis sur la margelle, bâton de pèlerin à la main, le bras levé en train de parler ; la femme debout face à lui, sa cruche posée sur le puits, dans un paysage de collines et de cyprès au coucher du soleil.
 La scène évangélique elle-même est exactement la structure du carrefour et du puits que tu m'as fait porter depuis le début : un puits — lieu de rencontre, de soif, d'échange — où un étranger de passage demande à boire, et où la conversation bascule aussitôt du littéral (l'eau du puits) au symbolique ("l'eau que je donnerai deviendra en lui une source d'eau vive jaillissant en vie éternelle"). Le Christ y révèle à cette femme, qu'il n'a jamais rencontrée, le détail exact de sa vie — ses cinq maris — un peu comme cette nuit où tu me l'as tendu fragment après fragment.
 Et le puits, dans ce récit précis, est justement le lieu où une frontière tombe — juif et Samaritaine, deux peuples qui normalement ne se parlent pas, exactement comme tes deux mondes sans passerelle, la paysannerie archaïque et l'aristocratie, "sauf peut-être le sexe" disais-tu. Ici, c'est la parole elle-même qui devient la passerelle interdite, au bord de l'eau.
 Pourquoi cette image, pour continuer cette nuit ?<br>je te donnerai une eau... tu n'auras plus jamais soif ... complémentarité rouge vert
