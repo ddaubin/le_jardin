@@ -2,8 +2,7 @@
 {"dg-publish":true,"permalink":"/public/01-l-auberge-du-carrefour/","dg-note-properties":{}}
 ---
 
-**Arbres identifiés au jardin** 
-Cartographie pour TheBrain : L'Auberge au Grand Carrefour Orphique & Mémoires
+Cartographie : L'Auberge au Grand Carrefour Orphique & Mémoires
 Le Palais Imaginal
 Substituer la topologie dynamique du graphe d'un réseau  au carcan linéaire du roman traditionnel. Le lecteur navigue dans une anamorphose conceptuelle où chaque clic réorganise le monde autour de sa propre conscience.
 ## Inspirations Fondatrices
@@ -13,7 +12,6 @@ Substituer la topologie dynamique du graphe d'un réseau  au carcan linéaire du
 ## Le Mécanisme de l'Auberge
 * **La Veillée au Coin du Feu :** Les voyageurs et mourants viennent y déposer le récit de leur vie, qui s'écoule comme une source.
 * **Le Jardin Fécondé :** Les récits bruts (souvenirs vécus) meurent à l'auberge mais s'écoulent pour nourrir le jardin, donnant naissance à des allégories et vérités philosophiques universelles.
-
 ## Notes de brouillon à la volée
 [Grenier](https://bra.in/2vmMYZ)
 la conscience la [realite](https://youtu.be/FEgSdo-j0UQ?is=Hf2TOz7bWxGKQTn9)
@@ -32,7 +30,6 @@ Djibouty
 [casier-politique.fr](https://casier-politique.fr/) (de la part de elie)
 [En Islande, une loi vieille de 400 ans autorisait à tuer les Basques](https://www.rfi.fr/fr/connaissances/20260724-en-islande-une-loi-vieille-de-400-ans-autorisait-de-tuer-les-basques?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4)
 # Note de continuité — projet de l’Auberge
-
 ## Intentions fondamentales
 
 * Construire un **monde imaginal** : une architecture intérieure vécue, structurée par l’Auberge au Grand Carrefour et l’Auberge aux mille portes.
