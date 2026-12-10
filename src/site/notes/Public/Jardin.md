@@ -7,7 +7,9 @@
 *de manipulation de fichier md ,* 
 *import export entre multiples sources*
 *produisant de multiples dechets* 
-![515aa1b4-3a55-48a0-a5e1-0470b36ae687.png\|250](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png)Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.****![ARN.png\|250](/img/user/md-images/ARN.png)
+![515aa1b4-3a55-48a0-a5e1-0470b36ae687.png\|250](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.png)
+Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.****
+![ARN.png\|250](/img/user/md-images/ARN.png)
 Au seuil du Grand Carrefour, je ne pus choisir.
 <div align="center">
 
@@ -19,13 +21,12 @@ Au seuil du Grand Carrefour, je ne pus choisir.
 </b></div>
 **Sur un tronc abattu deux souvenirs contemplaient l'horizon.**
 **Anubis et St Christophe cynocéphale m'attendaient.**
-<div align="center"><b>
- je les ignorai.
-</b></div>
+             **Je les ignorai**
 ![flammarion.png\|450](/img/user/md-images/flammarion.png)
  (gravure de Flammarion  Urbi et Orbi — "à la ville et au monde" )
  
- **Je traie la substantifique moelle.**![traire.png\|350](/img/user/md-images/traire.png)
+ **Je traie la substantifique moelle.**
+ ![traire.png\|350](/img/user/md-images/traire.png)
 <p align="justify">(frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatillaà
 Oui je traie comme un assoiffé au puit de la samaritaine.
 Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.</p>
