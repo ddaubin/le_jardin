@@ -43,7 +43,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 **Enfants :** 
 [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]], 
 [[Public/02 Metaphysique/00 Metaphysique\|00 Metaphysique]], 
-[[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]], 
+[[Public/03 Physique Ordi Quantique/_Physique Ordi Quantique\|_Physique Ordi Quantique]], 
 [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]], 
 [[Prive/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]], 
 [[Public/07_Biblio-Dico\|07_Biblio-Dico]], 
