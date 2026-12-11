@@ -1,0 +1,15 @@
+---
+{"dg-publish":true,"permalink":"/public/02-metaphysique/tantrisme-tibetain-kabbale-aboulafia/","dg-note-properties":{}}
+---
+
+Subversion du Code : Tantrisme Tibétain vs Kabbale d'Aboulafia**  
+* **Abraham Aboulafia (Tserouf) :** Piratage du code source par permutation accélérée des lettres hébraïques jusqu'à la surchauffe et au crash du mental.  
+* **Tantrisme Tibétain & Yoga du Rêve (*Milam*) :** Voie privilégiée (Six Yogas de Naropa, Dzogchen) :  
+	1. *Lucidité cosmique :* Reconnaître la réalité éveillée comme un mirage de données.  
+	2. *Transmutation des possibles :* Plier le code source malléable de l'illusion.  
+	3. *Yoga de la Claire Lumière (Ösel / Rigpa) :* Entrer consciemment dans le sommeil profond sans rêves. Le Léviathan n'a plus besoin d'être enchaîné : il se dissout en reconnaissant qu'il n'était qu'une ombre peinte.  
+   
+
+
+---
+**Parents :** [[Public/02 Metaphysique/00 Metaphysique\|00 Metaphysique]]
