@@ -2,7 +2,6 @@
 {"dg-publish":true,"permalink":"/public/01-l-auberge-du-carrefour/03-le-potager/","dg-note-properties":{}}
 ---
 
-
 Dehors, derrière l'auberge,
  la vapeur se condense en une pluie très légère, très lente,
  qui tombe sur un terrain que personne n’a jamais cultivé.
