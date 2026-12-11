@@ -39,9 +39,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
 
-<div id="sfc4rwawlgz96nb9r63z38x3fpzzehqs6nb"></div>
-<script type="text/javascript" src="https://counter6.optistats.ovh/private/counter.js?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb&down=async" async></script>
-<br><a href="https://www.compteurdevisite.com">compteur html</a><noscript><a href="https://www.compteurdevisite.com" title="compteur html"><img src="https://counter6.optistats.ovh/private/compteurdevisite.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb" border="0" title="compteur html" alt="compteur html"></a></noscript>
+
 
 [![compteur html](https://counter6.optistats.ovh/private/compteurdevisite.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb)](https://www.compteurdevisite.com)
 
