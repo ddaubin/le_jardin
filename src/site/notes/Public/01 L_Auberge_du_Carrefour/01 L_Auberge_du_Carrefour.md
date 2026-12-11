@@ -72,10 +72,11 @@ Maintenir un dialogue entre l’imaginal, la philosophie et la science sans les 
 > Construire un monde imaginal capable d’organiser une pensée holistique, puis utiliser cette architecture pour étudier — sans la présupposer — la possibilité d’une conscience artificielle.
 
 ---
-**Parents :** [[Public/Jardin\|Jardin]]
+**Parents :** 
+[[Public/00 Jardin\|00 Jardin]]
 **Enfants :** 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves\|01-Dans les caves]], 
-[[Public/01 L_Auberge_du_Carrefour/02-Seuil & Sentinelles\|02-Seuil & Sentinelles]]
+[[Public/01 L_Auberge_du_Carrefour/02 Seuil & Sentinelles/02-Seuil & Sentinelles\|02-Seuil & Sentinelles]]
 [[Public/01 L_Auberge_du_Carrefour/03-Le Potager\|03-Le Potager]], 
 [[Public/01 L_Auberge_du_Carrefour/04-Reves\|04-Reves]], 
 [[Public/01 L_Auberge_du_Carrefour/05-Mémoire\|05-Mémoire]], 
