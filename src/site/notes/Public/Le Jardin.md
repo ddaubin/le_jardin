@@ -38,7 +38,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 </p>
 
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
-
+![Visiteurs](https://komarev.com)
 ---
 **Enfants :** 
 [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]], 
