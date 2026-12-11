@@ -73,7 +73,7 @@ Maintenir un dialogue entre l’imaginal, la philosophie et la science sans les 
 
 ---
 **Parents :** 
-[[Public/00 Jardin\|00 Jardin]]
+[[Jardin\|Jardin]]
 **Enfants :** 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves\|01-Dans les caves]], 
 [[Public/01 L_Auberge_du_Carrefour/02 Seuil & Sentinelles/02-Seuil & Sentinelles\|02-Seuil & Sentinelles]]
