@@ -38,6 +38,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 </p>
 
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
+[![compteur html](https://counter6.optistats.ovh/private/compteurdevisite.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb)](https://www.compteurdevisite.com)
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Flejardin-omega.vercel.app%2F&countColor=%23263759)
 ---
 **Enfants :** 
