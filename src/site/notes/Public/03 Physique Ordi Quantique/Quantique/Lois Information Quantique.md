@@ -12,4 +12,4 @@
 
 
 ---
-**Parents :** [[Information\|Information]], [[Physique\|Physique]], [[Public/03 Physique Ordi Quantique/Quantique/_Quantique\|_Quantique]], [[Public/03 Physique Ordi Quantique/Quantique/Sciences_Quantique_meninges\|Sciences_Quantique_meninges]]
+**Parents :**  [[Public/03 Physique Ordi Quantique/Quantique/_Quantique\|_Quantique]], 

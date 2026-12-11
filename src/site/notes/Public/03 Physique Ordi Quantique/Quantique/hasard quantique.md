@@ -79,3 +79,4 @@ Si vous le souhaitez, nous pouvons analyser comment une porte logique quantique 
 
 ---
 **Parents :** [[Public/03 Physique Ordi Quantique/Quantique/_Quantique\|_Quantique]]
+[[Public/03 Physique Ordi Quantique/Quantique/Information Energie\|Information Energie]]

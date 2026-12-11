@@ -22,10 +22,10 @@ xxxxxx
 - [[Public/03 Physique Ordi Quantique/Quantique/Ontologie Info Nasse Darwinienne\|Ontologie Info Nasse Darwinienne]]
 - [[Public/03 Physique Ordi Quantique/Quantique/Piège de l' Actualisation\|Piège de l' Actualisation]]
 - [[Public/03 Physique Ordi Quantique/Quantique/Quantique Information Cosmologie\|Quantique Information Cosmologie]]
-- [[Public/03 Physique Ordi Quantique/Quantique/Thermodynamique de l'Info Substrat du Réel\|Thermodynamique de l'Info Substrat du Réel]]
-- [[Public/03 Physique Ordi Quantique/Quantique/hasard quantique\|hasard quantique]]
-- [[Public/03 Physique Ordi Quantique/Quantique/Usage Pratique\|Usage Pratique]]
 - [[Public/03 Physique Ordi Quantique/Quantique/Spéculation\|Spéculation]]
+- [[Public/03 Physique Ordi Quantique/Quantique/Thermodynamique de l'Info Substrat du Réel\|Thermodynamique de l'Info Substrat du Réel]]
+- [[Public/03 Physique Ordi Quantique/Quantique/Usage Pratique\|Usage Pratique]]
+- [[Public/03 Physique Ordi Quantique/Quantique/hasard quantique\|hasard quantique]]
 - [[Public/03 Physique Ordi Quantique/Quantique/zz Concurrents d'IBM\|zz Concurrents d'IBM]]
 
 { .block-language-dataview}
