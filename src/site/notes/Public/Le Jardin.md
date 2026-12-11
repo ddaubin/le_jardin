@@ -39,10 +39,6 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
 
-
-
-[![compteur html](https://counter6.optistats.ovh/private/compteurdevisite.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb)](https://www.compteurdevisite.com)
-
 ---
 **Enfants :** 
 [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]], 
