@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/public/00-jardin/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/00-jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-x![imaginal color.png\|450](/img/user/md-images/imaginal%20color.png)
+![imaginal color.png\|450](/img/user/md-images/imaginal%20color.png)
 CECI est un site d'apprentissage
 de manipulation de fichier md , 
 import export entre multiples sources
