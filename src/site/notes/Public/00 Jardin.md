@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/public/00-jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/00-jardin/","dg-note-properties":{}}
 ---
 
 x![imaginal color.png\|450](/img/user/md-images/imaginal%20color.png)
