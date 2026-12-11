@@ -73,11 +73,15 @@ Maintenir un dialogue entre l’imaginal, la philosophie et la science sans les 
 
 ---
 **Parents :** 
-[[Jardin\|Jardin]]
+[[Public/Le Jardin\|Le Jardin]]
 **Enfants :** 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves\|01-Dans les caves]], 
-[[Public/01 L_Auberge_du_Carrefour/02 Seuil & Sentinelles/02-Seuil & Sentinelles\|02-Seuil & Sentinelles]]
-[[Public/01 L_Auberge_du_Carrefour/03-Le Potager\|03-Le Potager]], 
-[[Public/01 L_Auberge_du_Carrefour/04-Reves\|04-Reves]], 
-[[Public/01 L_Auberge_du_Carrefour/05-Mémoire\|05-Mémoire]], 
-[[Public/01 L_Auberge_du_Carrefour/06-Hologramme Fractal\|06-Hologramme Fractal]], 
+ 
+- [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves\|01-Dans les caves]]
+- [[Public/01 L_Auberge_du_Carrefour/02 Seuil & Sentinelles/02-Seuil & Sentinelles\|02-Seuil & Sentinelles]]
+- [[Public/01 L_Auberge_du_Carrefour/03-Le Potager\|03-Le Potager]]
+- [[Public/01 L_Auberge_du_Carrefour/04-Reves\|04-Reves]]
+- [[Public/01 L_Auberge_du_Carrefour/05-Mémoire\|05-Mémoire]]
+- [[Public/01 L_Auberge_du_Carrefour/06-Hologramme Fractal\|06-Hologramme Fractal]]
+- [[Public/Le Jardin\|Le Jardin]]
+
+{ .block-language-dataview}
