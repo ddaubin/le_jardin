@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/helene/helene-de-mallemort/","dg-note-properties":{}}
 ---
 
-![Pasted image 20261213001239.png](/img/user/Pasted%20image%2020261213001239.png)_Homme, tu as deux oreilles pour entendre le même son,_
+_Homme, tu as deux oreilles pour entendre le même son,_
 _Deux yeux pour percevoir le même objet,_
 _Deux mains pour exécuter le même acte._
 _De même, la science maçonnique, la Science par excellence,_
@@ -16,22 +16,37 @@ _Rite Ancien et Primitif de Memphis-Misraïm)_
 _Ce site en construction est dédié à_
 _la mémoire._          _Nostalgie,             essence de vie._
 _Le reste_ _est anecdotique._
-_Les œuvres qui suivent, sont de ma très chère cousine, Hélène de Mallemort_
-#### _Le maître de sagesse_
-![Pasted image 20261213001929.png\|404](/img/user/Pasted%20image%2020261213001929.png)_Je ne suis ni ceci, ni cela, ni ici, ni là, ni avant, ni après, ni maintenant, ni à jamais. On ne voit que la trace de mes pas. Ils tissent le voile qui me soustrait de ton regard._
+_Les œuvres qui suivent, sont de ma très chère cousine, Hélène de Mallemort  
+___
+
+_Le maître de sagesse_
+
+![](https://image.jimcdn.com/app/cms/image/transf/dimension=441x10000:format=jpg/path/s03269b2503e9a3f7/image/ifdcfae26484a5dfc/version/1770314623/image.jpg)
+
+_Je ne suis ni ceci, ni cela, ni ici, ni là, ni avant, ni après, ni maintenant, ni à jamais. On ne voit que la trace de mes pas. Ils tissent le voile qui me soustrait de ton regard._
 
 ---
+
 _In memoriam_
-![Pasted image 20261213002319.png\|412](/img/user/Pasted%20image%2020261213002319.png)
+
+![](https://image.jimcdn.com/app/cms/image/transf/none/path/s03269b2503e9a3f7/image/ib9dcd73ebd464963/version/1770316500/image.jpg)
+
 _Une pensée pour L._
 
 ---
+
 _Les enfants de la terre_
-![Pasted image 20261213002538.png\|433](/img/user/Pasted%20image%2020261213002538.png)_Port de Madras, L'arrivée de Thomas_
+
+![](https://image.jimcdn.com/app/cms/image/transf/none/path/s03269b2503e9a3f7/image/i6717d820c1980eeb/version/1770316669/image.jpg)
+
+_Port de Madras, L'arrivée de Thomas_
+
 ![](https://image.jimcdn.com/app/cms/image/transf/none/path/s03269b2503e9a3f7/image/i4272ac39eca6b3ba/version/1770316803/image.jpg)
+
 _Encore enfant, je vivais dans mon royaume, la maison de mon Père, jouissant de l'abondance des richesses que me prodiguaient mes parents, lorsqu'ils m'envoyèrent, après m'avoir équipé, loin de_ _l'Orient, ma patrie._
 
 ---
+
 _Khéprer de Maat_
 
 ![](https://image.jimcdn.com/app/cms/image/transf/none/path/s03269b2503e9a3f7/image/ieb25b97a810bfb25/version/1770317347/image.jpg)
