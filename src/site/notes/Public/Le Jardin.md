@@ -2,6 +2,15 @@
 {"dg-publish":true,"permalink":"/public/le-jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
+Au seuil du Grand Carrefour des lamelles d'or orphiques,
+ je ne pus choisir.
+       **J'ai posé ma tente**
+       Jai accueilli les voyageurs
+       Ainsi a germé l'auberge, 
+       et la chaleur de son foyer.
+       et son jardin a déployé ses monuments
+       de valons en valons,
+       vers l'océan profond.     
 ![imaginal color.png\|450](/img/user/md-images/imaginal%20color.png)
 CECI est un site d'apprentissage
 de manipulation de fichier md , 
