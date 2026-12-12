@@ -30,7 +30,7 @@ Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit �
  Je traie la substantifique moelle.
  ![traire.png\|350](/img/user/md-images/traire.png)
 (frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatilla.
-<p align="justify">Oui je traie comme un assoiffé au puit de la samaritaine.
+<p align="justify">Oui je trais comme un assoiffé au puit de la samaritaine.
 Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.</p>
 
 ![samaritaine.png\|350](/img/user/md-images/samaritaine.png)
