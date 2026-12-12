@@ -2,15 +2,6 @@
 {"dg-publish":true,"permalink":"/public/le-jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
- je ne pus choisir.
-       **J'ai posé ma tente**
-       J'ai accueilli les voyageurs
-       Ainsi a germé l'auberge, 
-       et la chaleur de son **foyer**...
-       Et son jardin a déployé ses monuments
-       de valons en valons,
-       vers l'océan profond.     
 ![imaginal color.png\|450](/img/user/md-images/imaginal%20color.png)
 CECI est un site d'apprentissage
 de manipulation de fichier md , 
@@ -29,8 +20,8 @@ Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit �
  
  Je traie la substantifique moelle.
  ![traire.png\|350](/img/user/md-images/traire.png)
-(frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatilla.
-<p align="justify">Oui je trais comme un assoiffé au puit de la samaritaine.
+<p align="justify">(frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatillaà
+Oui je traie comme un assoiffé au puit de la samaritaine.
 Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.</p>
 
 ![samaritaine.png\|350](/img/user/md-images/samaritaine.png)
@@ -47,6 +38,14 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 </p>
 
 ![auto portrait.png\|350](/img/user/md-images/auto%20portrait.png)
+
+
+<script type="text/javascript" src="https://counter6.optistats.ovh/private/counter.js?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb&down=async" async></script>
+<br><a href="https://www.compteurdevisite.com">compteur html</a><noscript><a href="https://www.compteurdevisite.com" title="compteur html"><img src="https://counter6.optistats.ovh/private/compteurdevisite.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb" border="0" title="compteur html" alt="compteur html"></a></noscript>
+
+[![compteur html](https://www.compteurdevisite.com/geozoom.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb&base=counter1&type_clic=0)](https://www.compteurdevisite.com)
+
+[![compteur html](https://counter6.optistats.ovh/private/compteurdevisite.php?c=4rwawlgz96nb9r63z38x3fpzzehqs6nb)](https://www.compteurdevisite.com)
 
 ---
 **Enfants :** 
