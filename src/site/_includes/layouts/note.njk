@@ -62,6 +62,21 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
         {% include imp %}
       {% endfor %}
       {{ content | hideDataview | taggify | link | resolveMdLinks | safe}}
+<script src="https://giscus.app/client.js"
+        data-repo="ddaubin/le_jardin"
+        data-repo-id="R_kgDOWM3wJw"
+        data-category="Ideas"
+        data-category-id="DIC_kwDOWM3wJ84DNR-R"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_dark"
+        data-lang="fr"
+        crossorigin="anonymous"
+        async>
+</script>
       {% set slotName = "common.afterContent" %}{% include "components/pluginSlot.njk" %}
       {% set slotName = "notes.afterContent" %}{% include "components/pluginSlot.njk" %}
       {% for imp in dynamics.common.afterContent %}
