@@ -406,101 +406,101 @@ _un seul souvenir démultiplié en infinies transparences_
 _« Il est vrai, sans mensonge, certain, & très véritable. Ce qui est en bas, est comme ce qui est en haut :et ce qui est en haut est comme ce qui est en bas, pour faire les miracles d'une seule chose. Et comme toutes les choses ont été, & sont venue d'un, par la méditation d'un :ainsi toutes les choses ont été nées de cette chose unique, par adaptation. Le soleil en est le père, la lune est sa mère, le vent l'a porté dans son ventre ; la Terre est sa nourrice. Le père de tout le telesme de tout le monde est ici. Sa force ou puissance est entière, si elle est convertie en terre. Tu sépareras la terre du feu, le subtil de l'épais doucement, avec grande industrie. Il monte de la terre au ciel, et derechef il descend en terre,& il reçoit la force des choses supérieures et inférieures. Tu auras par ce moyen la gloire de tout le monde ; et pour cela toute obscurité s'enfuira de toi. C'est la force forte de toute force : car elle vaincra toute chose subtile, et pénétrera toute chose solide. Ainsi le monde a été créé. De ceci seront & sortiront d'admirables adaptations, desquelles le moyen en est ici. C'est pourquoi j'ai été appelé Hermès Trismégiste, ayant les trois parties de la philosophie de tout le monde. Ce que j'ai dit de l'opération du Soleil est accompli, et parachevé. »_
 
 ---
-![Pasted image 20261213091446.png](/img/user/Pasted%20image%2020261213091446.png)
-![Pasted image 20261213091506.png](/img/user/Pasted%20image%2020261213091506.png)
+![Pasted image 20261213091446.png](/img/user/md-images-helene/Pasted%20image%2020261213091446.png)
+![Pasted image 20261213091506.png](/img/user/md-images-helene/Pasted%20image%2020261213091506.png)
 
-![Pasted image 20261213091533.png](/img/user/Pasted%20image%2020261213091533.png)
+![Pasted image 20261213091533.png](/img/user/md-images-helene/Pasted%20image%2020261213091533.png)
 
-![Pasted image 20261213091547.png](/img/user/Pasted%20image%2020261213091547.png)
+![Pasted image 20261213091547.png](/img/user/md-images-helene/Pasted%20image%2020261213091547.png)
 
-![Pasted image 20261213091600.png](/img/user/Pasted%20image%2020261213091600.png)
+![Pasted image 20261213091600.png](/img/user/md-images-helene/Pasted%20image%2020261213091600.png)
 
-![Pasted image 20261213091609.png](/img/user/Pasted%20image%2020261213091609.png)
+![Pasted image 20261213091609.png](/img/user/md-images-helene/Pasted%20image%2020261213091609.png)
 
-![Pasted image 20261213091623.png](/img/user/Pasted%20image%2020261213091623.png)
+![Pasted image 20261213091623.png](/img/user/md-images-helene/Pasted%20image%2020261213091623.png)
 
-![Pasted image 20261213091658.png](/img/user/Pasted%20image%2020261213091658.png)
+![Pasted image 20261213091658.png](/img/user/md-images-helene/Pasted%20image%2020261213091658.png)
 
-![Pasted image 20261213091715.png](/img/user/Pasted%20image%2020261213091715.png)
+![Pasted image 20261213091715.png](/img/user/md-images-helene/Pasted%20image%2020261213091715.png)
 
 
 ![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/ie6c24abc713864cd/version/1771092170/image.jpg)
-![Pasted image 20261213091738.png](/img/user/Pasted%20image%2020261213091738.png)
+![Pasted image 20261213091738.png](/img/user/md-images-helene/Pasted%20image%2020261213091738.png)
 
-![Pasted image 20261213091755.png](/img/user/Pasted%20image%2020261213091755.png)
+![Pasted image 20261213091755.png](/img/user/md-images-helene/Pasted%20image%2020261213091755.png)
 
-![Pasted image 20261213091805.png](/img/user/Pasted%20image%2020261213091805.png)
+![Pasted image 20261213091805.png](/img/user/md-images-helene/Pasted%20image%2020261213091805.png)
 
-![Pasted image 20261213091817.png](/img/user/Pasted%20image%2020261213091817.png)
+![Pasted image 20261213091817.png](/img/user/md-images-helene/Pasted%20image%2020261213091817.png)
 
-![Pasted image 20261213091826.png](/img/user/Pasted%20image%2020261213091826.png)
+![Pasted image 20261213091826.png](/img/user/md-images-helene/Pasted%20image%2020261213091826.png)
 
-![Pasted image 20261213091838.png](/img/user/Pasted%20image%2020261213091838.png)
+![Pasted image 20261213091838.png](/img/user/md-images-helene/Pasted%20image%2020261213091838.png)
 
-![Pasted image 20261213091846.png](/img/user/Pasted%20image%2020261213091846.png)
+![Pasted image 20261213091846.png](/img/user/md-images-helene/Pasted%20image%2020261213091846.png)
 
-![Pasted image 20261213091900.png](/img/user/Pasted%20image%2020261213091900.png)
-
-
-![Pasted image 20261213091923.png](/img/user/Pasted%20image%2020261213091923.png)
-![Pasted image 20261213091953.png](/img/user/Pasted%20image%2020261213091953.png)
-
-![Pasted image 20261213092003.png](/img/user/Pasted%20image%2020261213092003.png)
-
-![Pasted image 20261213092018.png](/img/user/Pasted%20image%2020261213092018.png)
-
-![Pasted image 20261213092033.png](/img/user/Pasted%20image%2020261213092033.png)
-
-![Pasted image 20261213092109.png](/img/user/Pasted%20image%2020261213092109.png)
-
-![Pasted image 20261213092121.png](/img/user/Pasted%20image%2020261213092121.png)
-
-![Pasted image 20261213092134.png](/img/user/Pasted%20image%2020261213092134.png)
-
-![Pasted image 20261213092146.png](/img/user/Pasted%20image%2020261213092146.png)
-
-![Pasted image 20261213092202.png](/img/user/Pasted%20image%2020261213092202.png)
-
-![Pasted image 20261213092212.png](/img/user/Pasted%20image%2020261213092212.png)
+![Pasted image 20261213091900.png](/img/user/md-images-helene/Pasted%20image%2020261213091900.png)
 
 
-![Pasted image 20261213092223.png](/img/user/Pasted%20image%2020261213092223.png)
-![Pasted image 20261213092246.png](/img/user/Pasted%20image%2020261213092246.png)
+![Pasted image 20261213091923.png](/img/user/md-images-helene/Pasted%20image%2020261213091923.png)
+![Pasted image 20261213091953.png](/img/user/md-images-helene/Pasted%20image%2020261213091953.png)
 
-![Pasted image 20261213092259.png](/img/user/Pasted%20image%2020261213092259.png)
+![Pasted image 20261213092003.png](/img/user/md-images-helene/Pasted%20image%2020261213092003.png)
 
-![Pasted image 20261213092313.png](/img/user/Pasted%20image%2020261213092313.png)
+![Pasted image 20261213092018.png](/img/user/md-images-helene/Pasted%20image%2020261213092018.png)
 
+![Pasted image 20261213092033.png](/img/user/md-images-helene/Pasted%20image%2020261213092033.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i501673489edb2f8e/version/1771158775/image.jpg)
+![Pasted image 20261213092109.png](/img/user/md-images-helene/Pasted%20image%2020261213092109.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i6467a1d70d57ee31/version/1771158775/image.jpg)
+![Pasted image 20261213092121.png](/img/user/md-images-helene/Pasted%20image%2020261213092121.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i87c3a7b5d666e913/version/1771158775/image.jpg)
+![Pasted image 20261213092134.png](/img/user/md-images-helene/Pasted%20image%2020261213092134.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i3d11cb52e21e2118/version/1771158775/image.jpg)
+![Pasted image 20261213092146.png](/img/user/md-images-helene/Pasted%20image%2020261213092146.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/if57db9577113878d/version/1771158775/image.jpg)
+![Pasted image 20261213092202.png](/img/user/md-images-helene/Pasted%20image%2020261213092202.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i415a2949a646537d/version/1771158775/image.jpg)
-
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/ifb64ba8698f88d07/version/1771158775/image.jpg)
-
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i41aa8280718e1798/version/1771158775/image.jpg)
-
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i89411de92828b1ce/version/1771158775/image.jpg)
-
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i2bac16d13aba2d30/version/1771158775/image.jpg)
-
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i7c179498b3d0c1d8/version/1771158775/image.jpg)
-
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i293a53aa1e31103e/version/1771158775/image.jpg)
+![Pasted image 20261213092212.png](/img/user/md-images-helene/Pasted%20image%2020261213092212.png)
 
 
+![Pasted image 20261213092223.png](/img/user/md-images-helene/Pasted%20image%2020261213092223.png)
+![Pasted image 20261213092246.png](/img/user/md-images-helene/Pasted%20image%2020261213092246.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i826497847ff61c38/version/1771158775/image.jpg)
+![Pasted image 20261213092259.png](/img/user/md-images-helene/Pasted%20image%2020261213092259.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/i4e40e458fbf1a332/version/1771158775/image.jpg)
+![Pasted image 20261213092313.png](/img/user/md-images-helene/Pasted%20image%2020261213092313.png)
+![Pasted image 20261213093900.png](/img/user/md-images-helene/Pasted%20image%2020261213093900.png)
+
+
+![Pasted image 20261213093907.png](/img/user/md-images-helene/Pasted%20image%2020261213093907.png)
+
+![Pasted image 20261213093917.png](/img/user/md-images-helene/Pasted%20image%2020261213093917.png)
+
+![Pasted image 20261213094000.png](/img/user/md-images-helene/Pasted%20image%2020261213094000.png)![Pasted image 20261213093929.png](/img/user/md-images-helene/Pasted%20image%2020261213093929.png)
+
+![Pasted image 20261213094019.png](/img/user/md-images-helene/Pasted%20image%2020261213094019.png)
+
+![Pasted image 20261213094029.png](/img/user/md-images-helene/Pasted%20image%2020261213094029.png)
+
+![Pasted image 20261213094041.png](/img/user/md-images-helene/Pasted%20image%2020261213094041.png)
+
+![Pasted image 20261213094103.png](/img/user/md-images-helene/Pasted%20image%2020261213094103.png)
+![Pasted image 20261213094111.png](/img/user/md-images-helene/Pasted%20image%2020261213094111.png)
+
+![Pasted image 20261213094122.png](/img/user/md-images-helene/Pasted%20image%2020261213094122.png)
+
+
+![Pasted image 20261213094130.png](/img/user/md-images-helene/Pasted%20image%2020261213094130.png)
+
+![Pasted image 20261213094146.png](/img/user/md-images-helene/Pasted%20image%2020261213094146.png)
+
+![Pasted image 20261213094213.png](/img/user/md-images-helene/Pasted%20image%2020261213094213.png)
+
+
+![Pasted image 20261213094221.png](/img/user/md-images-helene/Pasted%20image%2020261213094221.png)
+
+
 ![Pasted image 20261213091311.png](/img/user/md-images-helene/Pasted%20image%2020261213091311.png)
 
 ![Pasted image 20261213091247.png](/img/user/md-images-helene/Pasted%20image%2020261213091247.png)
