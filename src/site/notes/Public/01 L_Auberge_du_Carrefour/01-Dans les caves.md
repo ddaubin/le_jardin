@@ -458,15 +458,23 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Morale\|↑ Morale et Éthique]] 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Assassins\|↑ Les Trois Assassins]]    
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Noms\|↑ Noms Symboliques et Mots Sacrés]]   
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Exposition\|↑ Exposition des Têtes]]   
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Assassins\|↑ Les Trois Assassins]] 
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Noms\|↑ Noms Symboliques et Mots Sacrés]] 
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Exposition\|↑ Exposition des Têtes]]
+
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Zele\|↑ Zèle, Nombre 15 et Lumière Punitive]] 
+
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Pardon\|↑ Le Pardon]]  
+
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Cycle\|↑ Cycle Philosophique et Mythologies]]
+
    
 ###### 1.Morale et Éthique 
 { #Morale}
+
 
 
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
