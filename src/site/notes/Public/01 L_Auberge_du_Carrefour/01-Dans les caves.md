@@ -457,7 +457,7 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^1-morale et ethique\| 1-morale et ethique]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^1-morale et ethique\| 1-Morale et éthique]]
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^2-Les Trois Assassins et leurs outils\| 2-Les Trois Assassins et leurs outils]] 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^3.Noms Symboliques et Mots Sacrés\| 3-Noms Symboliques et Mots Sacrés]]
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^4.Exposition des Têtes\| 4.Exposition des Têtes]]
