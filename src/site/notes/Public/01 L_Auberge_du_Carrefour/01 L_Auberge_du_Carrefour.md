@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/public/01-l-auberge-du-carrefour/01-l-auberge-du-carrefour/","dg-note-properties":{}}
 ---
 
+![Pasted image 20261213094839.png](/img/user/Pasted%20image%2020261213094839.png)_L'auberge d'Arcangues_
+
 Cartographie : L'Auberge au Grand Carrefour Orphique & Mémoires
 Le Palais Imaginal
 Substituer la topologie dynamique du graphe d'un réseau  au carcan linéaire du roman traditionnel. Le lecteur navigue dans une anamorphose conceptuelle où chaque clic réorganise le monde autour de sa propre conscience.
