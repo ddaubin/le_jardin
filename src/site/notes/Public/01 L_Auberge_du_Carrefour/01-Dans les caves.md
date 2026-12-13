@@ -458,19 +458,12 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^1-morale et ethique\| 1-morale et ethique]]
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^2-Les Trois Assassins et leurs outils\| 2-Les Trois Assassins et leurs outils]] 
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^3.Noms Symboliques et Mots Sacrés\| 3-Noms Symboliques et Mots Sacrés]]
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^4.Exposition des Têtes\| 4.Exposition des Têtes]]
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^5.Zèle, Nombre 15 et Lumière Punitive\| 5.Zèle, Nombre 15 et Lumière Punitive]]
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^6. Le Pardon\| 6. Le Pardon]]
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^7. Cycle Philosophique et Mythologies\| 7. Cycle Philosophique et Mythologies]]
-
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
    
 ###### 1-morale et ethique
