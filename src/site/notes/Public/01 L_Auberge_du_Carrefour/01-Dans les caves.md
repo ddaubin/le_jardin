@@ -536,6 +536,13 @@ _Signification de phase_ : Temporalité et cycles de conscience.
 _L’Auberge au Grand Carrefour_ et  
 _L’Auberge aux Mille Portes_ : Portes initiatiques et symboliques, lieux de passage et de mémoire.  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
+Le degré des Élus des Quinze illustre la transmutation de la vengeance et des passions en justice, discernement et lumière intérieure, préparant l’initié aux phases supérieures du cycle.
+Thèmes récurrents :
+Conscience et mémoire
+Justice et rectification
+Transformation intérieure
+Symbolisme des nombres, noms, lieux et objets
+Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 ---
