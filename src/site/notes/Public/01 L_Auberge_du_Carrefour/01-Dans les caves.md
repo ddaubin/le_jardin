@@ -483,6 +483,7 @@ _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière ju
 ######  2.Les Trois Assassins et leurs outils 
 { #Assassins}
 
+
 Les Trois Assassins représentent les forces psychiques destructrices qui tuent symboliquement Hiram, l’archétype du principe créateur :  
 **Abiram Akyrop / Jubulum Akyrop / Hoben** (Orient) : Orgueil – outil symbolique : maillet brut – représente l’orgueil et la force brute mal dirigée.  
 **Sterkin / Jubella Guibs** (Occident) : Cupidité et calcul – outil symbolique : équerre détournée – représente la raison tordue par l’intérêt personnel.  
@@ -493,6 +494,7 @@ L’initié doit identifier et neutraliser ces forces en lui-même pour restaure
    
 ######  3.Noms Symboliques et Mots Sacrés 
 { #Noms}
+
 
 Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :  
 **Jehova** : Justice transcendante.  
@@ -530,8 +532,8 @@ Trois principes structurent le degré :
 – 3 × 5 symbolisant l’homme accompli et l’équilibre des principes (Sagesse, Force, Beauté).  
 **Lumière punitive** : Révélation qui expose l’écart entre ce qui est et ce qui devrait être ; elle brûle les illusions et purifie les passions.  
 « La lumière n’est punitive que pour celui qui refuse de voir. Pour celui qui accepte, elle devient guérison. »  
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]  
-   
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
+
 ######  6. Le Pardon 
 { #Pardon}
 
