@@ -457,19 +457,19 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^morale et ethique\| morale et ethique]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^morale et ethique\| 1-morale et ethique]]
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Les Trois Assassins et leurs outils\| Les Trois Assassins et leurs outils]] 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Les Trois Assassins et leurs outils\| 2-Les Trois Assassins et leurs outils]] 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu3\| Noms Symboliques et Mots Sacrés]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^3.Noms Symboliques et Mots Sacrés\| 3-Noms Symboliques et Mots Sacrés]]
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu4\| Exposition des Têtes]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^4.Exposition des Têtes\| 4.Exposition des Têtes]]
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu5\| Zèle, Nombre 15 et Lumière Punitive]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^5.Zèle, Nombre 15 et Lumière Punitive\| 5.Zèle, Nombre 15 et Lumière Punitive]]
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu6\| Le Pardon]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^6. Le Pardon\| 6. Le Pardon]]
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu7\| Cycle Philosophique et Mythologies]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^7. Cycle Philosophique et Mythologies\| 7. Cycle Philosophique et Mythologies]]
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
    
@@ -496,8 +496,8 @@ L’initié doit identifier et neutraliser ces forces en lui-même pour restaure
 « La faute naît quand la force, l’intelligence et la rectitude cessent d’être alignées. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
-######  3.Noms Symboliques et Mots Sacrés 
-{ #Menu3}
+######  3.Noms Symboliques et Mots Sacrés
+{ #639057}
 
 
 Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :  
@@ -515,9 +515,7 @@ Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :
 Chaque nom, chaque variante, est un miroir de qualités et défauts intérieurs à observer et transcender.  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
  
-###### 4.Exposition des Têtes 
-{ #Menu4}
-
+###### 4.Exposition des Têtes
 
 Les squelettes exposés symbolisent les passions mortes et servent de memento mort initiatique :  
 Ils matérialisent les forces destructrices neutralisées.  
@@ -526,9 +524,7 @@ Ils préparent l’émergence du pardon initiatique, non moral ou sentimental.
 « Voir la faute réduite à un squelette, c’est apprendre que la vengeance n’a plus de pouvoir. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
  
-######  5.Zèle, Nombre 15 et Lumière Punitive 
-{ #Menu5}
-
+######  5.Zèle, Nombre 15 et Lumière Punitive
 
 Trois principes structurent le degré :  
 **Zèle** : Énergie ardente dirigée vers la justice et la recherche de la vérité – feu intérieur purifié.  
@@ -538,9 +534,7 @@ Trois principes structurent le degré :
 « La lumière n’est punitive que pour celui qui refuse de voir. Pour celui qui accepte, elle devient guérison. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
 
-######  6. Le Pardon 
-{ #Menu6}
-
+######  6. Le Pardon
 
 Le pardon est secondaire dans le degré mais émerge comme **conséquence naturelle** :  
 Il n’est pas moral, émotionnel ou imposé.  
@@ -549,9 +543,7 @@ Il signe la purification et la maîtrise des passions intérieures.
 « Le pardon n’est pas un choix moral : c’est le signe qu’une passion ne nous possède plus. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
-######  7. Cycle Philosophique et Mythologies 
-{ #Menu7}
-
+######  7. Cycle Philosophique et Mythologies
 
 Le degré s’inscrit dans ton cycle complet :  
 _Logos_ : Parole créatrice et conscience de soi.  
