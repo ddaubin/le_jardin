@@ -456,7 +456,7 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\|↑ Morale]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\|Morale et éthique ↓]]
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Assassins\|↑ Les Trois Assassins]] 
 
