@@ -489,7 +489,7 @@ _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière ju
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
 
    
-######  2.Les Trois Assassins et leurs outils 
+######  Les Trois Assassins et leurs outils 
 { #Assassins}
 
 
