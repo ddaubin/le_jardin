@@ -457,13 +457,19 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\|↑ morale et ethique]]
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu2\|↑ Les Trois Assassins]] 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu3\|↑ Noms Symboliques et Mots Sacrés]] 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu4\|↑ Exposition des Têtes]]
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu5\|↑ Zèle, Nombre 15 et Lumière Punitive]] 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu6\|↑ Le Pardon]]  
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu7\|↑ Cycle Philosophique et Mythologies]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\| morale et ethique]]
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu2\| Les Trois Assassins]] 
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu3\| Noms Symboliques et Mots Sacrés]]
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu4\| Exposition des Têtes]]
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu5\| Zèle, Nombre 15 et Lumière Punitive]]
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu6\| Le Pardon]]
+
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu7\| Cycle Philosophique et Mythologies]]
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
    
@@ -479,7 +485,7 @@ La **morale** encadre, impose des limites et protège l’ordre social et psychi
 L’**éthique** pousse à l’effort de lucidité, de purification et de transformation intérieure.  
 La transition morale → éthique est le passage de la simple obéissance à la responsabilité consciente.  
 _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière juste ?” correspond à l’éthique._  
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
 
    
 ###### Les Trois Assassins et leurs outils 
