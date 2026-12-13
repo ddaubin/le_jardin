@@ -547,6 +547,7 @@ _L’Auberge au Grand Carrefour_ et
 _L’Auberge aux Mille Portes_ : Portes initiatiques et symboliques, lieux de passage et de mémoire.  
   
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
- 
+
+
 ---
 **Parents :** [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]]
