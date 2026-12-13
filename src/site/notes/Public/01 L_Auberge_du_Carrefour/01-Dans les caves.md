@@ -458,22 +458,15 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\|↑ morale et ethique]]
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Assassins\|↑ Les Trois Assassins]] 
-
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Noms\|↑ Noms Symboliques et Mots Sacrés]] 
-
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Exposition\|↑ Exposition des Têtes]]
-
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Zele\|↑ Zèle, Nombre 15 et Lumière Punitive]] 
-
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Pardon\|↑ Le Pardon]]  
-
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Cycle\|↑ Cycle Philosophique et Mythologies]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu2\|↑ Les Trois Assassins]] 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu3\|↑ Noms Symboliques et Mots Sacrés]] 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu4\|↑ Exposition des Têtes]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu5\|↑ Zèle, Nombre 15 et Lumière Punitive]] 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu6\|↑ Le Pardon]]  
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu7\|↑ Cycle Philosophique et Mythologies]]
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
    
-
-
 ###### morale et ethique 
 { #Menu1}
 
@@ -489,8 +482,8 @@ _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière ju
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
 
    
-######  Les Trois Assassins et leurs outils 
-{ #Assassins}
+###### Les Trois Assassins et leurs outils 
+{ #Menu2}
 
 
 Les Trois Assassins représentent les forces psychiques destructrices qui tuent symboliquement Hiram, l’archétype du principe créateur :  
@@ -502,7 +495,7 @@ L’initié doit identifier et neutraliser ces forces en lui-même pour restaure
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
 ######  3.Noms Symboliques et Mots Sacrés 
-{ #Noms}
+{ #Menu3}
 
 
 Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :  
@@ -521,7 +514,7 @@ Chaque nom, chaque variante, est un miroir de qualités et défauts intérieurs 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
  
 ###### 4.Exposition des Têtes 
-{ #Exposition}
+{ #Menu4}
 
 
 Les squelettes exposés symbolisent les passions mortes et servent de memento mort initiatique :  
@@ -532,7 +525,7 @@ Ils préparent l’émergence du pardon initiatique, non moral ou sentimental.
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
  
 ######  5.Zèle, Nombre 15 et Lumière Punitive 
-{ #Zele}
+{ #Menu5}
 
 
 Trois principes structurent le degré :  
@@ -544,7 +537,7 @@ Trois principes structurent le degré :
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
 
 ######  6. Le Pardon 
-{ #Pardon}
+{ #Menu6}
 
 
 Le pardon est secondaire dans le degré mais émerge comme **conséquence naturelle** :  
@@ -555,7 +548,7 @@ Il signe la purification et la maîtrise des passions intérieures.
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
 ######  7. Cycle Philosophique et Mythologies 
-{ #Cycle}
+{ #Menu7}
 
 
 Le degré s’inscrit dans ton cycle complet :  
