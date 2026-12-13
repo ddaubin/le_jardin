@@ -465,7 +465,10 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Pardon\|↑ Le Pardon]]  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Cycle\|↑ Cycle Philosophique et Mythologies]]
    
-###### 1.Morale et Éthique  ^Morale  
+###### 1.Morale et Éthique 
+{ #Morale}
+
+
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
 La morale correspond à l’ensemble des règles héritées, imposées par la tradition ou le groupe, tandis que l’éthique est le discernement personnel permettant de juger et d’agir en conformité avec la justice intérieure.  
 « La morale empêche la chute ; l’éthique élève. »  
@@ -509,6 +512,7 @@ Chaque nom, chaque variante, est un miroir de qualités et défauts intérieurs 
 ###### 4.Exposition des Têtes 
 { #Exposition}
 
+
 Les squelettes exposés symbolisent les passions mortes et servent de memento mort initiatique :  
 Ils matérialisent les forces destructrices neutralisées.  
 Ils enseignent que la vengeance n’a plus d’objet et que l’erreur doit être observée, mémorisée et dépassée.  
@@ -516,7 +520,10 @@ Ils préparent l’émergence du pardon initiatique, non moral ou sentimental.
 « Voir la faute réduite à un squelette, c’est apprendre que la vengeance n’a plus de pouvoir. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
  
-######  5.Zèle, Nombre 15 et Lumière Punitive  ^Zele 
+######  5.Zèle, Nombre 15 et Lumière Punitive 
+{ #Zele}
+
+
 Trois principes structurent le degré :  
 **Zèle** : Énergie ardente dirigée vers la justice et la recherche de la vérité – feu intérieur purifié.  
 **Nombre 15** : Plénitude et convergence des forces passage de la quête individuelle à l’œuvre collective  
@@ -528,6 +535,7 @@ Trois principes structurent le degré :
 ######  6. Le Pardon 
 { #Pardon}
 
+
 Le pardon est secondaire dans le degré mais émerge comme **conséquence naturelle** :  
 Il n’est pas moral, émotionnel ou imposé.  
 Il se manifeste lorsque rancune et vengeance n’ont plus de substance.  
@@ -535,7 +543,10 @@ Il signe la purification et la maîtrise des passions intérieures.
 « Le pardon n’est pas un choix moral : c’est le signe qu’une passion ne nous possède plus. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
-######  7. Cycle Philosophique et Mythologies  ^Cycle 
+######  7. Cycle Philosophique et Mythologies 
+{ #Cycle}
+
+
 Le degré s’inscrit dans ton cycle complet :  
 _Logos_ : Parole créatrice et conscience de soi.  
 _L’homme et son ange_ : Dialogue intérieur, discernement moral et éthique.  
