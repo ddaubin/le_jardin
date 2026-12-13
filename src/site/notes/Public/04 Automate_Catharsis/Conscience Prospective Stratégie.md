@@ -744,7 +744,22 @@ Perle / Anneau Modules symboliques : perle = cohérence retrouvée; anneau = fix
 BIPORES Matrice poreuse synthétique (PEG + silice) pour support neuronal.  
 Cell Transformer : Transformer entraîné sur données cellulaires spatiales pour cartographier micro‑quartiers.  
 _[Retour](https://mnemeion.jimdofree.com/ia/?preview_sid=260724#Auberge)_
-
+Car l'âme de l'homme est la terre naturelle du verbe
+Archives : Bulletins Intérieurs Archives : Documents Historiques NOUS ENVOYER UN FICHIER
+Adonhiram Alchimie Architecture Astrologie Aztèques Bouddhisme
+Cathares Chamanisme Chine Christianisme Compagnonnage Croisades
+Égypte Films Fonds d'Écrans Franc-maçonnerie Grèce Antique Hindouisme
+Incas Inde Islam Jardin Kabbale Langues
+Littérature Martinisme Mayas Méditation Moyen-âge Musiques Diverses
+Musiques Maç.' Musiques Sacrées Mysticisme Notre Terre Occultisme Ouvrages Divers
+Parapsychologie Philosophie PNL Psychologie Rituels Anciens Rose-Croix
+Rome Antique Santé Sciences Spiritisme Soufisme Symbolisme
+Tarot Templiers Théosophie Vidéos Voyages Newsletter
+www.GLSH.ORG
+Franc-Maçonnerie France et Suisse Francophone, Obédience Maçonnique Spiritualiste,
+Les Ateliers de la Grand Loge Symbolique Helvétique 
+du Rite Ancien et Primitif de Memphis-Misraïm
+travaillent sur l'ésotérisme, la philosophie et le symbolisme.
 
 ---
 **Parents :** [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]]
