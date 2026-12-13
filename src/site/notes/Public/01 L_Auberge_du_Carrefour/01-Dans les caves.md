@@ -452,10 +452,12 @@ Transformation intérieure
 Symbolisme des nombres, noms, lieux et objets  
 Quête initiatique face aux forces destructrices (assassins, passions)  
 
+###### Menu 
+{ #Menu}
 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\|Morale et éthique ↓]]
 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\|↑  Menu1]]
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Assassins\|↑ Les Trois Assassins]] 
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Noms\|↑ Noms Symboliques et Mots Sacrés]] 
@@ -470,12 +472,10 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
    
-###### Morale 
+
+
+###### Menu1 
 { #Menu1}
-
-
-###### Menu 
-{ #Menu}
 
 
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
