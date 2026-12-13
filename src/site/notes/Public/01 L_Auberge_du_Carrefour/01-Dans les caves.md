@@ -466,7 +466,6 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^7. Cycle Philosophique et Mythologies\| 7. Cycle Philosophique et Mythologies]]
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
- 
 ###### 1-morale et ethique
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
 La morale correspond à l’ensemble des règles héritées, imposées par la tradition ou le groupe, tandis que l’éthique est le discernement personnel permettant de juger et d’agir en conformité avec la justice intérieure.  
