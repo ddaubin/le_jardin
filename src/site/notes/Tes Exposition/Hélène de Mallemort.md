@@ -45,7 +45,7 @@ _à Atoum à Héliopolis, et en tant que dieu solaire naissant, il est doté d'a
 
 _MAJ 13 Mars 2014_
 _Biblos, L'aube dorée._
-![Pasted image 20261213122751.png](/img/user/Pasted%20image%2020261213122751.png)
+![Pasted image 20261213122751.png](/img/user/md-images-helene/Pasted%20image%2020261213122751.png)
 
 
  _Les Phéniciens n'ont pas inventé le principe de l'alphabet, mais l'alphabet phénicien, inventé il y a 3000 ans, est l'ancêtre de presque tous les systèmes alphabétiques_ _du monde. Le port de Byblos, grand carrefour commercial depuis le IVe millénaire av. J.-C., est relayé, après la fin du IIIe millénaire, par la ville de Tyr : c'est de là qu'est diffusé l'alphabet_ _phénicien. Les marchands, marins et caravaniers, contribuent à faire connaître au loin cette technique révolutionnaire. L'écriture phénicienne a donné naissance :_
@@ -60,25 +60,25 @@ _L'invention des sémites du Levant a connu un destin fabuleux sur toute la plan
 
 _L'appel du Balaguère_
 
-![Pasted image 20261213122803.png](/img/user/Pasted%20image%2020261213122803.png)
+![Pasted image 20261213122803.png](/img/user/md-images-helene/Pasted%20image%2020261213122803.png)
 
 ---
 
 _Prémices à l'aube d'or (64x50)_
-![Pasted image 20261213122814.png](/img/user/Pasted%20image%2020261213122814.png)
+![Pasted image 20261213122814.png](/img/user/md-images-helene/Pasted%20image%2020261213122814.png)
 
 
 ---
 
 _Pas de deux sur un bassin de Jouvence (64x50)_
-![Pasted image 20261213122826.png](/img/user/Pasted%20image%2020261213122826.png)
+![Pasted image 20261213122826.png](/img/user/md-images-helene/Pasted%20image%2020261213122826.png)
 
 
 _Pas de deux sur un bassin de Jouvence (64x50)_
 
 ---
 _2564 Lasciate ogni speranza, voi ch'entrate ! (64x50)_
-![Pasted image 20261213122837.png](/img/user/Pasted%20image%2020261213122837.png)
+![Pasted image 20261213122837.png](/img/user/md-images-helene/Pasted%20image%2020261213122837.png)
 
 
  _technique : sur papier, pigments poudre, médium acrylique, encre de chine.Vous qui entrez, perdez tout espoir.(Dante, La Divine Comédie)_
@@ -86,7 +86,7 @@ _2564 Lasciate ogni speranza, voi ch'entrate ! (64x50)_
 ---
 
  _2272 Orphée (50x20 )_
-![Pasted image 20261213122844.png](/img/user/Pasted%20image%2020261213122844.png)
+![Pasted image 20261213122844.png](/img/user/md-images-helene/Pasted%20image%2020261213122844.png)
 
 
 _Technique : pastels secs. J'adresserai mes paroles à ceux qui ont droit à cette révélation ; fermez les portes à tous les non-initiés, sans distinction ; mais toi, prête-moi ton attention. Je dirai la vérité et puissent les p__ensées précédemment admises dans ton cœur ne pas te priver de la vie précieuse. Contemple le verbe divin et prends la première place ; applique toute la force_ _intelligente de ton âme, puis_ _avance-toi, comme il faut, dans l'étroit sentier et considère l'unique roi du monde. Il est un, il existe par lui-même et toutes choses sont nées de lui seul. Il se meut à travers l'univers ; nul_ _mortel ne le voit, mais il les voit tous. C'est lui qui leur confère, après le bonheur, le malheur, la guerre sanglante et les douleurs affligeantes. En dehors de ce grand roi, il n'en est pas un_ _second. Pour moi, je ne le vois pas. Car les yeux des mortels n'ont tous que des prunelles mortelles, impuissantes pour apercevoir Zeus, maître de l'univers. Il s'appuie sur le ciel d'airain, prend_
@@ -99,7 +99,7 @@ _tombé dans le laite ! Adieu, sois heureux ! Prends le chemin dedroite vers les
 
 _2251 Lao Tseu (50x20)_ 
 
-![Pasted image 20261213122856.png](/img/user/Pasted%20image%2020261213122856.png)
+![Pasted image 20261213122856.png](/img/user/md-images-helene/Pasted%20image%2020261213122856.png)
 _Support papier, pigments poudre, médium acrylique. Lao Zi partit vers l'ouest. Il arriva une passe dont le gardien, Yin Xi (尹喜), lui demanda de laisser son enseignement par écrit : ce furent les 5500 caractères du De Dao Jing. Ensuite, il_
 
 _disparut._
@@ -107,14 +107,14 @@ _disparut._
 ---
 
 _1603 Horus, la clef de voûte (64x50)_ 
-![Pasted image 20261213122905.png](/img/user/Pasted%20image%2020261213122905.png)
+![Pasted image 20261213122905.png](/img/user/md-images-helene/Pasted%20image%2020261213122905.png)
 
 
 _Support papier, peinture acrylique. Et l'Éternel dit à Moïse: "Fais toi un serpent brûlant, et mets-le sur une perche; et il arrivera que quiconque sera mordu, et le regardera, vivra." (Nombres 21,8)._
 
 ---
 _1577 St Jean d'hiver (50x20)_
-![Pasted image 20261213122917.png](/img/user/Pasted%20image%2020261213122917.png)
+![Pasted image 20261213122917.png](/img/user/md-images-helene/Pasted%20image%2020261213122917.png)
 
 
 _Les héros et les génies séjournaient un temps sur la face de la lune tournée vers la terre pour revêtir un corps approprié à notre monde avant de s'y réincarner. Pour_ _les anciens Grecs, lors du solstice d'été, les âmes descendent du ciel sur la terre par la porte du Cancer, celle des hommes, et elles retournent de la terre au ciel au solstice d'hiver, par la porte_ _du Capricorne, celle des dieux. Sur la face de la lune tournée vers le ciel (gouffre d'Hécate), les âmes purifiaient leur corps astral avant de continuer leur_ _ascension céleste.(cf. Ech de Jac, Cercles divine comédie, Ech. Mithra.)Les emblèmes de la Basse-Egypte sont la couronne rouge et l'abeille (bity, biti). Les Egyptiens figuraient l'âme humaine sous la forme d'une abeille. Le défunt rejoint les dieux sous la forme de_ _l'insecte-ibat. Sophocle a dit des âmes : L'essaim des morts bourdonne et monte. L'abeille est identifiée à Demeter, déesse de la terre et des récoltes, où elle figure l'âme descendue aux Enfers. Les anciens donnaient le nom d'abeilles aux prêtresses de Cérès entant qu'elles_ _étaient chargées d'initier aux mystères de la déesse souterraine. Ils appelaient aussi abeille la lune qui préside à la génération et d'un autre nom taureau ; carle signe du Taureau est le point d'exaltation de la lune ; et comme les abeilles naissent des bœufs, on nomme Née des bœufs les âmes qui vont vers la génération et Voleur de bœufs le dieu qui connaît_ _les secrets de la génération. Sur la robe d'Artémis on peut voir sur les côtés, en alternance , une abeille et une fée (du grec phémé et du latin fabula, parole). L'abeille est une métaphore de la parole. Le mot abeille [en_ _hébreu, Dvora : Debora, Deborah, NDE] vient du phénicien Dbr qui veut dire parole. On appelait abeilles les prêtresses du Temple d'Artémis, les Pythonisses et tous ceux qui guérissaient par la p__arole. Assimilées à la parole l'abeille symbolise l'éloquence, l'intelligence et la poésie._
@@ -125,13 +125,13 @@ _Les prêtresses des Mystères (Rhéa, Déméter, Perséphone), étaient nommée
 
 _1573 Mnèmèion (64x50)_
 
-![Pasted image 20261213122933.png](/img/user/Pasted%20image%2020261213122933.png)
+![Pasted image 20261213122933.png](/img/user/md-images-helene/Pasted%20image%2020261213122933.png)
 
 _Le premier labyrinthe connu fut bâti en Égypte, vers l'an -1800, par Amenemhat III, de la 12ème dynastie. Composé de 2 fois 1500_ _pièces superposées, il se situait au dessus du lac Mœris, près de la ville des crocodiles (Abydos) où fut également bâti le Memnonium, qui abritait la tête d'Osiris. Hérodote (-420), écrivit que ce monument surpassait les pyramides. Un monument, pour les grecs, est ce qui demeure (**mânes**) et représente ce qui reste. La mémoire._
 
 ---
 _1570 Chrysalide (64x50)_
-![Pasted image 20261213123138.png](/img/user/Pasted%20image%2020261213123138.png)
+![Pasted image 20261213123138.png](/img/user/md-images-helene/Pasted%20image%2020261213123138.png)
 
 
 _«Alors que le temps n'existait pas», il y avait le Noun, Non Manifesté,_ _Océan immobile et sombre. La lumière n'existait pas. Au sein de cette étendue liquide, sommeillait Atoum, le Démiurge, inconscient de son existence. «Celui qui est venu à l'existence_ _de lui-même». Il signifie en même temps «ne pas être» et «être complet». Il représente les deux états de l'univers, potentiel et réalisé, la Totalité qui sommeille dans le Néant. En s'éveillant il prend conscience de sa différence (TSIM TSOUM ?), et se met à parler avec le Noun. Cette Parole, est le Verbe Créateur Originel qui projette la Création hors du Néant, et fait naître le cosmos hors_ _du Chaos. Ce démiurge est considéré comme le premier grand architecte._
@@ -143,22 +143,22 @@ _Tefnout est ma fille vivante, elle est avec son frère Chou. Il s'appelle Vie e
 ---
 
 _1550 Eclosion (64x50)_
-![Pasted image 20261213123149.png](/img/user/Pasted%20image%2020261213123149.png)
+![Pasted image 20261213123149.png](/img/user/md-images-helene/Pasted%20image%2020261213123149.png)
 
 
 ---
 
 _1013 Gourmandise (50x40)_
-![Pasted image 20261213123158.png](/img/user/Pasted%20image%2020261213123158.png)
+![Pasted image 20261213123158.png](/img/user/md-images-helene/Pasted%20image%2020261213123158.png)
 
 
 ----
  _0380 Méphistophélès, (64x50)_
-![Pasted image 20261213123211.png](/img/user/Pasted%20image%2020261213123211.png)
+![Pasted image 20261213123211.png](/img/user/md-images-helene/Pasted%20image%2020261213123211.png)
 
 
 ---
-![Pasted image 20261213123228.png](/img/user/Pasted%20image%2020261213123228.png)
+![Pasted image 20261213123228.png](/img/user/md-images-helene/Pasted%20image%2020261213123228.png)
 
 
 ---
@@ -166,24 +166,24 @@ _1013 Gourmandise (50x40)_
  _0380_ _Il sera retira en lui-même et le monde fût (Tsim Tsoum)(64x50)_
 
 ---
-![Pasted image 20261213123241.png](/img/user/Pasted%20image%2020261213123241.png)
+![Pasted image 20261213123241.png](/img/user/md-images-helene/Pasted%20image%2020261213123241.png)
 
 
 ---
 
 _Le mariage de Cécile et Franck à la Turbale_
 
-![Pasted image 20261213123251.png](/img/user/Pasted%20image%2020261213123251.png)
+![Pasted image 20261213123251.png](/img/user/md-images-helene/Pasted%20image%2020261213123251.png)
 
 ---
 _L'envol hyperboréen_
-![Pasted image 20261213123301.png](/img/user/Pasted%20image%2020261213123301.png)
+![Pasted image 20261213123301.png](/img/user/md-images-helene/Pasted%20image%2020261213123301.png)
 
 
 ---
 
 _LE VEILLEUR (64x50)_
-![Pasted image 20261213123311.png](/img/user/Pasted%20image%2020261213123311.png)
+![Pasted image 20261213123311.png](/img/user/md-images-helene/Pasted%20image%2020261213123311.png)
 
 
 _"Des mots traversent les cloisons de notre logis : égrégore, puis aussi fraternité résonnent de leurs échanges." Les confessions de Constance MOZART - mars_ _1783._
@@ -206,54 +206,54 @@ _En dévorant la chair du  fils de Zeus, les Titans avaient acquis une parcelle
 
 ------------
 _CHARON NOCHER DES ENFERS NAUTONIER DANTESQUE (64x50)_
-![Pasted image 20261213123332.png](/img/user/Pasted%20image%2020261213123332.png)
+![Pasted image 20261213123332.png](/img/user/md-images-helene/Pasted%20image%2020261213123332.png)
 
 
 ---
 
 _COEUR DANS LA GLACE (64x50)_
-![Pasted image 20261213123341.png](/img/user/Pasted%20image%2020261213123341.png)
+![Pasted image 20261213123341.png](/img/user/md-images-helene/Pasted%20image%2020261213123341.png)
 
 
 ---
 
 _FORET DE FEU (64x50)_
-![Pasted image 20261213123352.png](/img/user/Pasted%20image%2020261213123352.png)
+![Pasted image 20261213123352.png](/img/user/md-images-helene/Pasted%20image%2020261213123352.png)
 
 
 ---
 
 _LA BLESSURE (64x50)_
-![Pasted image 20261213123419.png](/img/user/Pasted%20image%2020261213123419.png)
+![Pasted image 20261213123419.png](/img/user/md-images-helene/Pasted%20image%2020261213123419.png)
 
 
 ---
 _Eveil au Clair matin (50x20)_
-![Pasted image 20261213123427.png](/img/user/Pasted%20image%2020261213123427.png)
+![Pasted image 20261213123427.png](/img/user/md-images-helene/Pasted%20image%2020261213123427.png)
 
 
 ---
 
 _DERNIER ADIEU (50x20)_
-![Pasted image 20261213123434.png](/img/user/Pasted%20image%2020261213123434.png)
+![Pasted image 20261213123434.png](/img/user/md-images-helene/Pasted%20image%2020261213123434.png)
 
 
 ---
 
 _REMINISCENCE (50x20)_
-![Pasted image 20261213123440.png](/img/user/Pasted%20image%2020261213123440.png)
+![Pasted image 20261213123440.png](/img/user/md-images-helene/Pasted%20image%2020261213123440.png)
 
 
 ---
 
 _LUEURS (50x20)_
-![Pasted image 20261213123447.png](/img/user/Pasted%20image%2020261213123447.png)
+![Pasted image 20261213123447.png](/img/user/md-images-helene/Pasted%20image%2020261213123447.png)
 
 
 ---
 
 _LE PORT DES ANCIENS (50x20)_
-![Pasted image 20261213123456.png](/img/user/Pasted%20image%2020261213123456.png)
+![Pasted image 20261213123456.png](/img/user/md-images-helene/Pasted%20image%2020261213123456.png)
 
 
 _HP Lovecraft invente une ville, Arkham, proche d'un port, Innsmouth, traversée par un fleuve, le Miskatonic, dotée d'une université dont la bibliothèque renferme des_
@@ -262,44 +262,44 @@ _grimoires terribles, le Necronomicon de l'Arabe fou Abdul Alhazred, les Manuscr
 
 ---
 _L'ENFANT (50x20)_
-![Pasted image 20261213123508.png](/img/user/Pasted%20image%2020261213123508.png)
+![Pasted image 20261213123508.png](/img/user/md-images-helene/Pasted%20image%2020261213123508.png)
 
 
 ---
 
 _LA MOISSON (50x20)_
-![Pasted image 20261213123518.png](/img/user/Pasted%20image%2020261213123518.png)
+![Pasted image 20261213123518.png](/img/user/md-images-helene/Pasted%20image%2020261213123518.png)
 
 
 ---
 
 _LE SEUIL (50x20) (VENDU)_
-![Pasted image 20261213123526.png](/img/user/Pasted%20image%2020261213123526.png)
+![Pasted image 20261213123526.png](/img/user/md-images-helene/Pasted%20image%2020261213123526.png)
 
 
 _Une perpendiculaire ne rencontre pas l'horizontale. mais la divise et la démultiplie en infinies transparences. Je ne fais ni une ni deux. Je demeure sur le seuil, et je parle de ses noces avec Christian RC._
 
 ---
 _LE DESIR 1 (64x50)_
-![Pasted image 20261213123541.png](/img/user/Pasted%20image%2020261213123541.png)
+![Pasted image 20261213123541.png](/img/user/md-images-helene/Pasted%20image%2020261213123541.png)
 
 
 ---
 
  _LE DESIR 2 (64x50)_
-![Pasted image 20261213123556.png](/img/user/Pasted%20image%2020261213123556.png)
+![Pasted image 20261213123556.png](/img/user/md-images-helene/Pasted%20image%2020261213123556.png)
 
 
 ---
 
  _LE DESIR 3 (64x50)_
-![Pasted image 20261213123604.png](/img/user/Pasted%20image%2020261213123604.png)
+![Pasted image 20261213123604.png](/img/user/md-images-helene/Pasted%20image%2020261213123604.png)
 
 
 
 ---
 _LES MANES (64x50)_
-![Pasted image 20261213123616.png](/img/user/Pasted%20image%2020261213123616.png)
+![Pasted image 20261213123616.png](/img/user/md-images-helene/Pasted%20image%2020261213123616.png)
 
 
 _1961 11 11 Orphée la petite route dans la nuit, la maison, je suis invisible._
@@ -330,7 +330,7 @@ _La lumière d'une vallée s'étageant doucement jusqu'à l'écume de l'océan S
 
 ---
 _LE VOILE D'ISIS 1 (64x50)_
-![Pasted image 20261213123628.png](/img/user/Pasted%20image%2020261213123628.png)
+![Pasted image 20261213123628.png](/img/user/md-images-helene/Pasted%20image%2020261213123628.png)
 
 
 _« Au commencement était la parole.» C'est ainsi que l'homme vivait dans l'intimité de la Parole jusqu'à ce que la « chute » ne l'en éloignât. Alors ils entendirent la voix de l'Éternel, qui_ _parcourait le jardin vers le soir, et ils se cachèrent au milieu des arbres du jardin. Et Il dit : « Le sol sera maudit à cause de toi, tu es poussière, et tu retourneras dans la poussière. ». Il_ _leur fit des habits de peau, et les en revêtit. C'est ainsi que l'homme tint son âme cachée et silencieuse, au plus profond de lui-même, et que la parole devint inaudible. Ne pas manger les fruits de la connaissance ou Ne pas s'attacher aux effets de nos actes. Responsables sans attachement émotionnel. Vivre l'instant présent (Cf. Georges Ivanovitch Gurdjieff , Jiddu Krisnamurti)_
@@ -340,7 +340,7 @@ _Le vivant ne s'attache pas aux choses mortes. Laissez les morts enterrer les mo
 ---
 
  _LE VOILE D'ISIS 2 (64x50)_
-![Pasted image 20261213123641.png](/img/user/Pasted%20image%2020261213123641.png)
+![Pasted image 20261213123641.png](/img/user/md-images-helene/Pasted%20image%2020261213123641.png)
 
 
 _Lorsque j'étais un petit enfant et que j'habitais dans le royaume de la maison de mon Père, et que je trouvais mon bonheur dans la richesse et la splendeur de ceux qui m'élevaient, mes parents m'envoyèrent de l'Orient, notre patrie, avec des vivres pour le voyage. Des richesses de notre trésor, ils m'attachèrent un fardeau grand et pourtant léger, si bien que je_ _pouvais le porter à moi seul : or de Beth Ellâgé, argent du Gazak, rubis de l'Inde et agates de Beth Koushân, et ils me munirent de diamants adamantins. Ils me retirèrent la robe de gloire que dans_ _leur amour ils avaient faite pour moi, et mon manteau de pourpre, tissé sur mesure à ma taille, et ils conclurent un traité avec moi, et ils l'écrivirent dans mon cœur pour qu'il me fût impossible_ _de l'oublier : « si tu descends en Egypte et si tu rapportes la Perle unique, celle qui se trouve au milieu de la mer encerclée du dragon_ _à bruyante haleine, tu revêtiras de nouveau ta robe de gloire_ _te ton manteau par-dessus, et avec ton frère, le plus proche de nous par le rang, tu seras l'héritier de notre royaume »._
@@ -356,7 +356,7 @@ _Evangile de Thomas, 61 – Ce qui n'est pas divisé sera empli de lumière, tan
 ---
 
  _LE VOILE D'ISIS 3 (64x50)_
-![Pasted image 20261213123655.png](/img/user/Pasted%20image%2020261213123655.png)
+![Pasted image 20261213123655.png](/img/user/md-images-helene/Pasted%20image%2020261213123655.png)
 
 
 _Saint Ephrem priez pour nous. Amen._
@@ -378,7 +378,7 @@ _**V.** Admirons maintenant ce trésor, c'est-à-dire la perle, qui est sortie d
 ---
 
 _LE VEHICULE DE DIAMANT_
-![Pasted image 20261213123714.png](/img/user/Pasted%20image%2020261213123714.png)
+![Pasted image 20261213123714.png](/img/user/md-images-helene/Pasted%20image%2020261213123714.png)
 
 
 _Tout est harmonie, c'est-à-dire dosage. Les différents dosages ne sont qu'une même harmonie dont les modalités, par ordre de_ _complication croissante figurant la disposition interne de l'harmonie universelle._
@@ -400,7 +400,7 @@ _L'offrande que fait le roi sur l'autel devant le symbole solaire n'est que le j
 ---
 
 _un seul souvenir démultiplié en infinies transparences_
-![Pasted image 20261213123725.png](/img/user/Pasted%20image%2020261213123725.png)
+![Pasted image 20261213123725.png](/img/user/md-images-helene/Pasted%20image%2020261213123725.png)
 
 
 _« Il est vrai, sans mensonge, certain, & très véritable. Ce qui est en bas, est comme ce qui est en haut :et ce qui est en haut est comme ce qui est en bas, pour faire les miracles d'une seule chose. Et comme toutes les choses ont été, & sont venue d'un, par la méditation d'un :ainsi toutes les choses ont été nées de cette chose unique, par adaptation. Le soleil en est le père, la lune est sa mère, le vent l'a porté dans son ventre ; la Terre est sa nourrice. Le père de tout le telesme de tout le monde est ici. Sa force ou puissance est entière, si elle est convertie en terre. Tu sépareras la terre du feu, le subtil de l'épais doucement, avec grande industrie. Il monte de la terre au ciel, et derechef il descend en terre,& il reçoit la force des choses supérieures et inférieures. Tu auras par ce moyen la gloire de tout le monde ; et pour cela toute obscurité s'enfuira de toi. C'est la force forte de toute force : car elle vaincra toute chose subtile, et pénétrera toute chose solide. Ainsi le monde a été créé. De ceci seront & sortiront d'admirables adaptations, desquelles le moyen en est ici. C'est pourquoi j'ai été appelé Hermès Trismégiste, ayant les trois parties de la philosophie de tout le monde. Ce que j'ai dit de l'opération du Soleil est accompli, et parachevé. »_
@@ -423,7 +423,7 @@ _« Il est vrai, sans mensonge, certain, & très véritable. Ce qui est en bas, 
 
 ![Pasted image 20261213091715.png](/img/user/md-images-helene/Pasted%20image%2020261213091715.png)
 
-![Pasted image 20261213130836.png](/img/user/Pasted%20image%2020261213130836.png)
+![Pasted image 20261213130836.png](/img/user/md-images-helene/Pasted%20image%2020261213130836.png)
 
 ![Pasted image 20261213091738.png](/img/user/md-images-helene/Pasted%20image%2020261213091738.png)
 
