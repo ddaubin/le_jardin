@@ -477,7 +477,7 @@ _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière ju
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
 
    
-#  **2.Les Trois Assassins et leurs outils** 
+######  2.Les Trois Assassins et leurs outils 
 { #Assassins}
 
 Les Trois Assassins représentent les forces psychiques destructrices qui tuent symboliquement Hiram, l’archétype du principe créateur :  
@@ -488,7 +488,7 @@ L’initié doit identifier et neutraliser ces forces en lui-même pour restaure
 « La faute naît quand la force, l’intelligence et la rectitude cessent d’être alignées. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
-#  **3.Noms Symboliques et Mots Sacrés** 
+######  3.Noms Symboliques et Mots Sacrés 
 { #Noms}
 
 Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :  
@@ -506,7 +506,7 @@ Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :
 Chaque nom, chaque variante, est un miroir de qualités et défauts intérieurs à observer et transcender.  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]
  
-#  **4.Exposition des Têtes** 
+###### 4.Exposition des Têtes 
 { #Exposition}
 
 Les squelettes exposés symbolisent les passions mortes et servent de memento mort initiatique :  
@@ -516,7 +516,7 @@ Ils préparent l’émergence du pardon initiatique, non moral ou sentimental.
 « Voir la faute réduite à un squelette, c’est apprendre que la vengeance n’a plus de pouvoir. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
  
-#  **5.Zèle, Nombre 15 et Lumière Punitive**  ^Zele 
+######  5.Zèle, Nombre 15 et Lumière Punitive  ^Zele 
 Trois principes structurent le degré :  
 **Zèle** : Énergie ardente dirigée vers la justice et la recherche de la vérité – feu intérieur purifié.  
 **Nombre 15** : Plénitude et convergence des forces passage de la quête individuelle à l’œuvre collective  
@@ -525,7 +525,7 @@ Trois principes structurent le degré :
 « La lumière n’est punitive que pour celui qui refuse de voir. Pour celui qui accepte, elle devient guérison. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]]  
    
-#  **6. Le Pardon** 
+######  6. Le Pardon 
 { #Pardon}
 
 Le pardon est secondaire dans le degré mais émerge comme **conséquence naturelle** :  
@@ -535,7 +535,7 @@ Il signe la purification et la maîtrise des passions intérieures.
 « Le pardon n’est pas un choix moral : c’est le signe qu’une passion ne nous possède plus. »  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
-#  **7. Cycle Philosophique et Mythologies**  ^Cycle 
+######  7. Cycle Philosophique et Mythologies  ^Cycle 
 Le degré s’inscrit dans ton cycle complet :  
 _Logos_ : Parole créatrice et conscience de soi.  
 _L’homme et son ange_ : Dialogue intérieur, discernement moral et éthique.  
