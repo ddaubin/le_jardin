@@ -464,10 +464,10 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^5.Zèle, Nombre 15 et Lumière Punitive\| 5.Zèle, Nombre 15 et Lumière Punitive]]
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^6. Le Pardon\| 6. Le Pardon]]
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^7. Cycle Philosophique et Mythologies\| 7. Cycle Philosophique et Mythologies]]
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
-   
-###### 1-morale et ethique
 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
+ 
+###### 1-morale et ethique
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
 La morale correspond à l’ensemble des règles héritées, imposées par la tradition ou le groupe, tandis que l’éthique est le discernement personnel permettant de juger et d’agir en conformité avec la justice intérieure.  
 « La morale empêche la chute ; l’éthique élève. »  
@@ -478,7 +478,6 @@ La transition morale → éthique est le passage de la simple obéissance à la 
 _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière juste ?” correspond à l’éthique._  
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
 
-   
 ###### 2-Les Trois Assassins et leurs outils
 
 Les Trois Assassins représentent les forces psychiques destructrices qui tuent symboliquement Hiram, l’archétype du principe créateur :  
@@ -490,8 +489,6 @@ L’initié doit identifier et neutraliser ces forces en lui-même pour restaure
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\|↑ Retour au Menu]] 
    
 ######  3.Noms Symboliques et Mots Sacrés
-{ #639057}
-
 
 Les noms et mots servent de repères initiatiques et d’ancrages mémoriels :  
 **Jehova** : Justice transcendante.  
