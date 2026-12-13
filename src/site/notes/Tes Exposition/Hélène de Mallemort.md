@@ -423,8 +423,8 @@ _« Il est vrai, sans mensonge, certain, & très véritable. Ce qui est en bas, 
 
 ![Pasted image 20261213091715.png](/img/user/md-images-helene/Pasted%20image%2020261213091715.png)
 
+![Pasted image 20261213130836.png](/img/user/Pasted%20image%2020261213130836.png)
 
-![](https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s03269b2503e9a3f7/image/ie6c24abc713864cd/version/1771092170/image.jpg)
 ![Pasted image 20261213091738.png](/img/user/md-images-helene/Pasted%20image%2020261213091738.png)
 
 ![Pasted image 20261213091755.png](/img/user/md-images-helene/Pasted%20image%2020261213091755.png)
