@@ -451,8 +451,6 @@ Justice et rectification
 Transformation intérieure  
 Symbolisme des nombres, noms, lieux et objets  
 Quête initiatique face aux forces destructrices (assassins, passions)  
-###### Menu 
-{ #Menu}
 
 
 
@@ -475,6 +473,9 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 ###### Morale 
 { #Menu1}
 
+
+###### Menu 
+{ #Menu}
 
 
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
