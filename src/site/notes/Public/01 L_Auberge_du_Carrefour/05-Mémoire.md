@@ -975,5 +975,51 @@ Quand vous voudrez reprendre, on pourra soit :
 * soit au contraire formaliser proprement un petit modèle cohérent sans surcharge symbolique.
 Et entre les deux, il y a aussi l’option la plus importante : laisser certaines intuitions faire leur travail sans les forcer à devenir système tout de suite.
 
+  
+MNEMEION
+
+
+MNEMEION
+Durlingtown
+Merle
+Debray
+Nerisson
+Grezes
+Andrieu
+Couret Fieschi Miguelgorri
+BUDOS
+Clément V !
+
+Entre les bâtiments de France et les sources de Bordeaux 
+
+novembre 2008
+
+![Pasted image 20261213135000.png](/img/user/md-images/Pasted%20image%2020261213135000.png)
+Bernes-Lasserre
+###### Jeanne de St Palais
+Les vacances de tante jeanne
+Les lettres de Cuba
+L'espagne
+L'angleterre
+L'allemagne
+La suisse
+L'Italie
+cahiers de voyage
+Lettres de Cuba
+###### Lacassaigne 1600-1800
+Tauzin 1800-1900
+Peydecastain 1900-2000
+Labyrinthe
+Car l'âme de l'homme ..
+IA
+lao tseu
+rit elu 15
+Bibliographie
+Prive
+![Pasted image 20261213135324.png](/img/user/md-images/Pasted%20image%2020261213135324.png)
+Liens
+page-d-accueil
+
+
 ---
 **Parents :** [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]]

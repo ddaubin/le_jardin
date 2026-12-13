@@ -762,4 +762,4 @@ du Rite Ancien et Primitif de Memphis-Misraïm
 travaillent sur l'ésotérisme, la philosophie et le symbolisme.
 
 ---
-**Parents :** [[Public/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]]
+**Parents :** [[Public/12 Vrac/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]]

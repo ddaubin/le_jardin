@@ -22,6 +22,27 @@ Le Diélectrique d'Atoum, Maât et l'Hymne de la Perle
 * **Enfants :** `Éternité Archétypale vs Immortalité Historique`, `La Batterie d'Atoum (Le Diélectrique)`, `Le Cycle de la Perle Primordiale`
 * **Lien Pivot :** `Maât (La Constante / Le Nombre)` <-> `Shou (Le Souffle / La Force)`
 
+Le Laboratoire a fourni la clé de l'oratoire
+La clé du coffre aux secrets.
+La clef de voute est au centre vortex du labyrinthe
+20081026-la-prière  Psalmodie
+Le rosaire à perte de vue. éternelle persévérance de la veille
+Les incantations, comme une navette tissent la matrice des divinités tantriques.
+La carte n'est pas le territoire.  
+La parole sépare, ment.  
+Le mensonge est créateur.  
+Maya.  
+L’intention est pure, elle n'a ni histoire ni sens.  
+La géométrie est pure, elle n'a ni histoire ni sens.  
+La parole est composé de leur mélange.  
+Le sens est son histoire.
+**La porte**
+Comme la Parole La porte sépare ce qu'elle unit et unit ce qu'elle sépare
+L'extérieur est pur L'intérieur est pur 
+Le gardien égrêgorien veille sur le seuil à la croisée impure des chemins
+ni vivant ni mort
+_**Tao Te King**_
+Une maison est percée de portes et fenêtres c'est encore le vide qui permet l'usage de la maison. Ainsi “ce qui est” constitue la possibilité de toute chose ; “ce qui n'est pas” constitue sa fonction.”(Lao Tseu. Tao Te King, XI)
 
 ---
 **Parents :** [[Jardin\|Jardin]]

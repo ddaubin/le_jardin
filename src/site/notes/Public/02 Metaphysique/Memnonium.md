@@ -7,7 +7,7 @@ Les premiers monuments étaient généralement funéraires, le grec appelant d�
 La racine indo-européenne "mane" qui signifie "rester, demeurer". Cette même racine adonné le grec ancien "meno" et "mimno", proches de "meneme", la mémoire, ainsi que le latin 
 "maneo", je demeure.( "rémanent", "to remain" et "das Mahnmal", le monument.) Mnếmê Fille de Mnémosyné et Zeus Soeur de Aoedé et Mélété. Les Muses seront au nombre de trois, à l'origine. Elles s'appelleront Mélété (la Pratique), Mnémé (la Mémoire) et Aoedé (le Chant) et seront identifiées à la musique et à la littérature. Leur domaine s'étendra ensuite à l'histoire, la philosophie et l'astronomie. Les poètes leur attribueront leur inspiration et invoqueront leur aide. Le nom de la MuseMnémé (la Mémoire) nous rappelle que les premiers poètes ne possédaient pas de livres. Les Muses seront souvent représentées pourvues d'ailes. Elles habiteront les montagnes,notamment celles de l'Hélicon, près d'Ascra en Béotie, et de Piérie, près de l'Olympe.Pausanias raconte que les Aloades seront les premiers à leur rendre un culte sur l'Hélicon.Les habitants de Delphes leur appelleront d'Aiguë (Nété), Médiane (Mésè) et Grave(Hypatè), le nom des trois cordes des premières lyres.
 
-![Pasted image 20261213132524.png\|190](/img/user/Pasted%20image%2020261213132524.png)
+![Pasted image 20261213132524.png\|190](/img/user/md-images/Pasted%20image%2020261213132524.png)
 **La marche du pèlerin**
 Dans le rite, la réitération du geste est magie parce qu’elle jette un pont entre le spéculatif et l’opératif. En réactualisant le pèlerinage de l’âme, il vivifie la mémoire du temple. Les pas, sont les premiers d’un long pèlerinage à la recherche de ma mémoire perdue.
 Selon Platon, dans le Critias, le prêtre égyptien de Saïs dit : 

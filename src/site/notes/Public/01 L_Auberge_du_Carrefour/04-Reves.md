@@ -26,7 +26,7 @@ j'en ai omis quelques-uns que je rajouterai éventuellement plus tard. Je les cl
 #06,5 ans - le cirque des eaux bonnes  
 #07 ans les voyages aériens  
 #07 ans -le départ du boucau  
-[#15-la](#15-la) voute de Mantet  
+- [#15-la](#15-la) voute de Mantet  
 #16 ans -le baiser de la femme voilée  
 [#17-le](#17-le) djinn de saturne  
 [#19-villes](#19-villes) et palais labyrinthes  
