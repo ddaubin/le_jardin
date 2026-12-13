@@ -457,9 +457,9 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu1\| morale et ethique]]
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^morale et ethique\| morale et ethique]]
 
-[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu2\| Les Trois Assassins]] 
+[[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Les Trois Assassins et leurs outils\| Les Trois Assassins et leurs outils]] 
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu3\| Noms Symboliques et Mots Sacrés]]
 
@@ -473,9 +473,7 @@ Quête initiatique face aux forces destructrices (assassins, passions)
 
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
    
-###### morale et ethique 
-{ #Menu1}
-
+###### morale et ethique
 
 La distinction entre **morale** et **éthique** est essentielle pour comprendre le fonctionnement initiatique des Élus des Quinze.  
 La morale correspond à l’ensemble des règles héritées, imposées par la tradition ou le groupe, tandis que l’éthique est le discernement personnel permettant de juger et d’agir en conformité avec la justice intérieure.  
@@ -488,9 +486,7 @@ _Note 1 : “Tu dois” correspond à la morale ; “Comment agir de manière ju
 [[Public/01 L_Auberge_du_Carrefour/01-Dans les caves#^Menu\| Retour au Menu]]
 
    
-###### Les Trois Assassins et leurs outils 
-{ #Menu2}
-
+###### Les Trois Assassins et leurs outils
 
 Les Trois Assassins représentent les forces psychiques destructrices qui tuent symboliquement Hiram, l’archétype du principe créateur :  
 **Abiram Akyrop / Jubulum Akyrop / Hoben** (Orient) : Orgueil – outil symbolique : maillet brut – représente l’orgueil et la force brute mal dirigée.  
