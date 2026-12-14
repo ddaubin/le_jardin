@@ -10,7 +10,9 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 **PIERRE BERNARD LOISEAU**  – Chercheur à l’IRESI –
 
  
+<details on>
 <summary><strong>📄 Cliquez pour afficher le document PDF</strong></summary>
  <br> 
  <iframe src="https://1drv.ms/b/c/400b33a9e909e732/IQQSxhPGBwTNQZy3LSakTxA6AYv1UorVkart19znawfY868" width="100%" height="600px" frameborder="0" loading="lazy" title="Document PDF"> </iframe> 
+ </detaisl>
  
