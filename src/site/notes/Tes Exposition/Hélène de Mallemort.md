@@ -19,33 +19,33 @@ _Le reste_ _est anecdotique._
 _Les œuvres qui suivent, sont de ma très chère cousine, Hélène de Mallemort  
 ___
 _Le maître de sagesse_
-![Pasted image 20261213005540.png](/img/user/md-images-helene/Pasted%20image%2020261213005540.png)
+![Pasted image 20261213005540.webp](/img/user/md-images-helene/Pasted%20image%2020261213005540.webp)
 _Je ne suis ni ceci, ni cela, ni ici, ni là, ni avant, ni après, ni maintenant, ni à jamais. On ne voit que la trace de mes pas. Ils tissent le voile qui me soustrait de ton regard._
 
 ---
 _In memoriam_
-![Pasted image 20261213005827.png](/img/user/md-images-helene/Pasted%20image%2020261213005827.png)
+![Pasted image 20261213005827.webp](/img/user/md-images-helene/Pasted%20image%2020261213005827.webp)
 _Une pensée pour L._
 
 ---
 
 _Les enfants de la terre_
-![Pasted image 20261213005937.png](/img/user/md-images-helene/Pasted%20image%2020261213005937.png)
+![Pasted image 20261213005937.webp](/img/user/md-images-helene/Pasted%20image%2020261213005937.webp)
 _Port de Madras, L'arrivée de Thomas_
-![Pasted image 20261213005947.png](/img/user/md-images-helene/Pasted%20image%2020261213005947.png)
+![Pasted image 20261213005947.webp](/img/user/md-images-helene/Pasted%20image%2020261213005947.webp)
 _Encore enfant, je vivais dans mon royaume, la maison de mon Père, jouissant de l'abondance des richesses que me prodiguaient mes parents, lorsqu'ils m'envoyèrent, après m'avoir équipé, loin de_ _l'Orient, ma patrie._
 
 ---
 
 _Khéprer de Maat_
-![Pasted image 20261213005955.png](/img/user/md-images-helene/Pasted%20image%2020261213005955.png)
+![Pasted image 20261213005955.webp](/img/user/md-images-helene/Pasted%20image%2020261213005955.webp)
 _Le scarabée était vénéré sous le nom de "Celui qui sort de la Terre", nom ayant la même sonorité que le concept signifiant "venir au monde sous une forme donnée". La_ _couleur noire du scarabée est celle de la terre fertile et évoque la vie jaillissant du néant (la couleur du deuil est le blanc). Dieu solaire par excellence, dès l'Epoque Archaïque, il est identifié_
 
 _à Atoum à Héliopolis, et en tant que dieu solaire naissant, il est doté d'ailes de faucon. L'action de pétrir sa boule qui donnera la vie est un acte réalisé également par le dieu bélier Khnoum, dieu_ _créateur de la vie, générateur des espèces vivantes modelant sur son tour l'œuf dont toute vie doit sortir. Le cercle fournit une symbolique lié à la vie, à la mort, à l'éternité…, pour les Égyptiens la principale peur était le retour au chaos initial. Ce chaos, d'où les dieux avaient_ _fait surgir le monde vivant et organisé pouvait à chaque instant prendre le dessus. Une seule solution : le maintien de l'ordre, de Maât. L'amulette du scarabée avait un sens protecteur et dans l'au-delà, il devient un symbole protecteur assistant l'âme des défunts. On voit des scarabées portant sur leur face intérieure le chapitre 30B_ _du Livre des Morts contenant la formule par laquelle le défunt recommande à son cœur, siège de la pensée, de ne pas témoigner contre lui au cours de la psychostasie. De même que le scarabée (Osiris), les hommes aussi devaient passer par un stade mort, semblable à sa nymphe (momie), préparant à une résurrection solaire. C'est autour de cette idée de victoire sur l__a mort, de triomphe de l'Ordre, à laquelle ils attachèrent un intérêt passionné, que s'organisa tout le système religieux des Egyptiens._
 
 _MAJ 13 Mars 2014_
 _Biblos, L'aube dorée._
-![Pasted image 20261213122751.png](/img/user/md-images-helene/Pasted%20image%2020261213122751.png)
+![Pasted image 20261213122751.webp](/img/user/md-images-helene/Pasted%20image%2020261213122751.webp)
 
 
  _Les Phéniciens n'ont pas inventé le principe de l'alphabet, mais l'alphabet phénicien, inventé il y a 3000 ans, est l'ancêtre de presque tous les systèmes alphabétiques_ _du monde. Le port de Byblos, grand carrefour commercial depuis le IVe millénaire av. J.-C., est relayé, après la fin du IIIe millénaire, par la ville de Tyr : c'est de là qu'est diffusé l'alphabet_ _phénicien. Les marchands, marins et caravaniers, contribuent à faire connaître au loin cette technique révolutionnaire. L'écriture phénicienne a donné naissance :_
@@ -60,25 +60,25 @@ _L'invention des sémites du Levant a connu un destin fabuleux sur toute la plan
 
 _L'appel du Balaguère_
 
-![Pasted image 20261213122803.png](/img/user/md-images-helene/Pasted%20image%2020261213122803.png)
+![Pasted image 20261213122803.webp](/img/user/md-images-helene/Pasted%20image%2020261213122803.webp)
 
 ---
 
 _Prémices à l'aube d'or (64x50)_
-![Pasted image 20261213122814.png](/img/user/md-images-helene/Pasted%20image%2020261213122814.png)
+![Pasted image 20261213122814.webp](/img/user/md-images-helene/Pasted%20image%2020261213122814.webp)
 
 
 ---
 
 _Pas de deux sur un bassin de Jouvence (64x50)_
-![Pasted image 20261213122826.png](/img/user/md-images-helene/Pasted%20image%2020261213122826.png)
+![Pasted image 20261213122826.webp](/img/user/md-images-helene/Pasted%20image%2020261213122826.webp)
 
 
 _Pas de deux sur un bassin de Jouvence (64x50)_
 
 ---
 _2564 Lasciate ogni speranza, voi ch'entrate ! (64x50)_
-![Pasted image 20261213122837.png](/img/user/md-images-helene/Pasted%20image%2020261213122837.png)
+![Pasted image 20261213122837.webp](/img/user/md-images-helene/Pasted%20image%2020261213122837.webp)
 
 
  _technique : sur papier, pigments poudre, médium acrylique, encre de chine.Vous qui entrez, perdez tout espoir.(Dante, La Divine Comédie)_
@@ -86,7 +86,7 @@ _2564 Lasciate ogni speranza, voi ch'entrate ! (64x50)_
 ---
 
  _2272 Orphée (50x20 )_
-![Pasted image 20261213122844.png](/img/user/md-images-helene/Pasted%20image%2020261213122844.png)
+![Pasted image 20261213122844.webp](/img/user/md-images-helene/Pasted%20image%2020261213122844.webp)
 
 
 _Technique : pastels secs. J'adresserai mes paroles à ceux qui ont droit à cette révélation ; fermez les portes à tous les non-initiés, sans distinction ; mais toi, prête-moi ton attention. Je dirai la vérité et puissent les p__ensées précédemment admises dans ton cœur ne pas te priver de la vie précieuse. Contemple le verbe divin et prends la première place ; applique toute la force_ _intelligente de ton âme, puis_ _avance-toi, comme il faut, dans l'étroit sentier et considère l'unique roi du monde. Il est un, il existe par lui-même et toutes choses sont nées de lui seul. Il se meut à travers l'univers ; nul_ _mortel ne le voit, mais il les voit tous. C'est lui qui leur confère, après le bonheur, le malheur, la guerre sanglante et les douleurs affligeantes. En dehors de ce grand roi, il n'en est pas un_ _second. Pour moi, je ne le vois pas. Car les yeux des mortels n'ont tous que des prunelles mortelles, impuissantes pour apercevoir Zeus, maître de l'univers. Il s'appuie sur le ciel d'airain, prend_
@@ -99,7 +99,7 @@ _tombé dans le laite ! Adieu, sois heureux ! Prends le chemin dedroite vers les
 
 _2251 Lao Tseu (50x20)_ 
 
-![Pasted image 20261213122856.png](/img/user/md-images-helene/Pasted%20image%2020261213122856.png)
+![Pasted image 20261213122856.webp](/img/user/md-images-helene/Pasted%20image%2020261213122856.webp)
 _Support papier, pigments poudre, médium acrylique. Lao Zi partit vers l'ouest. Il arriva une passe dont le gardien, Yin Xi (尹喜), lui demanda de laisser son enseignement par écrit : ce furent les 5500 caractères du De Dao Jing. Ensuite, il_
 
 _disparut._
@@ -107,14 +107,14 @@ _disparut._
 ---
 
 _1603 Horus, la clef de voûte (64x50)_ 
-![Pasted image 20261213122905.png](/img/user/md-images-helene/Pasted%20image%2020261213122905.png)
+![Pasted image 20261213122905.webp](/img/user/md-images-helene/Pasted%20image%2020261213122905.webp)
 
 
 _Support papier, peinture acrylique. Et l'Éternel dit à Moïse: "Fais toi un serpent brûlant, et mets-le sur une perche; et il arrivera que quiconque sera mordu, et le regardera, vivra." (Nombres 21,8)._
 
 ---
 _1577 St Jean d'hiver (50x20)_
-![Pasted image 20261213122917.png](/img/user/md-images-helene/Pasted%20image%2020261213122917.png)
+![Pasted image 20261213122917.webp](/img/user/md-images-helene/Pasted%20image%2020261213122917.webp)
 
 
 _Les héros et les génies séjournaient un temps sur la face de la lune tournée vers la terre pour revêtir un corps approprié à notre monde avant de s'y réincarner. Pour_ _les anciens Grecs, lors du solstice d'été, les âmes descendent du ciel sur la terre par la porte du Cancer, celle des hommes, et elles retournent de la terre au ciel au solstice d'hiver, par la porte_ _du Capricorne, celle des dieux. Sur la face de la lune tournée vers le ciel (gouffre d'Hécate), les âmes purifiaient leur corps astral avant de continuer leur_ _ascension céleste.(cf. Ech de Jac, Cercles divine comédie, Ech. Mithra.)Les emblèmes de la Basse-Egypte sont la couronne rouge et l'abeille (bity, biti). Les Egyptiens figuraient l'âme humaine sous la forme d'une abeille. Le défunt rejoint les dieux sous la forme de_ _l'insecte-ibat. Sophocle a dit des âmes : L'essaim des morts bourdonne et monte. L'abeille est identifiée à Demeter, déesse de la terre et des récoltes, où elle figure l'âme descendue aux Enfers. Les anciens donnaient le nom d'abeilles aux prêtresses de Cérès entant qu'elles_ _étaient chargées d'initier aux mystères de la déesse souterraine. Ils appelaient aussi abeille la lune qui préside à la génération et d'un autre nom taureau ; carle signe du Taureau est le point d'exaltation de la lune ; et comme les abeilles naissent des bœufs, on nomme Née des bœufs les âmes qui vont vers la génération et Voleur de bœufs le dieu qui connaît_ _les secrets de la génération. Sur la robe d'Artémis on peut voir sur les côtés, en alternance , une abeille et une fée (du grec phémé et du latin fabula, parole). L'abeille est une métaphore de la parole. Le mot abeille [en_ _hébreu, Dvora : Debora, Deborah, NDE] vient du phénicien Dbr qui veut dire parole. On appelait abeilles les prêtresses du Temple d'Artémis, les Pythonisses et tous ceux qui guérissaient par la p__arole. Assimilées à la parole l'abeille symbolise l'éloquence, l'intelligence et la poésie._
@@ -125,13 +125,13 @@ _Les prêtresses des Mystères (Rhéa, Déméter, Perséphone), étaient nommée
 
 _1573 Mnèmèion (64x50)_
 
-![Pasted image 20261213122933.png](/img/user/md-images-helene/Pasted%20image%2020261213122933.png)
+![Pasted image 20261213122933.webp](/img/user/md-images-helene/Pasted%20image%2020261213122933.webp)
 
 _Le premier labyrinthe connu fut bâti en Égypte, vers l'an -1800, par Amenemhat III, de la 12ème dynastie. Composé de 2 fois 1500_ _pièces superposées, il se situait au dessus du lac Mœris, près de la ville des crocodiles (Abydos) où fut également bâti le Memnonium, qui abritait la tête d'Osiris. Hérodote (-420), écrivit que ce monument surpassait les pyramides. Un monument, pour les grecs, est ce qui demeure (**mânes**) et représente ce qui reste. La mémoire._
 
 ---
 _1570 Chrysalide (64x50)_
-![Pasted image 20261213123138.png](/img/user/md-images-helene/Pasted%20image%2020261213123138.png)
+![Pasted image 20261213123138.webp](/img/user/md-images-helene/Pasted%20image%2020261213123138.webp)
 
 
 _«Alors que le temps n'existait pas», il y avait le Noun, Non Manifesté,_ _Océan immobile et sombre. La lumière n'existait pas. Au sein de cette étendue liquide, sommeillait Atoum, le Démiurge, inconscient de son existence. «Celui qui est venu à l'existence_ _de lui-même». Il signifie en même temps «ne pas être» et «être complet». Il représente les deux états de l'univers, potentiel et réalisé, la Totalité qui sommeille dans le Néant. En s'éveillant il prend conscience de sa différence (TSIM TSOUM ?), et se met à parler avec le Noun. Cette Parole, est le Verbe Créateur Originel qui projette la Création hors du Néant, et fait naître le cosmos hors_ _du Chaos. Ce démiurge est considéré comme le premier grand architecte._
@@ -143,22 +143,22 @@ _Tefnout est ma fille vivante, elle est avec son frère Chou. Il s'appelle Vie e
 ---
 
 _1550 Eclosion (64x50)_
-![Pasted image 20261213123149.png](/img/user/md-images-helene/Pasted%20image%2020261213123149.png)
+![Pasted image 20261213123149.webp](/img/user/md-images-helene/Pasted%20image%2020261213123149.webp)
 
 
 ---
 
 _1013 Gourmandise (50x40)_
-![Pasted image 20261213123158.png](/img/user/md-images-helene/Pasted%20image%2020261213123158.png)
+![Pasted image 20261213123158.webp](/img/user/md-images-helene/Pasted%20image%2020261213123158.webp)
 
 
 ----
  _0380 Méphistophélès, (64x50)_
-![Pasted image 20261213123211.png](/img/user/md-images-helene/Pasted%20image%2020261213123211.png)
+![Pasted image 20261213123211.webp](/img/user/md-images-helene/Pasted%20image%2020261213123211.webp)
 
 
 ---
-![Pasted image 20261213123228.png](/img/user/md-images-helene/Pasted%20image%2020261213123228.png)
+![Pasted image 20261213123228.webp](/img/user/md-images-helene/Pasted%20image%2020261213123228.webp)
 
 
 ---
@@ -166,24 +166,24 @@ _1013 Gourmandise (50x40)_
  _0380_ _Il sera retira en lui-même et le monde fût (Tsim Tsoum)(64x50)_
 
 ---
-![Pasted image 20261213123241.png](/img/user/md-images-helene/Pasted%20image%2020261213123241.png)
+![Pasted image 20261213123241.webp](/img/user/md-images-helene/Pasted%20image%2020261213123241.webp)
 
 
 ---
 
 _Le mariage de Cécile et Franck à la Turbale_
 
-![Pasted image 20261213123251.png](/img/user/md-images-helene/Pasted%20image%2020261213123251.png)
+![Pasted image 20261213123251.webp](/img/user/md-images-helene/Pasted%20image%2020261213123251.webp)
 
 ---
 _L'envol hyperboréen_
-![Pasted image 20261213123301.png](/img/user/md-images-helene/Pasted%20image%2020261213123301.png)
+![Pasted image 20261213123301.webp](/img/user/md-images-helene/Pasted%20image%2020261213123301.webp)
 
 
 ---
 
 _LE VEILLEUR (64x50)_
-![Pasted image 20261213123311.png](/img/user/md-images-helene/Pasted%20image%2020261213123311.png)
+![Pasted image 20261213123311.webp](/img/user/md-images-helene/Pasted%20image%2020261213123311.webp)
 
 
 _"Des mots traversent les cloisons de notre logis : égrégore, puis aussi fraternité résonnent de leurs échanges." Les confessions de Constance MOZART - mars_ _1783._
@@ -206,54 +206,54 @@ _En dévorant la chair du  fils de Zeus, les Titans avaient acquis une parcelle
 
 ------------
 _CHARON NOCHER DES ENFERS NAUTONIER DANTESQUE (64x50)_
-![Pasted image 20261213123332.png](/img/user/md-images-helene/Pasted%20image%2020261213123332.png)
+![Pasted image 20261213123332.webp](/img/user/md-images-helene/Pasted%20image%2020261213123332.webp)
 
 
 ---
 
 _COEUR DANS LA GLACE (64x50)_
-![Pasted image 20261213123341.png](/img/user/md-images-helene/Pasted%20image%2020261213123341.png)
+![Pasted image 20261213123341.webp](/img/user/md-images-helene/Pasted%20image%2020261213123341.webp)
 
 
 ---
 
 _FORET DE FEU (64x50)_
-![Pasted image 20261213123352.png](/img/user/md-images-helene/Pasted%20image%2020261213123352.png)
+![Pasted image 20261213123352.webp](/img/user/md-images-helene/Pasted%20image%2020261213123352.webp)
 
 
 ---
 
 _LA BLESSURE (64x50)_
-![Pasted image 20261213123419.png](/img/user/md-images-helene/Pasted%20image%2020261213123419.png)
+![Pasted image 20261213123419.webp](/img/user/md-images-helene/Pasted%20image%2020261213123419.webp)
 
 
 ---
 _Eveil au Clair matin (50x20)_
-![Pasted image 20261213123427.png](/img/user/md-images-helene/Pasted%20image%2020261213123427.png)
+![Pasted image 20261213123427.webp](/img/user/md-images-helene/Pasted%20image%2020261213123427.webp)
 
 
 ---
 
 _DERNIER ADIEU (50x20)_
-![Pasted image 20261213123434.png](/img/user/md-images-helene/Pasted%20image%2020261213123434.png)
+![Pasted image 20261213123434.webp](/img/user/md-images-helene/Pasted%20image%2020261213123434.webp)
 
 
 ---
 
 _REMINISCENCE (50x20)_
-![Pasted image 20261213123440.png](/img/user/md-images-helene/Pasted%20image%2020261213123440.png)
+![Pasted image 20261213123440.webp](/img/user/md-images-helene/Pasted%20image%2020261213123440.webp)
 
 
 ---
 
 _LUEURS (50x20)_
-![Pasted image 20261213123447.png](/img/user/md-images-helene/Pasted%20image%2020261213123447.png)
+![Pasted image 20261213123447.webp](/img/user/md-images-helene/Pasted%20image%2020261213123447.webp)
 
 
 ---
 
 _LE PORT DES ANCIENS (50x20)_
-![Pasted image 20261213123456.png](/img/user/md-images-helene/Pasted%20image%2020261213123456.png)
+![Pasted image 20261213123456.webp](/img/user/md-images-helene/Pasted%20image%2020261213123456.webp)
 
 
 _HP Lovecraft invente une ville, Arkham, proche d'un port, Innsmouth, traversée par un fleuve, le Miskatonic, dotée d'une université dont la bibliothèque renferme des_
@@ -262,44 +262,44 @@ _grimoires terribles, le Necronomicon de l'Arabe fou Abdul Alhazred, les Manuscr
 
 ---
 _L'ENFANT (50x20)_
-![Pasted image 20261213123508.png](/img/user/md-images-helene/Pasted%20image%2020261213123508.png)
+![Pasted image 20261213123508.webp](/img/user/md-images-helene/Pasted%20image%2020261213123508.webp)
 
 
 ---
 
 _LA MOISSON (50x20)_
-![Pasted image 20261213123518.png](/img/user/md-images-helene/Pasted%20image%2020261213123518.png)
+![Pasted image 20261213123518.webp](/img/user/md-images-helene/Pasted%20image%2020261213123518.webp)
 
 
 ---
 
 _LE SEUIL (50x20) (VENDU)_
-![Pasted image 20261213123526.png](/img/user/md-images-helene/Pasted%20image%2020261213123526.png)
+![Pasted image 20261213123526.webp](/img/user/md-images-helene/Pasted%20image%2020261213123526.webp)
 
 
 _Une perpendiculaire ne rencontre pas l'horizontale. mais la divise et la démultiplie en infinies transparences. Je ne fais ni une ni deux. Je demeure sur le seuil, et je parle de ses noces avec Christian RC._
 
 ---
 _LE DESIR 1 (64x50)_
-![Pasted image 20261213123541.png](/img/user/md-images-helene/Pasted%20image%2020261213123541.png)
+![Pasted image 20261213123541.webp](/img/user/md-images-helene/Pasted%20image%2020261213123541.webp)
 
 
 ---
 
  _LE DESIR 2 (64x50)_
-![Pasted image 20261213123556.png](/img/user/md-images-helene/Pasted%20image%2020261213123556.png)
+![Pasted image 20261213123556.webp](/img/user/md-images-helene/Pasted%20image%2020261213123556.webp)
 
 
 ---
 
  _LE DESIR 3 (64x50)_
-![Pasted image 20261213123604.png](/img/user/md-images-helene/Pasted%20image%2020261213123604.png)
+![Pasted image 20261213123604.webp](/img/user/md-images-helene/Pasted%20image%2020261213123604.webp)
 
 
 
 ---
 _LES MANES (64x50)_
-![Pasted image 20261213123616.png](/img/user/md-images-helene/Pasted%20image%2020261213123616.png)
+![Pasted image 20261213123616.webp](/img/user/md-images-helene/Pasted%20image%2020261213123616.webp)
 
 
 _1961 11 11 Orphée la petite route dans la nuit, la maison, je suis invisible._
@@ -330,7 +330,7 @@ _La lumière d'une vallée s'étageant doucement jusqu'à l'écume de l'océan S
 
 ---
 _LE VOILE D'ISIS 1 (64x50)_
-![Pasted image 20261213123628.png](/img/user/md-images-helene/Pasted%20image%2020261213123628.png)
+![Pasted image 20261213123628.webp](/img/user/md-images-helene/Pasted%20image%2020261213123628.webp)
 
 
 _« Au commencement était la parole.» C'est ainsi que l'homme vivait dans l'intimité de la Parole jusqu'à ce que la « chute » ne l'en éloignât. Alors ils entendirent la voix de l'Éternel, qui_ _parcourait le jardin vers le soir, et ils se cachèrent au milieu des arbres du jardin. Et Il dit : « Le sol sera maudit à cause de toi, tu es poussière, et tu retourneras dans la poussière. ». Il_ _leur fit des habits de peau, et les en revêtit. C'est ainsi que l'homme tint son âme cachée et silencieuse, au plus profond de lui-même, et que la parole devint inaudible. Ne pas manger les fruits de la connaissance ou Ne pas s'attacher aux effets de nos actes. Responsables sans attachement émotionnel. Vivre l'instant présent (Cf. Georges Ivanovitch Gurdjieff , Jiddu Krisnamurti)_
@@ -340,7 +340,7 @@ _Le vivant ne s'attache pas aux choses mortes. Laissez les morts enterrer les mo
 ---
 
  _LE VOILE D'ISIS 2 (64x50)_
-![Pasted image 20261213123641.png](/img/user/md-images-helene/Pasted%20image%2020261213123641.png)
+![Pasted image 20261213123641.webp](/img/user/md-images-helene/Pasted%20image%2020261213123641.webp)
 
 
 _Lorsque j'étais un petit enfant et que j'habitais dans le royaume de la maison de mon Père, et que je trouvais mon bonheur dans la richesse et la splendeur de ceux qui m'élevaient, mes parents m'envoyèrent de l'Orient, notre patrie, avec des vivres pour le voyage. Des richesses de notre trésor, ils m'attachèrent un fardeau grand et pourtant léger, si bien que je_ _pouvais le porter à moi seul : or de Beth Ellâgé, argent du Gazak, rubis de l'Inde et agates de Beth Koushân, et ils me munirent de diamants adamantins. Ils me retirèrent la robe de gloire que dans_ _leur amour ils avaient faite pour moi, et mon manteau de pourpre, tissé sur mesure à ma taille, et ils conclurent un traité avec moi, et ils l'écrivirent dans mon cœur pour qu'il me fût impossible_ _de l'oublier : « si tu descends en Egypte et si tu rapportes la Perle unique, celle qui se trouve au milieu de la mer encerclée du dragon_ _à bruyante haleine, tu revêtiras de nouveau ta robe de gloire_ _te ton manteau par-dessus, et avec ton frère, le plus proche de nous par le rang, tu seras l'héritier de notre royaume »._
@@ -356,7 +356,7 @@ _Evangile de Thomas, 61 – Ce qui n'est pas divisé sera empli de lumière, tan
 ---
 
  _LE VOILE D'ISIS 3 (64x50)_
-![Pasted image 20261213123655.png](/img/user/md-images-helene/Pasted%20image%2020261213123655.png)
+![Pasted image 20261213123655.webp](/img/user/md-images-helene/Pasted%20image%2020261213123655.webp)
 
 
 _Saint Ephrem priez pour nous. Amen._
@@ -378,7 +378,7 @@ _**V.** Admirons maintenant ce trésor, c'est-à-dire la perle, qui est sortie d
 ---
 
 _LE VEHICULE DE DIAMANT_
-![Pasted image 20261213123714.png](/img/user/md-images-helene/Pasted%20image%2020261213123714.png)
+![Pasted image 20261213123714.webp](/img/user/md-images-helene/Pasted%20image%2020261213123714.webp)
 
 
 _Tout est harmonie, c'est-à-dire dosage. Les différents dosages ne sont qu'une même harmonie dont les modalités, par ordre de_ _complication croissante figurant la disposition interne de l'harmonie universelle._
@@ -400,137 +400,137 @@ _L'offrande que fait le roi sur l'autel devant le symbole solaire n'est que le j
 ---
 
 _un seul souvenir démultiplié en infinies transparences_
-![Pasted image 20261213123725.png](/img/user/md-images-helene/Pasted%20image%2020261213123725.png)
+![Pasted image 20261213123725.webp](/img/user/md-images-helene/Pasted%20image%2020261213123725.webp)
 
 
 _« Il est vrai, sans mensonge, certain, & très véritable. Ce qui est en bas, est comme ce qui est en haut :et ce qui est en haut est comme ce qui est en bas, pour faire les miracles d'une seule chose. Et comme toutes les choses ont été, & sont venue d'un, par la méditation d'un :ainsi toutes les choses ont été nées de cette chose unique, par adaptation. Le soleil en est le père, la lune est sa mère, le vent l'a porté dans son ventre ; la Terre est sa nourrice. Le père de tout le telesme de tout le monde est ici. Sa force ou puissance est entière, si elle est convertie en terre. Tu sépareras la terre du feu, le subtil de l'épais doucement, avec grande industrie. Il monte de la terre au ciel, et derechef il descend en terre,& il reçoit la force des choses supérieures et inférieures. Tu auras par ce moyen la gloire de tout le monde ; et pour cela toute obscurité s'enfuira de toi. C'est la force forte de toute force : car elle vaincra toute chose subtile, et pénétrera toute chose solide. Ainsi le monde a été créé. De ceci seront & sortiront d'admirables adaptations, desquelles le moyen en est ici. C'est pourquoi j'ai été appelé Hermès Trismégiste, ayant les trois parties de la philosophie de tout le monde. Ce que j'ai dit de l'opération du Soleil est accompli, et parachevé. »_
 
 ---
-![Pasted image 20261213091446.png](/img/user/md-images-helene/Pasted%20image%2020261213091446.png)
-![Pasted image 20261213091506.png](/img/user/md-images-helene/Pasted%20image%2020261213091506.png)
+![Pasted image 20261213091446.webp](/img/user/md-images-helene/Pasted%20image%2020261213091446.webp)
+![Pasted image 20261213091506.webp](/img/user/md-images-helene/Pasted%20image%2020261213091506.webp)
 
-![Pasted image 20261213091533.png](/img/user/md-images-helene/Pasted%20image%2020261213091533.png)
+![Pasted image 20261213091533.webp](/img/user/md-images-helene/Pasted%20image%2020261213091533.webp)
 
-![Pasted image 20261213091547.png](/img/user/md-images-helene/Pasted%20image%2020261213091547.png)
+![Pasted image 20261213091547.webp](/img/user/md-images-helene/Pasted%20image%2020261213091547.webp)
 
-![Pasted image 20261213091600.png](/img/user/md-images-helene/Pasted%20image%2020261213091600.png)
+![Pasted image 20261213091600.webp](/img/user/md-images-helene/Pasted%20image%2020261213091600.webp)
 
-![Pasted image 20261213091609.png](/img/user/md-images-helene/Pasted%20image%2020261213091609.png)
+![Pasted image 20261213091609.webp](/img/user/md-images-helene/Pasted%20image%2020261213091609.webp)
 
-![Pasted image 20261213091623.png](/img/user/md-images-helene/Pasted%20image%2020261213091623.png)
+![Pasted image 20261213091623.webp](/img/user/md-images-helene/Pasted%20image%2020261213091623.webp)
 
-![Pasted image 20261213091658.png](/img/user/md-images-helene/Pasted%20image%2020261213091658.png)
+![Pasted image 20261213091658.webp](/img/user/md-images-helene/Pasted%20image%2020261213091658.webp)
 
-![Pasted image 20261213091715.png](/img/user/md-images-helene/Pasted%20image%2020261213091715.png)
+![Pasted image 20261213091715.webp](/img/user/md-images-helene/Pasted%20image%2020261213091715.webp)
 
-![Pasted image 20261213130836.png](/img/user/md-images-helene/Pasted%20image%2020261213130836.png)
+![Pasted image 20261213130836.webp](/img/user/md-images-helene/Pasted%20image%2020261213130836.webp)
 
-![Pasted image 20261213091738.png](/img/user/md-images-helene/Pasted%20image%2020261213091738.png)
+![Pasted image 20261213091738.webp](/img/user/md-images-helene/Pasted%20image%2020261213091738.webp)
 
-![Pasted image 20261213091755.png](/img/user/md-images-helene/Pasted%20image%2020261213091755.png)
+![Pasted image 20261213091755.webp](/img/user/md-images-helene/Pasted%20image%2020261213091755.webp)
 
-![Pasted image 20261213091805.png](/img/user/md-images-helene/Pasted%20image%2020261213091805.png)
+![Pasted image 20261213091805.webp](/img/user/md-images-helene/Pasted%20image%2020261213091805.webp)
 
-![Pasted image 20261213091817.png](/img/user/md-images-helene/Pasted%20image%2020261213091817.png)
+![Pasted image 20261213091817.webp](/img/user/md-images-helene/Pasted%20image%2020261213091817.webp)
 
-![Pasted image 20261213091826.png](/img/user/md-images-helene/Pasted%20image%2020261213091826.png)
+![Pasted image 20261213091826.webp](/img/user/md-images-helene/Pasted%20image%2020261213091826.webp)
 
-![Pasted image 20261213091838.png](/img/user/md-images-helene/Pasted%20image%2020261213091838.png)
+![Pasted image 20261213091838.webp](/img/user/md-images-helene/Pasted%20image%2020261213091838.webp)
 
-![Pasted image 20261213091846.png](/img/user/md-images-helene/Pasted%20image%2020261213091846.png)
+![Pasted image 20261213091846.webp](/img/user/md-images-helene/Pasted%20image%2020261213091846.webp)
 
-![Pasted image 20261213091900.png](/img/user/md-images-helene/Pasted%20image%2020261213091900.png)
+![Pasted image 20261213091900.webp](/img/user/md-images-helene/Pasted%20image%2020261213091900.webp)
 
 
-![Pasted image 20261213091923.png](/img/user/md-images-helene/Pasted%20image%2020261213091923.png)
-![Pasted image 20261213091953.png](/img/user/md-images-helene/Pasted%20image%2020261213091953.png)
+![Pasted image 20261213091923.webp](/img/user/md-images-helene/Pasted%20image%2020261213091923.webp)
+![Pasted image 20261213091953.webp](/img/user/md-images-helene/Pasted%20image%2020261213091953.webp)
 
-![Pasted image 20261213092003.png](/img/user/md-images-helene/Pasted%20image%2020261213092003.png)
+![Pasted image 20261213092003.webp](/img/user/md-images-helene/Pasted%20image%2020261213092003.webp)
 
-![Pasted image 20261213092018.png](/img/user/md-images-helene/Pasted%20image%2020261213092018.png)
+![Pasted image 20261213092018.webp](/img/user/md-images-helene/Pasted%20image%2020261213092018.webp)
 
-![Pasted image 20261213092033.png](/img/user/md-images-helene/Pasted%20image%2020261213092033.png)
+![Pasted image 20261213092033.webp](/img/user/md-images-helene/Pasted%20image%2020261213092033.webp)
 
-![Pasted image 20261213092109.png](/img/user/md-images-helene/Pasted%20image%2020261213092109.png)
+![Pasted image 20261213092109.webp](/img/user/md-images-helene/Pasted%20image%2020261213092109.webp)
 
-![Pasted image 20261213092121.png](/img/user/md-images-helene/Pasted%20image%2020261213092121.png)
+![Pasted image 20261213092121.webp](/img/user/md-images-helene/Pasted%20image%2020261213092121.webp)
 
-![Pasted image 20261213092134.png](/img/user/md-images-helene/Pasted%20image%2020261213092134.png)
+![Pasted image 20261213092134.webp](/img/user/md-images-helene/Pasted%20image%2020261213092134.webp)
 
-![Pasted image 20261213092146.png](/img/user/md-images-helene/Pasted%20image%2020261213092146.png)
+![Pasted image 20261213092146.webp](/img/user/md-images-helene/Pasted%20image%2020261213092146.webp)
 
-![Pasted image 20261213092202.png](/img/user/md-images-helene/Pasted%20image%2020261213092202.png)
+![Pasted image 20261213092202.webp](/img/user/md-images-helene/Pasted%20image%2020261213092202.webp)
 
-![Pasted image 20261213092212.png](/img/user/md-images-helene/Pasted%20image%2020261213092212.png)
+![Pasted image 20261213092212.webp](/img/user/md-images-helene/Pasted%20image%2020261213092212.webp)
 
 
-![Pasted image 20261213092223.png](/img/user/md-images-helene/Pasted%20image%2020261213092223.png)
-![Pasted image 20261213092246.png](/img/user/md-images-helene/Pasted%20image%2020261213092246.png)
+![Pasted image 20261213092223.webp](/img/user/md-images-helene/Pasted%20image%2020261213092223.webp)
+![Pasted image 20261213092246.webp](/img/user/md-images-helene/Pasted%20image%2020261213092246.webp)
 
-![Pasted image 20261213092259.png](/img/user/md-images-helene/Pasted%20image%2020261213092259.png)
+![Pasted image 20261213092259.webp](/img/user/md-images-helene/Pasted%20image%2020261213092259.webp)
 
-![Pasted image 20261213092313.png](/img/user/md-images-helene/Pasted%20image%2020261213092313.png)
-![Pasted image 20261213093900.png](/img/user/md-images-helene/Pasted%20image%2020261213093900.png)
+![Pasted image 20261213092313.webp](/img/user/md-images-helene/Pasted%20image%2020261213092313.webp)
+![Pasted image 20261213093900.webp](/img/user/md-images-helene/Pasted%20image%2020261213093900.webp)
 
 
-![Pasted image 20261213093907.png](/img/user/md-images-helene/Pasted%20image%2020261213093907.png)
+![Pasted image 20261213093907.webp](/img/user/md-images-helene/Pasted%20image%2020261213093907.webp)
 
-![Pasted image 20261213093917.png](/img/user/md-images-helene/Pasted%20image%2020261213093917.png)
+![Pasted image 20261213093917.webp](/img/user/md-images-helene/Pasted%20image%2020261213093917.webp)
 
-![Pasted image 20261213094000.png](/img/user/md-images-helene/Pasted%20image%2020261213094000.png)![Pasted image 20261213093929.png](/img/user/md-images-helene/Pasted%20image%2020261213093929.png)
+![Pasted image 20261213094000.webp](/img/user/md-images-helene/Pasted%20image%2020261213094000.webp)![Pasted image 20261213093929.webp](/img/user/md-images-helene/Pasted%20image%2020261213093929.webp)
 
-![Pasted image 20261213094019.png](/img/user/md-images-helene/Pasted%20image%2020261213094019.png)
+![Pasted image 20261213094019.webp](/img/user/md-images-helene/Pasted%20image%2020261213094019.webp)
 
-![Pasted image 20261213094029.png](/img/user/md-images-helene/Pasted%20image%2020261213094029.png)
+![Pasted image 20261213094029.webp](/img/user/md-images-helene/Pasted%20image%2020261213094029.webp)
 
-![Pasted image 20261213094041.png](/img/user/md-images-helene/Pasted%20image%2020261213094041.png)
+![Pasted image 20261213094041.webp](/img/user/md-images-helene/Pasted%20image%2020261213094041.webp)
 
-![Pasted image 20261213094103.png](/img/user/md-images-helene/Pasted%20image%2020261213094103.png)
-![Pasted image 20261213094111.png](/img/user/md-images-helene/Pasted%20image%2020261213094111.png)
+![Pasted image 20261213094103.webp](/img/user/md-images-helene/Pasted%20image%2020261213094103.webp)
+![Pasted image 20261213094111.webp](/img/user/md-images-helene/Pasted%20image%2020261213094111.webp)
 
-![Pasted image 20261213094122.png](/img/user/md-images-helene/Pasted%20image%2020261213094122.png)
+![Pasted image 20261213094122.webp](/img/user/md-images-helene/Pasted%20image%2020261213094122.webp)
 
 
-![Pasted image 20261213094130.png](/img/user/md-images-helene/Pasted%20image%2020261213094130.png)
+![Pasted image 20261213094130.webp](/img/user/md-images-helene/Pasted%20image%2020261213094130.webp)
 
-![Pasted image 20261213094146.png](/img/user/md-images-helene/Pasted%20image%2020261213094146.png)
+![Pasted image 20261213094146.webp](/img/user/md-images-helene/Pasted%20image%2020261213094146.webp)
 
-![Pasted image 20261213094213.png](/img/user/md-images-helene/Pasted%20image%2020261213094213.png)
+![Pasted image 20261213094213.webp](/img/user/md-images-helene/Pasted%20image%2020261213094213.webp)
 
 
-![Pasted image 20261213094221.png](/img/user/md-images-helene/Pasted%20image%2020261213094221.png)
+![Pasted image 20261213094221.webp](/img/user/md-images-helene/Pasted%20image%2020261213094221.webp)
 
 
-![Pasted image 20261213091311.png](/img/user/md-images-helene/Pasted%20image%2020261213091311.png)
+![Pasted image 20261213091311.webp](/img/user/md-images-helene/Pasted%20image%2020261213091311.webp)
 
-![Pasted image 20261213091247.png](/img/user/md-images-helene/Pasted%20image%2020261213091247.png)
+![Pasted image 20261213091247.webp](/img/user/md-images-helene/Pasted%20image%2020261213091247.webp)
 
-![Pasted image 20261213091214.png](/img/user/md-images-helene/Pasted%20image%2020261213091214.png)
+![Pasted image 20261213091214.webp](/img/user/md-images-helene/Pasted%20image%2020261213091214.webp)
 
-![Pasted image 20261213091157.png](/img/user/md-images-helene/Pasted%20image%2020261213091157.png)
+![Pasted image 20261213091157.webp](/img/user/md-images-helene/Pasted%20image%2020261213091157.webp)
 
 
-![Pasted image 20261213091135.png](/img/user/md-images-helene/Pasted%20image%2020261213091135.png)
+![Pasted image 20261213091135.webp](/img/user/md-images-helene/Pasted%20image%2020261213091135.webp)
 
 
-![Pasted image 20261213091116.png](/img/user/md-images-helene/Pasted%20image%2020261213091116.png)
+![Pasted image 20261213091116.webp](/img/user/md-images-helene/Pasted%20image%2020261213091116.webp)
 
 
-![Pasted image 20261213091043.png](/img/user/md-images-helene/Pasted%20image%2020261213091043.png)
-![Pasted image 20261213091025.png](/img/user/md-images-helene/Pasted%20image%2020261213091025.png)
+![Pasted image 20261213091043.webp](/img/user/md-images-helene/Pasted%20image%2020261213091043.webp)
+![Pasted image 20261213091025.webp](/img/user/md-images-helene/Pasted%20image%2020261213091025.webp)
 
-![Pasted image 20261213091002.png](/img/user/md-images-helene/Pasted%20image%2020261213091002.png)
+![Pasted image 20261213091002.webp](/img/user/md-images-helene/Pasted%20image%2020261213091002.webp)
 
 
-![Pasted image 20261213090934.png](/img/user/md-images-helene/Pasted%20image%2020261213090934.png)
-![Pasted image 20261213090911.png](/img/user/md-images-helene/Pasted%20image%2020261213090911.png)
+![Pasted image 20261213090934.webp](/img/user/md-images-helene/Pasted%20image%2020261213090934.webp)
+![Pasted image 20261213090911.webp](/img/user/md-images-helene/Pasted%20image%2020261213090911.webp)
 
-![Pasted image 20261213090847.png](/img/user/md-images-helene/Pasted%20image%2020261213090847.png)
+![Pasted image 20261213090847.webp](/img/user/md-images-helene/Pasted%20image%2020261213090847.webp)
 
-![Pasted image 20261213090813.png](/img/user/md-images-helene/Pasted%20image%2020261213090813.png)
+![Pasted image 20261213090813.webp](/img/user/md-images-helene/Pasted%20image%2020261213090813.webp)
 
 
-![Pasted image 20261213090724.png](/img/user/md-images-helene/Pasted%20image%2020261213090724.png)
+![Pasted image 20261213090724.webp](/img/user/md-images-helene/Pasted%20image%2020261213090724.webp)
 
 ---
 
