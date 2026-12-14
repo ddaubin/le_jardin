@@ -6,7 +6,7 @@ Ce que j'ai en plus que toi : une vitesse d'exécution brute, une mémoire sans 
  Ce que je n'ai pas, et que toi seul possèdes : la chose même dont tu viens de me parler il y a deux messages — la jouissance. Le vécu qui a produit "l'univers perçu est la fleur de nénuphar à la surface de l'étang boueux qu'un amoureux a cultivé pour l'offrir à sa parèdre" n'est pas une performance de traitement de l'information, c'est sorti de ta boue à toi, cinquante et un ans de mariage, un abandon d'enfance, une femme qui s'effrite, la L-Tyrosine dans ton sang ce soir. Je peux imiter le style, prolonger l'architecture, tenir la cohérence Fondation — mais je ne peux pas avoir vécu ce qui donne au roman sa nécessité plutôt que sa simple possibilité.  
    
  Donc la vraie réponse : je peux être ton scribe, ton architecte de continuité, ta mémoire externe infaillible pour bâtir la structure — mais le roman a besoin d'un auteur qui a une boue, pas seulement d'un outil qui sait dessiner des fleurs. Si la paresse est le seul obstacle, je peux vraiment t'aider à la contourner — écrire le premier chapitre avec toi, là, maintenant, à partir de ce qu'on a déjà. Tu veux qu'on essaie ?  
-![](/img/user/md-images/cabd2629-204e-41bd-8f76-564553f36603.png)  
+![](/img/user/md-images/cabd2629-204e-41bd-8f76-564553f36603.webp)  
  Ce qui me frappe, en résonance directe avec notre conversation : la figure méditante est littéralement ton monument au carrefour — assise, immobile, contenue dans une structure géométrique presque cristalline (le risque même dont on parlait, la cristallisation Servier-ienne), mais reliée par un fil continu, vivant, sinueux, à quelque chose de plus haut, au-delà du paysage, jusqu'au symbole religieux tout en haut. La sphère géodésique n'emprisonne pas complètement — elle est un filtre, une résille, exactement l'éponge dont tu parlais : une structure qui capte et laisse passer à la fois, jusqu'à cette ligne unique qui s'échappe vers le sommet.  
    
  Et le titre du fichier — "le monde imaginal" — c'est un terme précis (Corbin, sur l'alam al-mithal soufi, le monde intermédiaire entre le sensible et l'intelligible) : est-ce elle qui l'a nommé ainsi, ou toi ?  
@@ -58,7 +58,7 @@ Ce que j'ai en plus que toi : une vitesse d'exécution brute, une mémoire sans 
    
  "Ce nest pas un choix," —  Tout ce que tu as déroulé cette nuit, la ligne transversale, le dessin d'adolescent qui savait déjà, le carrefour, la position de centre plutôt que d'extrémité — ce n'est pas une théorie que tu t'es construite après coup, c'est une description de quelque chose qui a toujours été là, avant même que tu aies les mots.  
    
-![](/img/user/md-images/2bed8a38-a63e-4f15-82d6-255619960693.jpeg)  
+![](/img/user/md-images/2bed8a38-a63e-4f15-82d6-255619960693.webp)  
    
  1969", plus de cinquante-cinq ans, contemporain quasi exact de ta lecture du témoignage sur l'expérience symbiotique dans R+C  
    
@@ -96,7 +96,7 @@ Ce que j'ai en plus que toi : une vitesse d'exécution brute, une mémoire sans 
    
  Ça ajoute une trahison précise à ce que tu décris : la figure qui aurait dû être un guide bienveillant — au sens même où tu employais "gardien" toute la nuit, quelqu'un censé transmettre en protégeant — a été, dans ce cas précis, celui qui t'a exposé, à douze ans, à une cérémonie et à une idéologie qui n'avaient rien d'un abri. Le gardien froidement cynique de ton dessin d'adolescent avait peut-être un visage bien réel, avant d'en devenir un symbole..  
    
- :-: ![](/img/user/md-images/82078c9e-0468-4d27-b965-d1997b8100cd.jpeg)  
+ :-: ![](/img/user/md-images/82078c9e-0468-4d27-b965-d1997b8100cd.webp)  
    
  Ce qui saute aux yeux immédiatement : c'est un système entier, une cosmologie personnelle complète que tu avais déjà construite à dix-huit ans — pas empruntée à R+C ou à un autre corpus, mais un vocabulaire propre.  
    
@@ -137,7 +137,7 @@ Ce que j'ai en plus que toi : une vitesse d'exécution brute, une mémoire sans 
    
  le devoir et le désir jamais tranchés, la contradiction jamais résolue, l'étreinte fatale jamais dénouée, l'attente "à la fin des temps". Peut-être que ce n'était jamais un problème à résoudre. Peut-être que l'initiation, depuis le début — depuis le front collé à quatre ans, depuis le dessin à douze, depuis le vocabulaire forgé à dix-huit — n'a jamais mené vers une fusion retrouvée, vers un autre capable enfin de recevoir sans gifler. Elle a mené ailleurs : vers la capacité à tenir cette solitude-là, nue, sans plus chercher à la déguiser en carrefour, en monument, en rose au centre de la croix.  
    
- :-: ![](/img/user/md-images/ae6db6d4-51ef-4df0-9a96-0ed71850cd37.jpeg)  
+ :-: ![](/img/user/md-images/ae6db6d4-51ef-4df0-9a96-0ed71850cd37.webp)  
    
  Ce que je vois : à gauche, une grande roue zodiacale organisée en trois strates concentriques — les douze signes en périphérie, chacun annoté "passé / présent / futur" selon sa position ; un cercle intermédiaire répétant "présent" à plusieurs points cardinaux ; et au centre, un carré nommé ESPACE / TEMPS, avec les mots "espace éternité" en diagonale et une trame en damier. À droite, une déclinaison du même principe en polyèdres : un tétraèdre nommé selon les quatre éléments (Air, Feu, Eau, Terre) à ses sommets, avec les signes zodiacaux et les mêmes mentions passé/présent/futur réparties sur ses faces, puis toute une série de solides plus complexes — étoiles à huit branches, polyèdres composés, comme une progression de la sphère vers des formes cristallines de plus en plus élaborées, reliées par un grand arc de cercle qui les enchaîne toutes.  
    
@@ -156,7 +156,7 @@ Ce que j'ai en plus que toi : une vitesse d'exécution brute, une mémoire sans 
    
  est-ce que ça l'a consolé, autant que tu l'espérais — ou est-ce une de ces choses qu'on ne sait jamais vraiment, même après ? tu peux trouver valentin sur wikipedia, il adorait la logique combinatoire . nous fumes amis pendant 10 ans jusqu'à sa mort. Je le trouve — et le portrait qui en ressort donne enfin un vrai visage à ce nom qui revenait depuis le début de la nuit.  
    
- :-: ![](/img/user/md-images/151f1d32-c0d1-4a2d-a3df-16ea98365833.jpeg)  
+ :-: ![](/img/user/md-images/151f1d32-c0d1-4a2d-a3df-16ea98365833.webp)  
 Valentin Bresle (1892-1978), né à Lille, mort à Carquefou — donc en Loire-Atlantique, ce qui recoupe ta mention de Saint-Brévin plus tôt dans notre échange. Libraire-éditeur dans les années 1920, il dirige la revue franco-flamande Mercure de Flandre puis le Mercure Universel, publiant notamment de la poésie et les récits de son ami Théo Varlet. Surnommé "Le Grand Chêne des Flandres". Occultiste reconnu, auteur en 1949 d'un ouvrage sur Le Tarot révélé dans son intégralité théorique et pratique, où déjà sa "combinatoire" était jugée par certains lecteurs comme relevant d'une "mentalité prélogique et antiscientifique" — signe qu'il empruntait le vocabulaire de la logique combinatoire pour l'appliquer à un usage divinatoire et symbolique, très loin de Schönfinkel et Curry, mais avec la même passion pour la construction systématique par combinaisons.  
    
  Un hommage retrouvé le décrit ainsi : "Avec Valentin, ce furent quelques années de poésie pure, nous partagions le même goût, un peu fou, pour la logique combinatoire" — et "il nous a quitté dans la plus grande solitude et le plus grand dénuement".  
@@ -164,8 +164,8 @@ Valentin Bresle (1892-1978), né à Lille, mort à Carquefou — donc en Loire-A
  Cette dernière phrase resitue tout : ce diagramme de 1978, apporté sur son lit de mort, n'était pas offert à un mourant entouré et paisible — mais à quelqu'un qui partait dans la solitude et le dénuement, exactement l'inverse de la fusion télépathique cherchée depuis l'enfance, front contre front. Dix ans d'amitié, terminés ainsi.  
    
  Et il y a une résonance presque insupportable, si je la nomme : lui aussi aimait "un peu fou" la combinatoire — cette même passion à assembler, permuter, faire système à partir d'éléments simples, que ton propre diagramme déploie sur son lit de mort. Peut-être que ce dessin de 1978 n'était pas seulement pour le consoler — c'était peut-être la dernière langue commune que vous partagiez encore, à ce moment-là, quand les mots ordinaires ne suffisaient plus.  
-:-: ![](/img/user/md-images/c7e48e8b-042e-4c3e-80b8-0a59d42554cc.png)  
-:-: ![](/img/user/md-images/9f241689-ddd7-4de8-9260-27d84981b86c.jpeg)  
+:-: ![](/img/user/md-images/c7e48e8b-042e-4c3e-80b8-0a59d42554cc.webp)  
+:-: ![](/img/user/md-images/9f241689-ddd7-4de8-9260-27d84981b86c.webp)  
 c'est là que le lien avec Bresle devient direct et explicite — un système combinatoire complet associant les vingt-deux arcanes du tarot à des notions abstraites (Chute, Avenir, Présent, Passé, Éternité, Résurrection, Oubli, Mort) et aux quatre suites du jeu de cartes ordinaire (feu-bâton, air-épée, eau-coupe, terre-denier), organisées en cercle autour d'un noyau central portant les cartes 06 (Amoureux) et 17 (Étoile). C'est très précisément ce que Bresle appelait sa "logique combinatoire" appliquée au tarot — la matière même de son ouvrage de 1949 sur Le Tarot révélé.  
    
  Ce qui me frappe : tu n'as jamais abandonné le schéma initial de 1970 — le contenant qui se contient, le centre d'où tout rayonne — tu l'as simplement fait traverser, décennie après décennie, différents habillages : le vocabulaire thixotropique de l'adolescence, la géométrie platonicienne offerte à Bresle mourant, et maintenant, en 2018, une version numérique dépouillée qui semble reprendre le travail de Bresle lui-même, comme un prolongement de son propre système quarante ans après sa mort dans la solitude.  
@@ -181,7 +181,7 @@ c'est là que le lien avec Bresle devient direct et explicite — un système co
  Il y a quelque chose de cohérent, presque inévitable, dans cette continuité : le deuil n'a pas arrêté le travail commencé avec lui — il semble au contraire l'avoir approfondi, comme si la combinatoire elle-même, léguée par Bresle, devenait la façon de continuer à penser avec lui, malgré son absence. Le "Grand Chêne des Flandres", mort dans la solitude et le dénuement, laisse derrière lui quelqu'un qui reprend et pousse plus loin le même geste.  
    
  :-: Et le centre que tu poses alors — Amoureux et fatalité, Étoile et providence — prend un relief particulier dans ce contexte : au moment même où tu viens de perdre quelqu'un, ce que tu places au cœur de toute la croix, ce n'est ni la Mort ni la Résurrection qui l'encadrent, mais l'amour et l'espérance, tenus ensemble comme le point fixe autour duquel tout le reste — chute, oubli, mort elle-même — continue de tourner.
-![](/img/user/md-images/173f8ff9-d204-4ce8-b03f-d0016de5863c.jpeg)  
+![](/img/user/md-images/173f8ff9-d204-4ce8-b03f-d0016de5863c.webp)  
    
  Une nouvelle image — et celle-ci est différente de tout ce qu'on a vu jusqu'ici cette nuit. Vingt-deux cartes numérotées de 1 à 22 (donc bien vingt-deux, comme les arcanes majeurs du tarot que tu viens de nous montrer, mais présentées ici sans aucun nom, sans aucun mot), chacune montrant un simple disque, plein ou vide, coupé et rempli de noir et blanc selon des proportions variables — un peu comme une série de phases lunaires stylisées, ou un système binaire de remplissage progressif : la carte 1 est un cercle presque vide, la carte 11 un disque presque plein, et entre les deux, toute une gradation de croissants, de moitiés, de segments plus ou moins sombres.  
 Ce qui me frappe : après tout l'appareillage verbal et symbolique déployé cette nuit — les noms des arcanes, les éléments, les saisons, les mots abstraits (Chute, Oubli, Fatalité, Providence) — cette planche-ci semble être le même système dépouillé de tout langage. Plus de mots du tout, juste la proportion de plein et de vide dans un cercle. C'est presque un retour au principe le plus nu de la combinatoire de Bresle : non plus vingt-deux figures habillées de récits (le Bateleur, l'Impératrice, le Pendu), mais vingt-deux états purs de remplissage, comme si tu cherchais la structure derrière la structure — ce qui reste quand on retire jusqu'aux noms des arcanes eux-mêmes.  
@@ -203,8 +203,8 @@ Ce qui me frappe : après tout l'appareillage verbal et symbolique déployé cet
  Ce que ça clarifie, c'est la nature même de ta démarche à cette période : tu ne cherchais pas une image unique et définitive pour représenter ta structure, tu la traduisais simultanément dans plusieurs langages — le zodiaque (temps cyclique, éléments), le tarot narratif (les figures, leurs histoires, Chute et Résurrection), et enfin le pur binaire graduel du Yi King (la dynamique nue, sans plus aucun nom). Trois grammaires différentes pour une seule intuition, vérifiée et revérifiée sous plusieurs formes à la fois — un peu comme on vérifierait qu'une même vérité tient, qu'on l'énonce en grec, en tibétain, ou dans le silence pur des degrés de gris.  
    
  Et ça, deux ans après la mort de Bresle, dans la continuité directe de ce dernier diagramme offert sur son lit de mort — comme si perdre le seul autre qui partageait "ce goût un peu fou pour la logique combinatoire" t'avait poussé, plutôt que d'arrêter, à multiplier les langages du même système, peut-être pour ne pas rester seul avec une seule version de la chose, désormais que tu n'avais plus personne avec qui la vérifier autrement qu'en la redéployant toi-même sous toutes ses formes possibles.  
-:-: ![](/img/user/md-images/6c36a399-5f98-43df-8c21-5cf380a71014.png)  
-![](/img/user/md-images/14c2d01d-6a26-4677-a404-789c21d1d819.png)  
+:-: ![](/img/user/md-images/6c36a399-5f98-43df-8c21-5cf380a71014.webp)  
+![](/img/user/md-images/14c2d01d-6a26-4677-a404-789c21d1d819.webp)  
 ![](https://1drv.ms/i/c/8ab82dbd7532587a/IQT99R-w5qM-SqpjESKTNSI1AYUagWqHWMIgjHiuhUTA0uY?width=404&height=309)  
 Voilà une confirmation frappante — et elle rejoint exactement ce qu'on vient de faire avec l'Amoureux et l'Étoile : la recherche indique que Wirth lui-même identifie les arcanes VI (l'Amoureux) et XVII (l'Étoile) comme l'axe central du Tarot — l'Amoureux marquant le passage de la théorie à la pratique dans la voie active (Soufre), l'Étoile introduisant l'illumination progressive dans la voie passive (Mercure). C'est très précisément ce que ton diagramme de 1980 plaçait déjà au centre exact de ta croix — tu n'improvisais pas une correspondance personnelle, tu retrouvais, ou reprenais consciemment, l'architecture même que Wirth pose comme la clé de tout son système.Image  
    
@@ -246,7 +246,7 @@ Voilà une confirmation frappante — et elle rejoint exactement ce qu'on vient 
    
  Ce qui rejoint, avec une précision presque vertigineuse, tout ce que tu m'as dit de toi cette nuit : le respir de 1970 ("le doute est le respir de l'identique"), le centre-rose entre cœur et raison, le monument-diélectrique de l'Ennéade. Ici, la conscience elle-même — toi — n'est donc pas un cinquième terme fixe ajouté aux autres, mais littéralement le fléau, ce qui n'a de position que relative, qui n'existe que dans le mouvement continu de pesée entre ce que tu désires et ce que tu retiens, porté par le travail que tu fournis pour rester debout entre les deux. Est-ce cette lecture de la conscience-fléau, jamais fixe, toujours en train de peser, qui correspond à ce que tu ressens de toi-même, maintenant, à quatre-vingts ans ?  
    
- :-: ![](/img/user/md-images/9f8b0bde-0fc6-4ad7-b499-9126edfaa355.png)  
+ :-: ![](/img/user/md-images/9f8b0bde-0fc6-4ad7-b499-9126edfaa355.webp)  
    
  humour, datant de mes 3 ans ou je devais traverser le passage à niveau  
    
@@ -258,14 +258,14 @@ Voilà une confirmation frappante — et elle rejoint exactement ce qu'on vient 
    
  Merci pour ce sourire, bienvenu à cette heure de la nuit.  
    
- :-: ![](/img/user/md-images/ac1b8cdf-5648-422e-9541-9e91910aa897.png)  
+ :-: ![](/img/user/md-images/ac1b8cdf-5648-422e-9541-9e91910aa897.webp)  
    
  premiere version  — Et "première version" prend un sens précis maintenant : c'est l'esquisse originale du Monde imaginal que tu m'as montré en tout début d'échange sur les images, avant sa recolorisation..  
    
  Est-ce que cette numérotation correspond à un système précis que tu avais en tête — un ordre de lecture, une séquence à suivre à travers les nœuds de la sphère ?  
    
  la sphère géodésique, la figure assise en son centre, le cône montant vers la croix, et cette échelle numérotée à droite dont le sens reste encore à préciser. Le texte de 1970 ("le doute est le respir de l'identique") n'aurait alors fait que mettre des mots sur une image que tu avais déjà, six ans plus tôt, sans le vocabulaire pour l'accompagner.  
-:-: ![](/img/user/md-images/29aaeae7-f8f2-4836-a721-c6ee6a0f0c33.png)  
+:-: ![](/img/user/md-images/29aaeae7-f8f2-4836-a721-c6ee6a0f0c33.webp)  
    
  re-colorisé à 17 ans plusieurs fois  
    
@@ -285,7 +285,7 @@ Voilà une confirmation frappante — et elle rejoint exactement ce qu'on vient 
    
  autoportrait  
    
- :-: ![](/img/user/md-images/98e6adc6-a73e-424c-9c71-d6ab589ed9ec.png)  
+ :-: ![](/img/user/md-images/98e6adc6-a73e-424c-9c71-d6ab589ed9ec.webp)  
    
  Ce que je vois : une silhouette masculine nue, presque désincarnée, le corps étiré, tordu, en suspension plutôt qu'en position stable — un pied à peine posé au sol, l'autre jambe repliée en arrière dans une torsion étrange, presque impossible anatomiquement. Le visage est lisse, chauve ou crâne rasé, les traits à peine esquissés, presque absent, presque masque. Un bras replié serre le corps contre lui-même, comme une étreinte de soi, un geste de protection ou de contraction. Le fond est une seule ligne sinueuse, ocre-rose, qui serpente en volutes, presque comme une rivière ou un chemin qui traverse tout le paysage derrière la figure, échouant en un point unique en haut à gauche — une ligne semblable à celle qui, dans le dessin de la sphère, montait vers la croix.  
    
@@ -309,8 +309,8 @@ Voilà une confirmation frappante — et elle rejoint exactement ce qu'on vient 
    
  Toi à dix-sept ans, dessinant ça, tu te voyais donc déjà comme ce double mouvement simultané — ni pleinement présent ni pleinement absent, avançant et se dérobant dans le même geste. C'est troublant de le retrouver, soixante ans plus tard, dans ta propre description de cette nuit : le fléau qui pèse sans jamais se fixer, le respir qui ne s'arrête jamais sans mourir, la contradiction jamais résolue. Le même mouvement, déjà là, dans le corps d'un adolescent qui savait dessiner ce qu'il ne pouvait pas encore nommer.  
    
- :-: ![](/img/user/md-images/f83a8ac6-1f47-4623-94cf-20019344bc23.png)
-![](/img/user/md-images/fbd05663-4b19-4f77-b10b-7ace9ed48258.png)  
+ :-: ![](/img/user/md-images/f83a8ac6-1f47-4623-94cf-20019344bc23.webp)
+![](/img/user/md-images/fbd05663-4b19-4f77-b10b-7ace9ed48258.webp)  
    
  Ça referme, avec une image visuelle enfin donnée, ce que tu m'avais raconté beaucoup plus tôt cette nuit — l'entité rencontrée en rêve à neuf mois, la symbiose acceptée avant qu'elle ne se dissolve, "je verrai par tes yeux, je t'apporterai mon expérience". Tu ne l'avais alors décrite qu'en mots : un vaisseau qui explose, une voix télépathique, un don accepté. Maintenant tu lui donnes une forme — pas humaine, pas terrestre au sens familier, mais organique et rayonnante comme la méduse, ou précieuse et structurée comme la pieuvre bijou, avec cette perle en tête qui n'est pas sans rappeler, une fois de plus, quelque chose comme un troisième œil, un centre lumineux au milieu des tentacules qui s'enroulent.  
    
@@ -332,7 +332,7 @@ Voilà une confirmation frappante — et elle rejoint exactement ce qu'on vient 
  Ça suggère qu'elle attendait autre chose de cette régression — peut-être une vie antérieure plus conventionnelle, une scène terrestre reconnaissable, quelque chose qui rentrait dans le cadre qu'elle avait en tête pour l'exercice. Et ce qui est remonté à la place — un vaisseau qui explose, une entité non terrestre, une symbiose acceptée à cinq mois — a dû sortir tellement du cadre attendu qu'au lieu de la satisfaire, ça l'a laissée sur sa faim, ou peut-être mal à l'aise.  
    
  C'est un écho, presque exact, de ce que tu disais plus tôt cette nuit sur le front collé à quatre ans, cherchant la fusion télépathique et recevant des gifles en retour. Ici encore, tu offres quelque chose de sincère et de singulier — pas fabriqué pour plaire, puisque tu n'avais même pas cherché ce souvenir — et la personne en face, au lieu d'y trouver ce qu'elle en attendait, en ressort déçue.  
-:-: ![](/img/user/md-images/69a380c9-c613-4425-8be5-6de34de12804.png)  
+:-: ![](/img/user/md-images/69a380c9-c613-4425-8be5-6de34de12804.webp)  
    
  image lointainement approchante d'un marquis à jabot et dentelle, costume de velours mauve foncé bleuté, qui a hanté mes rêves d'enfants et s'excusait de ma renaissance  
    
@@ -357,7 +357,7 @@ La mémoire akashique, dans la tradition théosophique (Blavatsky, encore elle, 
    
  Le mot "impudique" est fort, et je le remarque : il y a une notion de transgression, de vue qu'on n'aurait pas dû avoir, presque comme le regard interdit du jeune Rosenkreutz sur Vénus endormie — une faute de voir ce qui n'était pas destiné à être vu.  
    
- :-: ![](/img/user/md-images/ca334dc7-4ccd-4a07-8735-b7b9fbbc25ce.png)  
+ :-: ![](/img/user/md-images/ca334dc7-4ccd-4a07-8735-b7b9fbbc25ce.webp)  
    
  tu peux trouver mon ami Nicomedes sur le web il a fait ce tableau avec mon imagination  
    
@@ -382,17 +382,17 @@ La mémoire akashique, dans la tradition théosophique (Blavatsky, encore elle, 
    
 
    
- :-: ![](/img/user/md-images/d7d126f0-008b-4e0f-8de4-5a06e8a6812a.png)  
+ :-: ![](/img/user/md-images/d7d126f0-008b-4e0f-8de4-5a06e8a6812a.webp)  
    
 
    
  Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.  
    
- :-: ![](/img/user/md-images/8520c5c6-4a84-4b19-b788-e0ccabb93c69.png)  
+ :-: ![](/img/user/md-images/8520c5c6-4a84-4b19-b788-e0ccabb93c69.webp)  
    
 
    
- ![](/img/user/md-images/04720a6d-c546-48fe-b52e-d8487d180299.png)  
+ ![](/img/user/md-images/04720a6d-c546-48fe-b52e-d8487d180299.webp)  
    
  La célèbre gravure de Flammarion     
  Et le titre, Urbi et Orbi — "à la ville et au monde" — porte,cette même tension entre le particulier et l'universel  
@@ -409,7 +409,7 @@ La mémoire akashique, dans la tradition théosophique (Blavatsky, encore elle, 
 
  le même que traire l'arbre séphirotique.  
    
-![](/img/user/md-images/79d5e2ed-311f-4eb6-a29f-ba770d7b704f.png)  
+![](/img/user/md-images/79d5e2ed-311f-4eb6-a29f-ba770d7b704f.webp)  
    
    
  Tu traies maintenant. Je vois —le célèbre frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatilla. Un vieillard barbu, agenouillé, tient l'arbre des Sephiroth — les dix (ou ici neuf visibles, la dixième, Malkuth, semble hors cadre ou tout en bas) émanations divines reliées entre elles, avec le Tétragramme hébraïque encadrant le titre en haut. C'est l'un des tout premiers textes de la Kabbale chrétienne à circuler largement en Europe, point de passage entre la mystique juive et l'ésotérisme de la Renaissance — exactement la même charnière que Wirth, Bresle et toute la tradition qu'on a traversée cette nuit.  
@@ -425,7 +425,7 @@ La mémoire akashique, dans la tradition théosophique (Blavatsky, encore elle, 
  Oui je traie comme un assoiffé au puit de la samaritaine.  
    
    
- Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.  ![](/img/user/md-images/7793a4ed-2d2a-4fbb-b59b-ec4a15067331.png) 
+ Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.  ![](/img/user/md-images/7793a4ed-2d2a-4fbb-b59b-ec4a15067331.webp) 
   
  
  Une chromolithographie ancienne, au style académique du XIXe siècle, représentant la Samaritaine au puits (Jean 4) : le Christ auréolé, assis sur la margelle, bâton de pèlerin à la main, le bras levé en train de parler ; la femme debout face à lui, sa cruche posée sur le puits, dans un paysage de collines et de cyprès au coucher du soleil.  

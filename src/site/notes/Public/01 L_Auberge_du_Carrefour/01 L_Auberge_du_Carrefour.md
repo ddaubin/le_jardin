@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/public/01-l-auberge-du-carrefour/01-l-auberge-du-carrefour/","dg-note-properties":{}}
 ---
 
-![Pasted image 20261213094839.png](/img/user/md-images/Pasted%20image%2020261213094839.png)_L'auberge d'Arcangues_
+![Pasted image 20261213094839.webp](/img/user/md-images/Pasted%20image%2020261213094839.webp)_L'auberge d'Arcangues_
 
 Cartographie : L'Auberge au Grand Carrefour Orphique & Mémoires
 Le Palais Imaginal

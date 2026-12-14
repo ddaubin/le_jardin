@@ -51,7 +51,7 @@ Dire qu'une information s'actualise, c'est dire qu'un système physique prend un
 3. Le moteur de l'actualisation : Le Coût Énergétique
 On ne peut pas injecter un vecteur temporel et une trajectoire gratuitement. C'est ici que le lien avec l'énergie (évoqué plus haut) devient crucial.
 Pour passer de l'information pure (virtuelle) à un fait physique (réel), il faut une **mesure** ou une **interaction**. Or, toute interaction physique implique un échange de quanta d'action (la constante de Planck 
-![](md-images/8509440d-4015-567f-952f-86a2971b1547.gif#$width=10.4683px$)
+![](8509440d-4015-567f-952f-86a2971b1547.webp#$width=10.4683px$)
 ) et d'énergie.
 L'actualisation n'est donc pas une opération logique désincarnée (comme un ordinateur qui exécuterait un code), c'est un **processus thermodynamique**. Pour matérialiser une trajectoire, le système doit dissiper de l'énergie.
 En clair : qu'est-ce que l'actualisation ?
@@ -102,7 +102,7 @@ Voici comment la physique actuelle résout ce paradoxe sans introduire le temps 
 Lorsque l'on tente de combiner la relativité générale (l'espace-temps) et la physique quantique, le temps disparaît complètement des équations fondamentales. C'est le cas dans l'**équation de Wheeler-DeWitt** (souvent appelée "l'équation de l'Univers").
 * L'Univers fondamental est **statique**.
 * Il n'y a pas de paramètre "
-* ![](md-images/8509440d-4015-567f-952f-86a2971b1547.gif#$width=6.21665px$)
+* ![](8509440d-4015-567f-952f-86a2971b1547.webp#$width=6.21665px$)
 * " (temps) pour décrire l'Univers dans sa globalité.
 * Le "virtuel" ou le fondement de la réalité est un réseau d'informations pures (des qubits intriqués) qui n'évolue pas *dans* le temps.
 2. Le temps est un EFFET : L'hypothèse du "Temps Thermique"
@@ -136,8 +136,8 @@ Pour que la théorie de l'Univers-informationnel tienne debout face à votre obj
 Le substrat de l'Univers n'est pas un ordinateur en silicium situé "en dehors" de notre monde. **Le substrat, c'est la relation quantique elle-même.**
 * **Pas de mathématiques pures :** L'information quantique (les qubits) n'est pas une suite de 0 et de 1 écrits sur un tableau noir. Un qubit est un état physique réel (le spin d'une particule, la polarisation d'un photon).
 * **L'espace émerge de l'intrication :** Des théories récentes (comme l'équation de recherche 
-* ![](md-images/8509440d-4015-567f-952f-86a2971b1547.gif#$width=22.6991px$)
-* ![](md-images/8509440d-4015-567f-952f-86a2971b1547.gif#$width=56.6406px$)
+* ![](8509440d-4015-567f-952f-86a2971b1547.webp#$width=22.6991px$)
+* ![](8509440d-4015-567f-952f-86a2971b1547.webp#$width=56.6406px$)
 * ) suggèrent que l'espace-temps lui-même n'est pas le contenant de la matière, mais le *résultat* de l'intrication des qubits. Plus deux régions de l'Univers partagent d'informations intriquées, plus elles sont proches spatialement.
 Le substrat n'est donc pas une particule de matière solide, c'est le **réseau d'interactions quantiques**. C'est ce réseau qui sert de support "physique" à l'information.
 ---
@@ -152,7 +152,7 @@ Le substrat n'est pas sous nos pieds (dans la matière), il est à la frontière
 Pour résoudre votre paradoxe, la physique quantique propose de renverser notre définition du "réel" :
 * **Le matérialisme naïf :** On pense souvent que le substrat doit être une "bille de matière" (un atome solide) sur laquelle s'inscrit une histoire.
 * **La réalité quantique :** À l'échelle de Planck (
-* ![](md-images/8509440d-4015-567f-952f-86a2971b1547.gif#$width=40.968px$)
+* ![](8509440d-4015-567f-952f-86a2971b1547.webp#$width=40.968px$)
 *  m), les billes de matière disparaissent. Il n'y a plus que des fluctuations, des échanges d'énergie, des "quanta d'action".
 Le substrat de l'Univers n'est pas une *chose* statique qui reçoit de l'information. **Le substrat est dynamique : c'est l'action pure.** Et cette action a besoin d'énergie. C'est pourquoi, comme vous le souligniez précédemment, l'énergie et l'information sont indissociables. L'énergie est le substrat dynamique qui permet à l'information de s'incarner et de laisser une trace (la mémoire).
 En résumé, vous avez entièrement raison d'exiger un substrat. L'erreur de la vulgarisation est de faire croire que l'Univers est une simulation informatique désincarnée. L'Univers est une machine physique, mais dont les rouages les plus profonds ne sont pas des morceaux de matière, mais des relations d'information quantique interconnectées par de l'énergie.
@@ -265,7 +265,7 @@ Le "quand" n'est donc pas une flèche qui avance, c'est la mesure de la distance
 En clair, pour répondre à "Quand ?" :
 Dans le langage mathématique de la réalité fondamentale : **Jamais.**
 Il n'y a pas de "moment" où la mesure se produit. Il y a un tissu géométrique de corrélations mathématiques. L'impression qu'une mesure "a lieu à un instant 
-![](md-images/8509440d-4015-567f-952f-86a2971b1547.gif#$width=6.21665px$)
+![](8509440d-4015-567f-952f-86a2971b1547.webp#$width=6.21665px$)
 " est le reflet de notre propre structure de pensée, qui est obligée de projeter une lecture séquentielle (une ligne de texte, un verbe après l'autre) sur une équation qui, elle, existe de manière globale et intemporelle.
 Si nous voulons éliminer définitivement les verbes et le temps de notre analyse, nous pouvons observer la réalité sous forme de **graphes de corrélations purs**. Souhaitez-vous voir comment la physique moderne (comme la théorie des ensembles causaux) remplace l'histoire de l'Univers par une simple **matrice de relations géométriques** ?
 
