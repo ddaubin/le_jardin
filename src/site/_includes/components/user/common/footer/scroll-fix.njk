@@ -1,0 +1,18 @@
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Cible le conteneur de l'arborescence à gauche
+    const sidebar = document.querySelector('.filetree-sidebar, nav.filetree-sidebar, .filetree-wrapper');
+    if (!sidebar) return;
+
+    // 1. Restaure immédiatement la position de défilement précédente
+    const savedScroll = sessionStorage.getItem('dg_sidebar_scroll');
+    if (savedScroll) {
+      sidebar.scrollTop = parseInt(savedScroll, 10);
+    }
+
+    // 2. Enregistre la position à chaque mouvement de molette ou de barre
+    sidebar.addEventListener('scroll', () => {
+      sessionStorage.setItem('dg_sidebar_scroll', sidebar.scrollTop);
+    }, { passive: true });
+  });
+</script>
