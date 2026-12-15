@@ -9,15 +9,15 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 2015 1016 QUÊTE DES 4 RABBIS x</strong></summary>
+  <summary><strong>📄 2015 1016 QUÊTE DES 4 RABBIS</strong></summary>
   <br>
   <iframe 
-    src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/2015 1016 QUÊTE DES 4 RABBIS x&embedded=true" 
+    src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/2015 1016 QUÊTE DES 4 RABBIS x.pdf&embedded=true" 
     width="100%" 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="2015 1016 QUÊTE DES 4 RABBIS x">
+    title="2015 1016 QUÊTE DES 4 RABBIS">
   </iframe>
 </details>
 
