@@ -9,7 +9,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 2016 RÈGNE DE L'ESPRIT 2p x</strong></summary>
+  <summary><strong>📄 2016 RÈGNE DE L'ESPRIT</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/2016 RÈGNE DE L'ESPRIT 2p x.pdf&embedded=true" 
@@ -17,7 +17,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="2016 RÈGNE DE L'ESPRIT 2p x">
+    title="2016 RÈGNE DE L'ESPRIT">
   </iframe>
 </details>
 
