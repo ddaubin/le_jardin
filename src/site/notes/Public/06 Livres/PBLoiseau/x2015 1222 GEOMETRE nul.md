@@ -9,7 +9,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 2015 1222 GEOMETRE nul x</strong></summary>
+  <summary><strong>📄 2015 1222 GEOMETRE nul n'entre</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/2015 1222 GEOMETRE nul x.pdf&embedded=true" 
@@ -17,7 +17,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="2015 1222 GEOMETRE nul x">
+    title="2015 1222 GEOMETRE nul">
   </iframe>
 </details>
 
