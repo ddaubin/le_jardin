@@ -9,7 +9,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 Musée de Lattes école scribes 2016 x</strong></summary>
+  <summary><strong>📄 Musée de Lattes école scribes 2016</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/Musée de Lattes école scribes 2016 x.pdf&embedded=true" 
@@ -17,7 +17,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="Musée de Lattes école scribes 2016 x">
+    title="Musée de Lattes école scribes 2016">
   </iframe>
 </details>
 
