@@ -9,7 +9,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 COLONNES AUX GRENADES x</strong></summary>
+  <summary><strong>📄 COLONNES AUX GRENADES</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/COLONNES AUX GRENADES x.pdf&embedded=true" 
@@ -17,7 +17,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="COLONNES AUX GRENADES x">
+    title="COLONNES AUX GRENADES">
   </iframe>
 </details>
 
