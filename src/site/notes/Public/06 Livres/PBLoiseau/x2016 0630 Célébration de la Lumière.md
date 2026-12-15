@@ -9,7 +9,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 2016 0630 Célébration de la Lumière x</strong></summary>
+  <summary><strong>📄 2016 0630 Célébration de la Lumière</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/2016 0630 Célébration de la Lumière x.pdf&embedded=true" 
@@ -17,7 +17,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="2016 0630 Célébration de la Lumière x">
+    title="2016 0630 Célébration de la Lumière">
   </iframe>
 </details>
 
