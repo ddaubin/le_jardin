@@ -113,5 +113,18 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     }, 150);
   });
 </script>
+<script>
+  window.addEventListener("load", () => {
+    document.querySelectorAll('iframe[src*="https://google.com"]').forEach(iframe => {
+      try {
+        const urlObj = new URL(iframe.src);
+        const pdfUrl = urlObj.searchParams.get('url');
+        if (pdfUrl) {
+          iframe.src = pdfUrl;
+        }
+      } catch (e) {}
+    });
+  });
+</script>
   </body>
 </html>
