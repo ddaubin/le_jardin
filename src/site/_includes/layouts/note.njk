@@ -14,10 +14,6 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     {% for imp in dynamics.notes.head %}
       {% include imp %}
     {% endfor %}
-<script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body class="theme-{{meta.baseTheme}} markdown-preview-view markdown-rendered markdown-preview-section {% if settings.dgShowFileTree !== true %}no-filetree{% endif %} {% if settings.dgHomeLink === true and settings.dgShowFileTree !== true %}has-navbar{% endif %} {{meta.bodyClasses}}">
     {%include "components/notegrowthhistory.njk"%}
@@ -62,25 +58,6 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
         {% include imp %}
       {% endfor %}
       {{ content | hideDataview | taggify | link | resolveMdLinks | safe}}
-<hr style="margin-top: 2rem; opacity: 0.2;">
-<p style="font-size: 0.9em; opacity: 0.8; margin-bottom: 1rem;">
-  💬 <strong>Envie de réagir ou de laisser un mot ?</strong> Les commentaires passent par GitHub (une plateforme gratuite et sans publicité). La création d'un compte prend 1 minute, n'engage à rien et permet d'éviter les robots publicitaires.
-</p>
-<script src="https://giscus.app/client.js"
-        data-repo="ddaubin/le_jardin"
-        data-repo-id="R_kgDOWM3wJw"
-        data-category="Ideas"
-        data-category-id="DIC_kwDOWM3wJ84DNR-R"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="top"
-        data-theme="gruvbox_dark"
-        data-lang="fr"
-        crossorigin="anonymous"
-        async>
-</script>
       {% set slotName = "common.afterContent" %}{% include "components/pluginSlot.njk" %}
       {% set slotName = "notes.afterContent" %}{% include "components/pluginSlot.njk" %}
       {% for imp in dynamics.common.afterContent %}
