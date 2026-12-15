@@ -114,17 +114,17 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
   });
 </script>
 <script>
-  window.addEventListener("load", () => {
-    document.querySelectorAll('iframe[src*="https://google.com"]').forEach(iframe => {
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll('iframe[src*="gview"]').forEach(iframe => {
       try {
         const urlObj = new URL(iframe.src);
         const pdfUrl = urlObj.searchParams.get('url');
         if (pdfUrl) {
-          iframe.src = pdfUrl;
+          iframe.src = decodeURIComponent(pdfUrl);
         }
       } catch (e) {}
     });
   });
-</script>
+</script> 
   </body>
 </html>
