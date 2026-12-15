@@ -9,7 +9,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 2015 0504 Acacia tombe Osiris x</strong></summary>
+  <summary><strong>📄 2015 0504 Acacia tombe Osiris</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/2015 0504 Acacia tombe Osiris x.pdf&embedded=true" 
@@ -17,7 +17,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="2015 0504 Acacia tombe Osiris x">
+    title="2015 0504 Acacia tombe Osiris">
   </iframe>
 </details>
 
