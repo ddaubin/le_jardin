@@ -88,5 +88,30 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     {% endif %}
     {% include "components/basesScript.njk" %}
     {% include "components/excalidrawScript.njk" %}
+<script>
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      // Cherche le conteneur de la colonne gauche qui possède une barre de défilement
+      const leftPanel = document.querySelector('.filetree-sidebar, nav.filetree-sidebar, aside');
+      const scrollable = leftPanel && leftPanel.scrollHeight > leftPanel.clientHeight 
+        ? leftPanel 
+        : Array.from(document.querySelectorAll('nav, aside, div')).find(el => 
+            el.getBoundingClientRect().left < 100 && 
+            el.getBoundingClientRect().width > 150 && 
+            el.getBoundingClientRect().width < 450 && 
+            el.scrollHeight > el.clientHeight
+          );
+
+      if (scrollable) {
+        const saved = sessionStorage.getItem('dg_left_scroll');
+        if (saved) scrollable.scrollTop = parseInt(saved, 10);
+
+        scrollable.addEventListener('scroll', () => {
+          sessionStorage.setItem('dg_left_scroll', scrollable.scrollTop);
+        }, { passive: true });
+      }
+    }, 150);
+  });
+</script>
   </body>
 </html>
