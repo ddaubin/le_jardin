@@ -10,7 +10,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
 » P.B.Loiseau
 
 <details open>
-  <summary><strong>📄 EXPO BEZIERS FM x</strong></summary>
+  <summary><strong>📄 EXPO BEZIERS FM</strong></summary>
   <br>
   <iframe 
     src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/EXPO BEZIERS FM x.pdf&embedded=true" 
@@ -18,7 +18,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
     height="700px" 
     frameborder="0" 
     loading="lazy" 
-    title="EXPO BEZIERS FM x">
+    title="EXPO BEZIERS FM">
   </iframe>
 </details>
 
