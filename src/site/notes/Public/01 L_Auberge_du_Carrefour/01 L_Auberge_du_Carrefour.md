@@ -404,6 +404,5 @@ Ces références sont sélectionnées pour étayer les thèmes et concepts abord
 - [[Public/01 L_Auberge_du_Carrefour/04-Reves\|04-Reves]]
 - [[Public/01 L_Auberge_du_Carrefour/05-Mémoire\|05-Mémoire]]
 - [[Public/01 L_Auberge_du_Carrefour/06-Hologramme Fractal\|06-Hologramme Fractal]]
-- [[Public/Le Jardin\|Le Jardin]]
 
 { .block-language-dataview}

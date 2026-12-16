@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/x2010-1110-inri-alleluia/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/2010-1110-inri-alleluia/","dg-note-properties":{}}
 ---
 
 Losque les clefs du Portier ouvrent votre Temple intérieur** 

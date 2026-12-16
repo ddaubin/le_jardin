@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/x2016-0419-pierre-de-rosette/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/2016-0419-pierre-de-rosette/","dg-note-properties":{}}
 ---
 
 Losque les clefs du Portier ouvrent votre Temple intérieur** 
@@ -21,3 +21,4 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
   </iframe>
 </details>
 
+**Parents :** [[Public/06 Livres/PBLoiseau/Loiseau Pierre Bernard\|Loiseau Pierre Bernard]]

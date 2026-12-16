@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/x2012-06-marie-madeleine-l-initiatrice/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/2012-06-marie-madeleine-l-initiatrice/","dg-note-properties":{}}
 ---
 
 Losque les clefs du Portier ouvrent votre Temple intérieur** 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/public/02-metaphysique/02-metaphysique-s/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/02-metaphysique/02-metaphysique/","dg-note-properties":{}}
 ---
 
 Le Diélectrique d'Atoum, Maât et l'Hymne de la Perle

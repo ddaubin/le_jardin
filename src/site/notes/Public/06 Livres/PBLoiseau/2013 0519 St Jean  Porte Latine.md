@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/x2013-0519-st-jean-porte-latine/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/public/06-livres/pb-loiseau/2013-0519-st-jean-porte-latine/","dg-note-properties":{}}
 ---
 
 Losque les clefs du Portier ouvrent votre Temple intérieur** 
