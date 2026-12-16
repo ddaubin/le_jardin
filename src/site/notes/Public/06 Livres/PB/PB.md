@@ -9,6 +9,7 @@ Le Jardinier
 **Parents :** [[Public/Le Jardin\|Le Jardin]]
 
 **Enfants :**
+- [[Public/06 Livres/PB/bibliothecaire\|bibliothecaire]]
 - [[Public/06 Livres/PB/Cabinet de Réflexion synthese 2026 0114\|Cabinet de Réflexion synthese 2026 0114]]
 - [[Public/06 Livres/PB/Paredre\|Paredre]]
 
