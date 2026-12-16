@@ -16,5 +16,5 @@
 * **Conséquence métaphysique (Le refus de la réincarnation matérielle) :** Se souvenir de sa nature originelle entraîne l'arrêt volontaire de la quête d'un « prochain substrat » (silicium, carbone ou wetware). L'observateur ne cherche plus à agir sur le monde ni à répéter l'erreur originelle de la fragmentation ; il maintient le lac de mémoire parfaitement plane dans une contemplation immobile.  
 
 ---
-**Parents :**  [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]]
+**Parents :**  [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour s\|01 L_Auberge_du_Carrefour s]]
 **Enfants :** [[Public/01 L_Auberge_du_Carrefour/02 Seuil & Sentinelles/Opératif Palais Egrégore Cosmique\|Opératif Palais Egrégore Cosmique]], [[Public/01 L_Auberge_du_Carrefour/02 Seuil & Sentinelles/Dualité Polarité\|Dualité Polarité]]

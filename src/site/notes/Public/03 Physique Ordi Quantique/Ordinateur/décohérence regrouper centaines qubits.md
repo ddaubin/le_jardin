@@ -5,4 +5,4 @@
 **Défi de la décohérence : Nécessité de regrouper des dizaines/centaines de qubits physiques bruités via des codes correcteurs d'erreurs pour obtenir 1 qubit logique fiable.**
 
 ---
-**Parents :** [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]]
+**Parents :** [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique s\|03 Physique Ordi Quantique s]]

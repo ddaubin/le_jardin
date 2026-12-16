@@ -208,4 +208,4 @@ Souhaites-tu explorer :
 	* Ou **l’histoire de l’aubergiste**
 
 ---
-**Parents :** [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour\|01 L_Auberge_du_Carrefour]]
+**Parents :** [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour s\|01 L_Auberge_du_Carrefour s]]

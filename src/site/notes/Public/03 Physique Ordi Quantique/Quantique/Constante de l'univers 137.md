@@ -7,4 +7,4 @@ La quantité en question est la **constante de structure fine** :
 Elle mesure essentiellement la force de l’interaction électromagnétique. C’est une **constante fondamentale mesurée expérimentalement**, qui intervient dans énormément de phénomènes : spectres atomiques, électrodynamique quantique, structure de la matière, etc.
 
 ---
-**Parents :** [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]]
+**Parents :** [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique s\|03 Physique Ordi Quantique s]]
