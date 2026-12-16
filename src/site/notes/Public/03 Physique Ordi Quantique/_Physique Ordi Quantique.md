@@ -6,7 +6,7 @@ Vers l'ordinateur quantique ?
 Support des futures IA ?
 
 ---
-**Parents :**  [[Public/12 Vrac/Le Jardin\|Le Jardin]]
+**Parents :**  [[Public/Le Jardin\|Le Jardin]]
 **Enfants :** 
 xxxxxx
 - [[Public/03 Physique Ordi Quantique/Agenda/Horizon temporel estimé\|Horizon temporel estimé]]
@@ -39,6 +39,6 @@ xxxxxx
 - [[Public/03 Physique Ordi Quantique/Quantique/Unitarité et Mémoire de l'Univers\|Unitarité et Mémoire de l'Univers]]
 - [[Public/03 Physique Ordi Quantique/Quantique/_Quantique\|_Quantique]]
 - [[Public/03 Physique Ordi Quantique/Quantique/mondes multiples\|mondes multiples]]
-- [[Public/12 Vrac/Le Jardin\|Le Jardin]]
+- [[Public/Le Jardin\|Le Jardin]]
 
 { .block-language-dataview}

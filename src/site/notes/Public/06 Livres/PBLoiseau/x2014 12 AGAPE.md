@@ -21,3 +21,5 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
   </iframe>
 </details>
 
+---
+**Parents :** [[Public/06 Livres/PBLoiseau/Loiseau Pierre Bernard\|Loiseau Pierre Bernard]]
