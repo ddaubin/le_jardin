@@ -78,4 +78,4 @@ Yoga egyptien https://www.iiy-yogikhane.ch/home.html
 Le mont analogue Gurdjief chien st Christophe anubis
 
 ---
-**Parents :** [[Public/02 Metaphysique/02 Metaphysique\|02 Metaphysique]]
+**Parents :** [[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]

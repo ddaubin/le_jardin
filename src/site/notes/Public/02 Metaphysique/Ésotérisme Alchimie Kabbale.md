@@ -40,4 +40,4 @@
 * **Le Shin (ש) et l'avènement d'Iéshouah (`י-ה-ש-ו-ה`) :** La lettre-feu à trois branches (*Shin*) s'insère au centre du Tétragramme brisé comme médiateur, filtre sauveur et ciment de réparation (*Tikkoun*), formant le Pentagramme du Logos incarné.  
 
 ---
-**Parents :** [[Public/02 Metaphysique/02 Metaphysique\|02 Metaphysique]]
+**Parents :** [[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]

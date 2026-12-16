@@ -10,4 +10,4 @@
 
 ---
 **Parents :** 
-[[Public/02 Metaphysique/02 Metaphysique\|02 Metaphysique]]
+[[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]

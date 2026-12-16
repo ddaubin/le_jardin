@@ -5,4 +5,4 @@
 sens 4 niveaux
 
 ---
-**Parents :** [[Public/02 Metaphysique/02 Metaphysique\|02 Metaphysique]]
+**Parents :** [[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]
