@@ -12,7 +12,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
   <summary><strong>📄 Paredre</strong></summary>
   <br>
   <iframe 
-    src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/Paredre .pdf&embedded=true" 
+    src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/pb/Paredre .pdf&embedded=true" 
     width="100%" 
     height="700px" 
     frameborder="0" 
