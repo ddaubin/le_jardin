@@ -139,26 +139,34 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
           const cleanUrl = decodeURIComponent(pdfUrl);
           iframe.src = cleanUrl;
 
-          // Extraction propre du nom du fichier pour le téléchargement
-          const fileName = decodeURIComponent(cleanUrl.split('/').pop().split('?')[0]) || 'document.pdf';
-
-          // Création du bouton de téléchargement
+          // Conteneur discret aligné à droite
           const btnContainer = document.createElement('div');
-          btnContainer.style.cssText = 'margin: 12px 0 8px 0; text-align: right;';
+          btnContainer.style.cssText = 'margin: 6px 0; text-align: right;';
 
-          const downloadBtn = document.createElement('a');
-          downloadBtn.href = cleanUrl;
-          downloadBtn.download = fileName;
-          downloadBtn.target = '_blank';
-          downloadBtn.textContent = '📥 nouvelle fenêtre';
-          downloadBtn.style.cssText = 'display: inline-block; padding: 6px 14px; background-color: #d4af37; color: #1a1a1a; font-weight: bold; text-decoration: none; border-radius: 5px; font-size: 0.9em;';
+          // Lien stylisé en bouton fin et sobre
+          const openBtn = document.createElement('a');
+          openBtn.href = cleanUrl;
+          openBtn.target = '_blank';
+          openBtn.rel = 'noopener noreferrer';
+          openBtn.textContent = '↗ Ouvrir dans un nouvel onglet';
+          openBtn.style.cssText = 'display: inline-block; padding: 3px 10px; background-color: transparent; color: #d4af37; border: 1px solid rgba(212, 175, 55, 0.45); border-radius: 4px; font-size: 0.8em; text-decoration: none; transition: all 0.2s;';
 
-          btnContainer.appendChild(downloadBtn);
+          openBtn.onmouseover = () => {
+            openBtn.style.backgroundColor = 'rgba(212, 175, 55, 0.15)';
+            openBtn.style.borderColor = '#d4af37';
+          };
+          openBtn.onmouseout = () => {
+            openBtn.style.backgroundColor = 'transparent';
+            openBtn.style.borderColor = 'rgba(212, 175, 55, 0.45)';
+          };
+
+          btnContainer.appendChild(openBtn);
           iframe.parentNode.insertBefore(btnContainer, iframe);
         }
       } catch (e) {}
     });
   });
 </script>
+
   </body>
 </html>
