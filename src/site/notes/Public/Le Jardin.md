@@ -64,6 +64,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 - [[Public/12 Vrac/12_Trier\|12_Trier]]
 - [[Public/12 Vrac/13_Orphelins\|13_Orphelins]]
 - [[Public/06 Livres/PBLoiseau/Loiseau Pierre Bernard\|Loiseau Pierre Bernard]]
+- [[Public/06 Livres/PB/PB\|PB]]
 
 { .block-language-dataview}
 
