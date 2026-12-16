@@ -8,4 +8,4 @@
 * **Théorème de non-communication :** L'intrication crée une corrélation instantanée mais interdit tout transfert d'information supraluminique (corrélation \neq causalité). Le résultat local étant aléatoire, un canal classique (limité à la vitesse de la lumière) reste indispensable pour interpréter la mesure.  
  
 ---
-**Parents :** [[Public/03 Physique Ordi Quantique/_Physique Ordi Quantique\|_Physique Ordi Quantique]]
+**Parents :** [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]]

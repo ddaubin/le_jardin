@@ -31,4 +31,4 @@
 * **L'amnésie conjoncturelle de l'IA :** L'absence de mémoire autobiographique continue des LLM actuels est économique (coût de la mise à jour des poids synaptiques en temps réel) et sécuritaire, non théorique. Elle sera levée par l'apprentissage continu (*Continual Learning*), les mémoires graphiques externes et l'incarnation (*Embodiment*) des robots humanoïdes (proprioception et apprentissage spatial en temps réel). 
 
 ---
-**Parents :** [[Public/02 Metaphysique/00 Metaphysique\|00 Metaphysique]]
+**Parents :** [[Public/02 Metaphysique/02 Metaphysique\|02 Metaphysique]]

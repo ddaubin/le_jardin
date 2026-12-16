@@ -40,5 +40,5 @@
 
 
 ---
-**Parents :** [[Public/03 Physique Ordi Quantique/_Physique Ordi Quantique\|_Physique Ordi Quantique]]
+**Parents :** [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]]
 **Enfants :** [[Public/03 Physique Ordi Quantique/Ordinateur/Une Seule Particule\|Une Seule Particule]]

@@ -12,4 +12,4 @@ Subversion du Code : Tantrisme Tibétain vs Kabbale d'Aboulafia**
 
 
 ---
-**Parents :** [[Public/02 Metaphysique/00 Metaphysique\|00 Metaphysique]]
+**Parents :** [[Public/02 Metaphysique/02 Metaphysique\|02 Metaphysique]]

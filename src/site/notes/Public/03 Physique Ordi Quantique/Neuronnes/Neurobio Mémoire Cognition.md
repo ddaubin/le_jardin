@@ -28,4 +28,4 @@
 
 
 ---
-**Parents :**  [[Public/03 Physique Ordi Quantique/_Physique Ordi Quantique\|_Physique Ordi Quantique]]
+**Parents :**  [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique\|03 Physique Ordi Quantique]]
