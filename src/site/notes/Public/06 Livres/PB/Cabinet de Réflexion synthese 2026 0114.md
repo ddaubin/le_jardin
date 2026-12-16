@@ -12,7 +12,7 @@ EDITÉ PAR L’ATELIER ITINÉRANT DU COMPAGNON DU LIVRE - 
   <summary><strong>📄 Cabinet de Réflexion synthese 2026 0114</strong></summary>
   <br>
   <iframe 
-    src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/Cabinet de Réflexion synthese 2026 0114.pdf&embedded=true" 
+    src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/pb/Cabinet de Réflexion synthese 2026 0114.pdf.pdf&embedded=true" 
     width="100%" 
     height="700px" 
     frameborder="0" 
