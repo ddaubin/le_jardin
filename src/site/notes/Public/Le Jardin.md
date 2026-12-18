@@ -2,6 +2,9 @@
 {"dg-publish":true,"permalink":"/public/le-jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
+
+<div style="text-align: center; margin: 20px 0;"> <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;"> <img src="barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;"> </a> </div>
+
 Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
  je ne pus choisir.
        **J'ai posé ma tente**
@@ -70,3 +73,5 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 
 
+visitez l'enfant :
+<div style="text-align: center; margin: 20px 0;"> <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;"> <img src="barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;"> </a> </div>
