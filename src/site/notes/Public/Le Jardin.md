@@ -3,11 +3,16 @@
 ---
 
 
+
+
+
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
+    <img src="/img/user/md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
   </a>
 </div>
+
+
 ci dessus l'enfant
 
 Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
@@ -80,11 +85,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 visitez l'enfant :
 
-<div style="text-align: center; margin: 20px 0;">
-  <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
-  </a>
-</div>
 
 
-
+<span style="opacity: 0; position: absolute; pointer-events: none;">![md-images/barquesmortuaires.webp\|1](/img/user/md-images/barquesmortuaires.webp)
+</span>
