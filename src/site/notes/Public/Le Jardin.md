@@ -87,3 +87,5 @@ visitez l'enfant :
 </div>
 
 ![|0](/img/user/md-images/barquesmortuaires.webp)
+
+![barquesmortuaires.webp](/img/user/md-images/barquesmortuaires.webp)
