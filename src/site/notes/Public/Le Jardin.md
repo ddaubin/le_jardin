@@ -5,7 +5,7 @@
 
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
+    <img src="md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
   </a>
 </div>
 ci dessus l'enfant
@@ -82,10 +82,9 @@ visitez l'enfant :
 
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
+    <img src="md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
   </a>
 </div>
 
-![|0](/img/user/md-images/barquesmortuaires.webp)
 
-![barquesmortuaires.webp](/img/user/md-images/barquesmortuaires.webp)
+
