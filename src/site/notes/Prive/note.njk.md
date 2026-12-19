@@ -17,13 +17,14 @@
 /
 
 # note.njk
+à partir de là
 ---
 permalink: "notes/{{ page.fileSlug | slugify }}/"
 ---
-<!DOCTYPE html>
-html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme }}">
-  <head>
-    <title>{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}</title>
+$!DOCTYPE html>
+$html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme }}">
+  $head>
+    $title>{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}$/title>
     {%include "components/pageheader.njk"%}
     {% set slotName = "common.head" %}{% include "components/pluginSlot.njk" %}
     {% set slotName = "notes.head" %}{% include "components/pluginSlot.njk" %}
@@ -33,32 +34,32 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
     {% for imp in dynamics.notes.head %}
       {% include imp %}
     {% endfor %}
-  </head>
-  <body class="theme-{{meta.baseTheme}} markdown-preview-view markdown-rendered markdown-preview-section {% if settings.dgShowFileTree !== true %}no-filetree{% endif %} {% if settings.dgHomeLink === true and settings.dgShowFileTree !== true %}has-navbar{% endif %} {{meta.bodyClasses}}">
+  $/head>
+  $body class="theme-{{meta.baseTheme}} markdown-preview-view markdown-rendered markdown-preview-section {% if settings.dgShowFileTree !== true %}no-filetree{% endif %} {% if settings.dgHomeLink === true and settings.dgShowFileTree !== true %}has-navbar{% endif %} {{meta.bodyClasses}}">
     {%include "components/notegrowthhistory.njk"%}
 
     {% set regionName = "navigation" %}
     {% set regionFallback = "components/navbar.njk" %}
     {% include "components/pluginRegion.njk" %}
 
-    <main class="content cm-s-obsidian print {{contentClasses}}">
-      <header>
+    $main class="content cm-s-obsidian print {{contentClasses}}">
+      $header>
         {% if settings.dgShowInlineTitle === true %}
-          <h1 data-note-icon="{% if noteIcon %}{{noteIcon}}{% else %}{{meta.noteIconsSettings.default}}{% endif %}">{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}</h1>
+          $h1 data-note-icon="{% if noteIcon %}{{noteIcon}}{% else %}{{meta.noteIconsSettings.default}}{% endif %}">{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}$/h1>
         {% endif %}
-        <div class="header-meta">
+        $div class="header-meta">
           {% if settings.dgShowTags === true and tags %}
-            <div class="header-tags">
+            $div class="header-tags">
               {% for tag in tags %}
                 {% if tag != 'gardenEntry' and tag !='note' %}
-                  <a class="tag">
+                  $a class="tag">
                     #{{tag}}
-                  </a>
+                  $/a>
                 {% endif %}
               {% endfor %}
-            </div>
+            $/div>
           {% endif %}
-        </div>
+        $/div>
       {% set slotName = "common.header" %}{% include "components/pluginSlot.njk" %}
       {% set slotName = "notes.header" %}{% include "components/pluginSlot.njk" %}
       {% for imp in dynamics.common.header %}
@@ -67,7 +68,7 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
       {% for imp in dynamics.notes.header %}
         {% include imp %}
       {% endfor %}
-      </header>
+      $/header>
       {% set slotName = "common.beforeContent" %}{% include "components/pluginSlot.njk" %}
       {% set slotName = "notes.beforeContent" %}{% include "components/pluginSlot.njk" %}
       {% for imp in dynamics.common.beforeContent %}
@@ -85,7 +86,7 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
       {% for imp in dynamics.notes.afterContent %}
         {% include imp %}
       {% endfor %}
-<script src="https://giscus.app/client.js"
+$script src="https://giscus.app/client.js"
         data-repo="ddaubin/le_jardin"
         data-repo-id="R_kgDOWM3wJw"
         data-category="Ideas"
@@ -100,8 +101,8 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
         data-loading="lazy"
         crossorigin="anonymous"
         async>
-</script>
-    </main>
+$/script>
+    $/main>
 
     {% if settings.dgShowBacklinks === true or settings.dgShowLocalGraph === true or settings.dgShowToc === true or dynamics.sidebar.top.length > 0 or dynamics.sidebar.bottom.length > 0 or plugins.slots["sidebar.top"] or plugins.slots["sidebar.bottom"] %}
       {%include "components/sidebar.njk"%}
@@ -123,7 +124,7 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
     {% endif %}
     {% include "components/basesScript.njk" %}
     {% include "components/excalidrawScript.njk" %}
-<script>
+$script>
   window.addEventListener("load", () => {
     setTimeout(() => {
       // Cherche le conteneur de la colonne gauche qui possède une barre de défilement
@@ -131,9 +132,9 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
       const scrollable = leftPanel && leftPanel.scrollHeight > leftPanel.clientHeight 
         ? leftPanel 
         : Array.from(document.querySelectorAll('nav, aside, div')).find(el => 
-            el.getBoundingClientRect().left < 100 && 
+            el.getBoundingClientRect().left $ 100 && 
             el.getBoundingClientRect().width > 150 && 
-            el.getBoundingClientRect().width < 450 && 
+            el.getBoundingClientRect().width $ 450 && 
             el.scrollHeight > el.clientHeight
           );
 
@@ -147,8 +148,8 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
       }
     }, 40);
   });
-</script>
-<script>
+$/script>
+$script>
   document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll('iframe[src*="gview"]').forEach(iframe => {
       try {
@@ -185,17 +186,17 @@ html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme 
       } catch (e) {}
     });
   });
-</script>
+$/script>
 html
 {% if "/prive/" in page.url %}
-<div id="verrou-page" style="position:fixed; top:0; left:0; width:100%; height:100%; background:#ffffff; z-index:99999; display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:sans-serif; color:#1e293b;">
-  <h2 style="margin-bottom:15px;">🔒 Page protégée</h2>
-  <input type="password" id="saisie-mdp" placeholder="Entrez le mot de passe" style="padding:10px; font-size:16px; border:1px solid #cbd5e1; border-radius:6px; margin-bottom:10px;">
-  <button onclick="verifierMdp()" style="padding:10px 20px; font-size:16px; background:#1e293b; color:#ffffff; border:none; border-radius:6px; cursor:pointer;">Ouvrir la page</button>
-  <p id="erreur-mdp" style="color:#dc2626; margin-top:10px; display:none;">Mot de passe incorrect</p>
-  <a href="/" style="margin-top:25px; font-size:14px; color:#64748b; text-decoration:none;">← Retourner à l'accueil du jardin</a>
-</div>
-<script>
+$div id="verrou-page" style="position:fixed; top:0; left:0; width:100%; height:100%; background:#ffffff; z-index:99999; display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:sans-serif; color:#1e293b;">
+  $h2 style="margin-bottom:15px;">🔒 Page protégée$/h2>
+  $input type="password" id="saisie-mdp" placeholder="Entrez le mot de passe" style="padding:10px; font-size:16px; border:1px solid #cbd5e1; border-radius:6px; margin-bottom:10px;">
+  $button onclick="verifierMdp()" style="padding:10px 20px; font-size:16px; background:#1e293b; color:#ffffff; border:none; border-radius:6px; cursor:pointer;">Ouvrir la page$/button>
+  $p id="erreur-mdp" style="color:#dc2626; margin-top:10px; display:none;">Mot de passe incorrect$/p>
+  $a href="/" style="margin-top:25px; font-size:14px; color:#64748b; text-decoration:none;">← Retourner à l'accueil du jardin$/a>
+$/div>
+$script>
   const MOT_DE_PASSE = "************";
   if (sessionStorage.getItem("acces_autorise") === MOT_DE_PASSE) {
     document.getElementById("verrou-page").style.display = "none";
@@ -211,7 +212,7 @@ html
   document.getElementById("saisie-mdp").addEventListener("keypress", function(e) {
     if (e.key === "Enter") verifierMdp();
   });
-</script>
+$/script>
 {% endif %}
-  </body>
-</html>
+  $/body>
+$/html>
