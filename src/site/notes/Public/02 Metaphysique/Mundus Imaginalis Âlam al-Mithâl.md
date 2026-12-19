@@ -6,4 +6,4 @@
 
 ---
 **Parents :** [[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]
-**Enfants :** [[Public/12 Vrac/Mundus\|Mundus]]
+**Enfants :** [[Prive/12 Vrac/Mundus\|Mundus]]

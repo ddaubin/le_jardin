@@ -64,18 +64,18 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 ---
 **Enfants :** 
 
-- [[Public/09 Windows11_aides/00 Windows11_aides\|00 Windows11_aides]]
+- [[Prive/09 Windows11_aides/00 Windows11_aides\|00 Windows11_aides]]
 - [[Public/01 L_Auberge_du_Carrefour/01 L_Auberge_du_Carrefour s\|01 L_Auberge_du_Carrefour s]]
 - [[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]
 - [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique s\|03 Physique Ordi Quantique s]]
-- [[Public/12 Vrac/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]]
+- [[Prive/12 Vrac/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]]
 - [[Prive/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]]
-- [[Public/12 Vrac/07_Biblio-Dico\|07_Biblio-Dico]]
-- [[Public/12 Vrac/08_Divers\|08_Divers]]
-- [[Public/12 Vrac/10_Actu-Politique\|10_Actu-Politique]]
-- [[Public/12 Vrac/11_Art\|11_Art]]
-- [[Public/12 Vrac/12_Trier\|12_Trier]]
-- [[Public/12 Vrac/13_Orphelins\|13_Orphelins]]
+- [[Prive/12 Vrac/07_Biblio-Dico\|07_Biblio-Dico]]
+- [[Prive/12 Vrac/08_Divers\|08_Divers]]
+- [[Prive/12 Vrac/10_Actu-Politique\|10_Actu-Politique]]
+- [[Prive/12 Vrac/11_Art\|11_Art]]
+- [[Prive/12 Vrac/12_Trier\|12_Trier]]
+- [[Prive/12 Vrac/13_Orphelins\|13_Orphelins]]
 - [[Public/06 Livres/PBLoiseau/Loiseau Pierre Bernard\|Loiseau Pierre Bernard]]
 - [[Public/06 Livres/PB/PB\|PB]]
 
