@@ -5,7 +5,7 @@
 
 Le Jardinier
 
-![trone.webp](/img/user/md-images/trone.webp)
+![md-images/trone.webp](/img/user/md-images/trone.webp)
 
 ---
 **Parents :** [[Public/Le Jardin\|Le Jardin]]
@@ -13,9 +13,11 @@ Le Jardinier
 **Enfants :**
 - [[Public/06 Livres/PB/bibliothecaire\|bibliothecaire]]
 - [[Public/06 Livres/PB/Cabinet de Réflexion 2026 0114\|Cabinet de Réflexion 2026 0114]]
+- [[Public/06 Livres/PB/Egregore\|Egregore]]
 - [[Public/06 Livres/PB/Epopée\|Epopée]]
 - [[Public/06 Livres/PB/greffier\|greffier]]
 - [[Public/06 Livres/PB/Paredre\|Paredre]]
+- [[Public/06 Livres/PB/solsticiales01\|solsticiales01]]
 
 { .block-language-dataview}
 
