@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/prive/durand-daubin-rudand-paul/","dg-note-properties":{"prive":true}}
+{"dg-publish":true,"permalink":"/prive/durand-daubin-rudand-paul/","dg-note-properties":{}}
 ---
 
 
