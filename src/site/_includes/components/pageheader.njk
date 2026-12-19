@@ -67,3 +67,6 @@
 {% endif %}
 <style>
 </style>
+{% if page.url and ("/prive/" in page.url) %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
