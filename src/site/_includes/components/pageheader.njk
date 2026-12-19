@@ -5,16 +5,6 @@
 <meta name="robots" content="noindex, nofollow">
 {% endif %}
 
-{% if metatags %}
-    {% for name, content in metatags %}
-        {% if name.includes("og:") %}
-          <meta property="{{ name }}" content="{{ content }}">
-        {% else %}
-          <meta name="{{ name }}" content="{{ content }}">
-        {% endif %}
-    {% endfor %}
-{% endif %}
-
 <script type="importmap">
 {
   "imports": {
