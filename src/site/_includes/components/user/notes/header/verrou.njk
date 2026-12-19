@@ -1,1 +1,25 @@
-
+{% if dg-prive %}
+<div id="verrou-page" style="position:fixed; top:0; left:0; width:100%; height:100%; background:#ffffff; z-index:99999; display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:sans-serif; color:#1e293b;">
+  <h2 style="margin-bottom:15px;">🔒 Page protégée</h2>
+  <input type="password" id="saisie-mdp" placeholder="Entrez le mot de passe" style="padding:10px; font-size:16px; border:1px solid #cbd5e1; border-radius:6px; margin-bottom:10px;">
+  <button onclick="verifierMdp()" style="padding:10px 20px; font-size:16px; background:#1e293b; color:#ffffff; border:none; border-radius:6px; cursor:pointer;">Ouvrir la page</button>
+  <p id="erreur-mdp" style="color:#dc2626; margin-top:10px; display:none;">Mot de passe incorrect</p>
+</div>
+<script>
+  const MOT_DE_PASSE = "Obsidian&1947&Vercel";
+  if (sessionStorage.getItem("acces_autorise") === MOT_DE_PASSE) {
+    document.getElementById("verrou-page").style.display = "none";
+  }
+  function verifierMdp() {
+    if (document.getElementById("saisie-mdp").value === MOT_DE_PASSE) {
+      sessionStorage.setItem("acces_autorise", MOT_DE_PASSE);
+      document.getElementById("verrou-page").style.display = "none";
+    } else {
+      document.getElementById("erreur-mdp").style.display = "block";
+    }
+  }
+  document.getElementById("saisie-mdp").addEventListener("keypress", function(e) {
+    if (e.key === "Enter") verifierMdp();
+  });
+</script>
+{% endif %}
