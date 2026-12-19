@@ -69,7 +69,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 - [[Public/02 Metaphysique/02 Metaphysique s\|02 Metaphysique s]]
 - [[Public/03 Physique Ordi Quantique/03 Physique Ordi Quantique s\|03 Physique Ordi Quantique s]]
 - [[Prive/12 Vrac/04_Conscience_Automate_Catharsis\|04_Conscience_Automate_Catharsis]]
-- [[Prive/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]]
+- [[Prive/05 une vie/05_Parcours_de_Vie_et_Transmission\|05_Parcours_de_Vie_et_Transmission]]
 - [[Prive/12 Vrac/07_Biblio-Dico\|07_Biblio-Dico]]
 - [[Prive/12 Vrac/08_Divers\|08_Divers]]
 - [[Prive/12 Vrac/10_Actu-Politique\|10_Actu-Politique]]
