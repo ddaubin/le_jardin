@@ -3,13 +3,14 @@
 ---
 
 
-<div style="text-align: center; margin: 20px 0;">
-  <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="/md-images/fantome-bleu-sur-ocre.webp" alt=" - Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
-  </a>
-</div>
 
-<div style="text-align: center; margin: 20px 0;"> <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" rel="noopener noreferrer" style="display: inline-block; cursor: pointer;"> ![fantome-bleu-sur-ocre.webp\|300](/img/user/md-images/fantome-bleu-sur-ocre.webp) </a> </div>
+et
+
+<div align="center">
+
+[![fantome-bleu-sur-ocre.webp\|300](/img/user/md-images/fantome-bleu-sur-ocre.webp)](https://lac-de-memoire-jade.vercel.app)
+
+</div>
 
 ci dessus l'enfant
 
