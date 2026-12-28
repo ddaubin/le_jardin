@@ -4,13 +4,29 @@
 
 
 
-site associé ? :
 
-<a href="https://lac-de-memoire-jade.vercel.app">
-  <img src="/md-images/fantome-bleu-sur-ocre.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
-</a>
-![Image|left|300](/img/user/md-images/aurore-bleu-jaune-monts.webp)
+[![Image|right|300](https://lejardin-omega.vercel.app/img/optimized/vsKtyXxH9x-640.webp)](https://lac-de-memoire-jade.vercel.app)
+<style>
+div[align="center"] img {
+  border-radius: 200px;
+}
+</style>
+.
+.
+.
+.
+.
+Site associé : **Le Lac de Mémoire** ---->
+
+.
+.
+.
+
+
+
+
 Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
+![Image|left|300](/img/user/md-images/aurore-bleu-jaune-monts.webp)
  je ne pus choisir.
        **J'ai posé ma tente**
        J'ai accueilli les voyageurs
@@ -19,7 +35,7 @@ Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
        Et son jardin a déployé ses monuments
        de valons en valons,
        vers l'océan profond.     
-![Image|left|300](/img/user/md-images/aurore-bleu-jaune-monts.webp)
+![Image|right|300](/img/user/md-images/homme-ange.webp)
 
 CECI est un site d'apprentissage
 de manipulation de fichier md , 
@@ -32,17 +48,22 @@ produisant de multiples dechets
 Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
 .
 .
-![Image|center|250](/img/user/md-images/ARN.webp)
+![Image|left|250](/img/user/md-images/ARN.webp)
 
 **Au seuil du Grand Carrefour, je ne pus choisir.**
        **J'ai posé ma tente**
 **Sur un tronc abattu deux souvenirs contemplaient l'horizon.**
 **Anubis et St Christophe cynocéphale m'attendaient.**
           **Je les ignorai**
-![flammarion.webp\|450](/img/user/md-images/flammarion.webp)
+
+![Image|right|250](/img/user/md-images/flammarion.webp)
  (gravure de Flammarion  Urbi et Orbi — "à la ville et au monde" )
+ .
+ .
+ .
  
- Je traie la substantifique moelle.
+ 
+ **Je traie la substantifique moelle.**
  
  ![Image|right|250](/img/user/md-images/traire.webp)
 
@@ -93,12 +114,12 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
  
 [![Image|right|300](https://lejardin-omega.vercel.app/img/optimized/j34-Rmhbb2-681.webp)](https://lac-de-memoire-jade.vercel.app)
-
-encore
-
 <style>
 div[align="center"] img {
   border-radius: 200px;
 }
 </style>
-arrondis ?
+ 
+
+
+ 
