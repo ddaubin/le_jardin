@@ -9,7 +9,7 @@ site associé ? :
 <a href="https://lac-de-memoire-jade.vercel.app">
   <img src="/md-images/fantome-bleu-sur-ocre.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
 </a>
-
+![Image|left|300](/img/user/md-images/aurore-bleu-jaune-monts.webp)
 Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
  je ne pus choisir.
        **J'ai posé ma tente**
@@ -92,7 +92,9 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 ---
 
 
+[![Image|left|300](aurore-bleu-jaune-monts.webp)](https://lac-de-memoire-jade.vercel.app)
 
+encore
 <a href="https://lac-de-memoire-jade.vercel.app">
   <img src="/md-images/peinture-jacques.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
 </a>
