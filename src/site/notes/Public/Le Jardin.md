@@ -4,10 +4,10 @@
 
 
 
-site associé :
+site associé ? :
 
 <a href="https://lac-de-memoire-jade.vercel.app">
-  <img src="fantome-bleu-sur-ocre.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
+  <img src="/md-images/fantome-bleu-sur-ocre.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
 </a>
 
 Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
@@ -94,7 +94,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 
 <a href="https://lac-de-memoire-jade.vercel.app">
-  <img src="peinture-jacques.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
+  <img src="/md-images/peinture-jacques.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
 </a>
 <style>
 div[align="center"] img {
