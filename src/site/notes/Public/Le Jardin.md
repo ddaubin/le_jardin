@@ -57,6 +57,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ![autoportrait-12an.webp\|250](/img/user/md-images/autoportrait-12an.webp)
 
+et 
 
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
