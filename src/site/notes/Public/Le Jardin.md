@@ -4,7 +4,6 @@
 
 
 
-et
 
 <div align="center">
 
@@ -60,13 +59,7 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ![autoportrait-12an.webp\|250](/img/user/md-images/autoportrait-12an.webp)
 
-et
 
-<div style="text-align: center; margin: 20px 0;">
-  <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="/md-images/peinture-jacques.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
-  </a>
-</div>
 
 ---
 **Enfants :** 
@@ -90,9 +83,9 @@ et
 
 ---
 
-<div style="text-align: center; margin: 20px 0;">
-  <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="/md-images/fantome-bleu-sur-ocre.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
-  </a>
+<div align="center">
+
+[![peinture-jacques.webp\|300](/img/user/md-images/peinture-jacques.webp)](https://lac-de-memoire-jade.vercel.app)
+
 </div>
 
