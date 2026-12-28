@@ -91,13 +91,11 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ---
 
-
-[![Image|left|300](aurore-bleu-jaune-monts.webp)](https://lac-de-memoire-jade.vercel.app)
+ ![Image|right|250](/img/user/md-images/peinture-jacques.webp)
+[![Image|left|300](https://lejardin-omega.vercel.app/img/optimized/peinture-jacques.webp)](https://lac-de-memoire-jade.vercel.app)
 
 encore
-<a href="https://lac-de-memoire-jade.vercel.app">
-  <img src="/md-images/peinture-jacques.webp" alt="Image" width="300" style="float: right; margin-left: 15px; margin-bottom: 10px;">
-</a>
+
 <style>
 div[align="center"] img {
   border-radius: 200px;
