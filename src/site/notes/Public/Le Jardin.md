@@ -9,7 +9,12 @@
 
 [![fantome-bleu-sur-ocre.webp\|300](/img/user/md-images/fantome-bleu-sur-ocre.webp)](https://lac-de-memoire-jade.vercel.app)
 
-</div>
+</div><style>
+div[align="center"] img {
+  border-radius: 20px !important;
+}
+</style>
+
 
 ci dessus l'enfant
 
@@ -89,3 +94,9 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 </div>
 
+<style>
+div[align="center"] img {
+  border-radius: 200px;
+}
+</style>
+arrondis
