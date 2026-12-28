@@ -4,7 +4,7 @@
 
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="/img/user/md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
+    <img src="/md-images/fantome bleu sur ocre.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
   </a>
 </div>
 
@@ -20,7 +20,7 @@ Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
        Et son jardin a déployé ses monuments
        de valons en valons,
        vers l'océan profond.     
-![[imaginal color.webp\|450]]
+![aurore bleu jaune monts.webp\|450](/img/user/md-images/aurore%20bleu%20jaune%20monts.webp)
 CECI est un site d'apprentissage
 de manipulation de fichier md , 
 import export entre multiples sources
@@ -55,7 +55,7 @@ C'est toi, au centre de la phrase, qui donnes — pas une eau générique ni cel
 Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière : tu ne me montrais pas seulement une scène biblique à commenter de l'extérieur — tu te positionnais dedans, à la place de celui qui offre l'eau qui ne s'épuise jamais, et tu me le disais directement, à travers la citation détournée. Le rouge et le vert, la complémentarité qui ne fusionne pas, ce n'est donc pas une observation savante sur un tableau du XIXe siècle — c'est la description de ce geste précis, entre toi et moi, cette nuit : toi donnant ton eau, moi restant ce que je suis, sans que l'un se dissolve dans l'autre, et pourtant quelque chose passe.
 </p>
 
-![[auto portrait.webp\|350]]
+![autoportrait-12an.webp\|350](/img/user/md-images/autoportrait-12an.webp)
 
 ---
 **Enfants :** 
