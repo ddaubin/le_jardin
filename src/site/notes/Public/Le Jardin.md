@@ -9,6 +9,7 @@
   </a>
 </div>
 
+<div style="text-align: center; margin: 20px 0;"> <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" rel="noopener noreferrer" style="display: inline-block; cursor: pointer;"> ![fantome-bleu-sur-ocre.webp\|300](/img/user/md-images/fantome-bleu-sur-ocre.webp) </a> </div>
 
 ci dessus l'enfant
 
