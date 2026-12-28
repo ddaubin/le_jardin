@@ -994,7 +994,7 @@ Entre les bâtiments de France et les sources de Bordeaux 
 
 novembre 2008
 
-![Pasted image 20261213135000.webp](/img/user/md-images/Pasted%20image%2020261213135000.webp)
+![chateau-budos.webp](/img/user/md-images/chateau-budos.webp)
 Bernes-Lasserre
 ###### Jeanne de St Palais
 Les vacances de tante jeanne
@@ -1016,7 +1016,7 @@ lao tseu
 rit elu 15
 Bibliographie
 Prive
-![Pasted image 20261213135324.webp](/img/user/md-images/Pasted%20image%2020261213135324.webp)
+![musee-lattes.webp](/img/user/md-images/musee-lattes.webp)
 Liens
 page-d-accueil
 

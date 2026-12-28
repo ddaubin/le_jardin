@@ -98,4 +98,4 @@ Utilisez le code avec précaution.
 
 
 ---
-**Parents :** [[Prive/09 Windows11_aides/00 Windows11_aides\|00 Windows11_aides]]
+**Parents :** [[Prive/09 Windows11_aides/00 Windows11_aides\|Prive/09 Windows11_aides/00 Windows11_aides]]

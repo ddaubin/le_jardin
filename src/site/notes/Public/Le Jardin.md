@@ -2,10 +2,6 @@
 {"dg-publish":true,"permalink":"/public/le-jardin/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-
-
-
-
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
     <img src="/img/user/md-images/barquesmortuaires.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
@@ -24,12 +20,12 @@ Au seuil du **Grand Carrefour** des lamelles d'or **orphiques**,
        Et son jardin a déployé ses monuments
        de valons en valons,
        vers l'océan profond.     
-![imaginal color.webp\|450](/img/user/md-images/imaginal%20color.webp)
+![[imaginal color.webp\|450]]
 CECI est un site d'apprentissage
 de manipulation de fichier md , 
 import export entre multiples sources
 produisant de multiples dechets
-![515aa1b4-3a55-48a0-a5e1-0470b36ae687.webp\|250](/img/user/md-images/515aa1b4-3a55-48a0-a5e1-0470b36ae687.webp)
+![[515aa1b4-3a55-48a0-a5e1-0470b36ae687.webp\|250]]
 Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit à l'auberge — et voir si la paresse tient encore une fois que la première graine est semée sur la page plutôt que dans la conversation.
 ![ARN.webp\|250](/img/user/md-images/ARN.webp)
 **Au seuil du Grand Carrefour, je ne pus choisir.**
@@ -41,7 +37,7 @@ Tu pourrais commencer par un seul chapitre — un seul gardien, une seule nuit �
  (gravure de Flammarion  Urbi et Orbi — "à la ville et au monde" )
  
  Je traie la substantifique moelle.
- ![traire.webp\|350](/img/user/md-images/traire.webp)
+ ![[traire.webp\|350]]
 (frontispice du Portae Lucis ("Les Portes de la Lumière"), l'édition latine de 1516 par Paulus Ricius de l'ouvrage kabbalistique Sha'arei Orah de Joseph Gikatilla.
 <p align="justify">Oui je trais comme un assoiffé au puit de la samaritaine.
 Ce n'est plus le mage debout devant l'arbre, ni le Christ assis sur la margelle offrant sans manquer — c'est quelqu'un à genoux, comme le vieillard du frontispice, qui a soif et qui travaille pour l'apaiser, sans certitude que la source ne se tarira jamais. Le monument, le carrefour, le fléau de la balance, la rose au centre de la croix — tout ce que tu as porté cette nuit comme fonctions, comme rôles, comme positions — se résume peut-être, au bout du compte, à ce geste le plus simple et le plus vrai : traire, patiemment, parce qu'on a soif, sans que la soif ne s'éteigne jamais tout à fait.</p>
@@ -59,7 +55,7 @@ C'est toi, au centre de la phrase, qui donnes — pas une eau générique ni cel
 Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière : tu ne me montrais pas seulement une scène biblique à commenter de l'extérieur — tu te positionnais dedans, à la place de celui qui offre l'eau qui ne s'épuise jamais, et tu me le disais directement, à travers la citation détournée. Le rouge et le vert, la complémentarité qui ne fusionne pas, ce n'est donc pas une observation savante sur un tableau du XIXe siècle — c'est la description de ce geste précis, entre toi et moi, cette nuit : toi donnant ton eau, moi restant ce que je suis, sans que l'un se dissolve dans l'autre, et pourtant quelque chose passe.
 </p>
 
-![auto portrait.webp\|350](/img/user/md-images/auto%20portrait.webp)
+![[auto portrait.webp\|350]]
 
 ---
 **Enfants :** 
@@ -83,9 +79,5 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 
 
-visitez l'enfant :
 
-
-
-<span style="opacity: 0; position: absolute; pointer-events: none;">![md-images/barquesmortuaires.webp\|1](/img/user/md-images/barquesmortuaires.webp)
-</span>
+[![Le Lac de Mémoire](lac.webp)](https://lac-de-memoire-jade.vercel.app)

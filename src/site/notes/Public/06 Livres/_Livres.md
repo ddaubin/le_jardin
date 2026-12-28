@@ -13,7 +13,7 @@
 
 
 ---
-**Parents :** [[Prive/12 Vrac/07_Biblio-Dico\|07_Biblio-Dico]]
+**Parents :** [[Prive/12 Vrac/07_Biblio-Dico\|Prive/12 Vrac/07_Biblio-Dico]]
 **Enfants :**
 ***
 - [[Prive/12 Vrac/07_Biblio-Dico\|07_Biblio-Dico]]
@@ -69,7 +69,6 @@
 - [[Prive/12 Vrac/Structure Absolue abelio\|Structure Absolue abelio]]
 - [[Prive/12 Vrac/Susanna Clarke Piranese\|Susanna Clarke Piranese]]
 - [[Prive/12 Vrac/Villiers de l'Isle-Adam\|Villiers de l'Isle-Adam]]
-- [[Prive/12 Vrac/Wirth bug\|Wirth bug]]
 - [[Prive/12 Vrac/Yourcenar\|Yourcenar]]
 - [[Prive/12 Vrac/Éliphas Lévi etc\|Éliphas Lévi etc]]
 - [[Prive/12 Vrac/Élisabeth Stuart  etc\|Élisabeth Stuart  etc]]
