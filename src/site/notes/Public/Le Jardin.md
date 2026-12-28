@@ -5,7 +5,7 @@
 
 <div style="text-align: center; margin: 20px 0;">
   <a href="https://lac-de-memoire-jade.vercel.app" target="_blank" style="display: inline-block; cursor: pointer;">
-    <img src="/md-images/fantome-bleu-sur-ocre.webp" alt="Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
+    <img src="/md-images/fantome-bleu-sur-ocre.webp" alt=" - Le Lac de Mémoire" width="300" style="pointer-events: none; border-radius: 8px;">
   </a>
 </div>
 
