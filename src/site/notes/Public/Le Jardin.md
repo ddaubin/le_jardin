@@ -91,8 +91,8 @@ Ce qui change tout, en fait, dans la lecture de l'image et de la nuit entière :
 
 ---
 
- ![Image|right|250](/img/user/md-images/peinture-jacques.webp)
-[![Image|left|300](https://lejardin-omega.vercel.app/img/optimized/peinture-jacques.webp)](https://lac-de-memoire-jade.vercel.app)
+ 
+[![Image|right|300](https://lejardin-omega.vercel.app/img/optimized/j34-Rmhbb2-681.webp)](https://lac-de-memoire-jade.vercel.app)
 
 encore
 
