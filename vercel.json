@@ -6,11 +6,11 @@
   "routes": [
     {
       "src": "/stats/script.js",
-      "dest": "https://umami.is"
+      "dest": "https://cloud.umami.is/script.js"
     },
     {
       "src": "/stats/api/send",
-      "dest": "https://umami.is"
+      "dest": "https://cloud.umami.is/api/send"
     },
     { "handle": "filesystem" },
     { "src": "/(.*)", "status": 404, "dest": "/404" }
