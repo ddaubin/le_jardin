@@ -10,7 +10,7 @@
     },
     {
       "src": "/stats/api/send",
-      "dest": "https://cloud.umami.is/api/send"
+      "dest": "https://api-gateway.umami.dev/api/send"
     },
     { "handle": "filesystem" },
     { "src": "/(.*)", "status": 404, "dest": "/404" }
