@@ -72,17 +72,20 @@ img[alt*="left"] {
     margin-bottom: 10px !important;
 }
     /* Empêche le menu de gauche de recouvrir le contenu sur ordinateur */
- /* Force le menu de gauche à rester toujours affiché et fixe sur ordinateur */
+ /* Force le conteneur du menu (.filetree-wrapper) à rester visible et fixe */
 @media (min-width: 800px) {
-  .filetree-sidebar {
+  .filetree-wrapper {
     display: flex !important;
     position: fixed !important;
     left: 0 !important;
     top: 0 !important;
-    width: 300px !important;
     height: 100vh !important;
+    z-index: 10 !important;
+  }
+
+  .filetree-sidebar {
+    width: 300px !important;
     transform: none !important;
-    visibility: visible !important;
   }
 
   .content {
@@ -90,6 +93,7 @@ img[alt*="left"] {
     max-width: calc(100vw - 380px) !important;
   }
 }
+
 
 
 }
