@@ -2,6 +2,7 @@
 {"dg-publish":true,"permalink":"/prive/09-windows11-aides/fusion-disques/onedrive-sur-2-disques/","dg-note-properties":{}}
 ---
 
+
 -=- :{sous windows, jai encore oublié comment on associe deux disques avec un racourci:(style="color:#0000ffff"):}:
 -=- Pour accéder directement à l'outil permettant d'associer ou de gérer vos disques, le raccourci le plus rapide consiste à utiliser la commande diskmgmt.msc.
 -=- Voici comment ouvrir l'utilitaire de **Gestion des disques** et la procédure pour combiner vos volumes :

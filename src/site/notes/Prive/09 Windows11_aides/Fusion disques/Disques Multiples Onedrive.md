@@ -2,6 +2,7 @@
 {"dg-publish":true,"permalink":"/prive/09-windows11-aides/fusion-disques/disques-multiples-onedrive/","dg-note-properties":{}}
 ---
 
+
 cmd<br>C:\\Windows\\System32>MKLINK /J d:\\onedrive\\gens e:\\gens
 Jonction créée pour d:\\onedrive\\gens <<\=\==>> e:\\gens
 <br>
