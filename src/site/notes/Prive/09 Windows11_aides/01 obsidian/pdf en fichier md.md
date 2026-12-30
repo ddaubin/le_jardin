@@ -1,0 +1,140 @@
+---
+{"dg-publish":true,"permalink":"/prive/09-windows11-aides/01-obsidian/pdf-en-fichier-md/","dg-note-properties":{}}
+---
+
+
+Convertir un fichier odf en fichier md
+
+18 décembre 2026
+
+Pour convertir un document texte OpenDocument (**`.odt`**, souvent écrit par raccourci « ODF ») en Markdown (`.md`), ==le plus fiable en ligne de commande est Pandoc, et la voie la plus simple sans installation est de passer par **Google Docs** (ou **LibreOffice** → HTML → Markdown)==.
+
+1. En ligne de commande avec Pandoc (recommandé)
+
+Idéal pour garder les titres, listes, tableaux et liens propres :
+
+bash
+
+```
+pandoc document.odt -t gfm -o document.md
+```
+
+Utilisez le code avec précaution.
+
+- Remplacez `gfm` par `markdown` si vous préférez un Markdown plus classique.
+- Pour extraire aussi les images : ajoutez `--extract-media=./media`.
+
+2. Via LibreOffice Writer (conversion locale en 2 temps)
+
+3. Ouvrez le fichier `.odt` dans LibreOffice Writer (ou lancez `libreoffice --headless --convert-to html document.odt`).
+4. Convertissez le HTML obtenu en `.md` avec Pandoc (`pandoc document.html -t gfm -o document.md`) ou un petit script Python (`markdownify` / `html2text`).
+
+5. Via Google Docs (sans outil local)
+
+6. Importez votre `.odt` dans Google Drive et ouvrez-le avec Google Docs.
+7. Vérifiez la mise en forme, puis exportez via **Fichier > Télécharger > Markdown (.md)** (si l'option est disponible sur votre compte). [[1](https://www.adobe.com/fr/acrobat/resources/document-files/open-doc/odt-file.html), [2](https://www.youtube.com/watch?v=lrWRzv37HmI&t=60)]
+
+Et si c'est un tableur (`.ods`) ou une présentation (`.odp`) ?
+
+- **`.ods` (tableur)** : exportez en `.csv` ou `.xlsx`, puis convertissez en tableau Markdown (en Python avec `pandas` / `openpyxl` ou via un outil comme [MD Factory sur Microsoft Store](https://www.microsoft.com/fr-gn/p/pdf-to-markdown-converter-md-factory/9nzvc8jbv556) qui prend en charge `ODT`, `ODP` et `ODS` en local sous Windows).
+- **`.odp` (présentation)** : exportez en PDF ou texte, puis convertissez en `.md`. [[1](https://www.microsoft.com/fr-gn/p/pdf-to-markdown-converter-md-factory/9nzvc8jbv556)]
+
+Si vous précisez :
+
+- L'**extension exacte** (`.odt`, `.ods`, `.odp` ou un PDF)
+- Votre **système** (Windows, macOS, Linux ou en ligne)
+- La présence de **tableaux, formules ou images**
+
+Je pourrai vous donner la commande ou la méthode la plus fidèle pour votre fichier.
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAAB2ElEQVR4AZyUz2sTQRTHPzPZJppIfhTFm/2BVcQUixWx/hNWIdaDHhQ8i0c9lHiwHlTEHwcr6lURr4LeBNFjL0IIKFT0ppgYI2mS3ez4ZkpDYlZoOvu+b9778ua7b2aH1RXI/MhSFFQFZgjUvme4XkszqjtZLmNYBLIMN9JKcbWtuKJl3SWUPBJsyRQXrUh0B0Ykgx7YXNIIy1iRCF6oMEX61VtyH1fJvFtBJXcLGW3/FYntHWPk2Byx8XG8/DSxqQnwhxFpQvL+MioexxiD8jySN++A3V6ETmQneuog8bnjrrz94b2bR44cRednXPyvGxRpQaJQQGlNWPvFnwvnMb7v8m1nz4F0uTmRhTOurrH8EPPpM82XL1wePzEP8hKX9Lj+TjrgnZzH27efsF6n/egx9gatFa9hWi28iUm8hdMDZ6PpHSpBarHoGJVKkSuVyH39RigIymXH71i6Ad52F284vRHYOTZ5gNieMUyjAU3ZfBCgc6N4hVM0nz9zvN65Sz75rC3vok+k86VMdfYwlel8Hzqv39B6cs9x1ZlDBKWVroANrMhvG6yjiamsDsL/Cf5alyeUTtcXWF/Xcpce2GirUPBUJwy35VdwS0RqgmGsLgJ35diW/gIAAP//8SjaSQAAAAZJREFUAwDoBbXl6rCMWAAAAABJRU5ErkJggg==)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAAAdUlEQVR4AeyQoRGAMAxF0yzQSixYdmAEDgMrwAaVCFRX6QhMVTh0wwBJoxCI5u6Zf8m/3MN76qjEM7YUPdj9BNJA+GBqCZeoOiG+LyaImaCEEU94iEezOo0lwNUbcBoYhi1p+OjtnCFpqE7443JSS7iX/zh5AQAA//9q47GoAAAABklEQVQDAP98Zhr7ScnwAAAAAElFTkSuQmCC)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAACXklEQVR4AayTTYhSURTH/++NA00fDlkzLqbN0MAsBhoXMwtBAh3ETGhhywopGBzazDIFRcbVJG4khGhEXASGUpMEIeQYLkIMRBAXSrkTNGU0kPxK3+vdk1kWrWYunHPP+d/L757DvZcXT2HwOIUxBXE4HHC73QgEAoQefP6E490dNB/tYtRsonOUIP1vNwWZnZ2Fy+WCMBpB6HZxfPc2eh/S6LxL4sutm+h/zOBb/C2EXg9/jimIRqOhtWvr6xAHfYiYoZzjeYjdDri5Mzi7pUdPgtHC2E1BxhpN/AU5zt/fJhgJHIfOq5eo3dhCL/UegiCQzNx/Iex0ufUhLgWfA8IAojCC2P6Kcw+2cdHhAi9VxwDMpiBWq5VpCAaDNDM3t7EB5ZsE+BkRiidPIb9zDxzHsaWJTUFisRgKhQLsdvtkAwtkS0u4/CKGOc11lv5jBMnlckgkEqhWq9SrUqlEOp0mjemlUgnC0hXUarWJxvR4PE5AgnAcB71ej0qlAp1OB6fTiXK5TBoD70htmkwmjKSrZ/sikQjq9TqMRuNviEqlomRzcxPLy8t04traGmkGgwHPDg6QTCYx6PdJW1hYQKvVQrFYpJwqoUhyarWaTnPv7dEsSZC+FmQyGQvxfTikOZVKIRwOY3V1lXKCtNttSjKZDLLZLK6urKA3fpWNRgOP9/ehkh7g4uIi7TObzXh9eEgxcwTx+/2wWCxgvQ7Hp0WjUdK8Xi/k8/M4ktphF8D25fN56cp/vuYJxGazIRQK0b/5VbrP5yON6R6PBwqFAlqtdqKxnAGYUSUsOIn9AAAA//+gf1AGAAAABklEQVQDAGGDNe4zCFMYAAAAAElFTkSuQmCC)
+
++ 1
+
+- [](https://www.adobe.com/fr/acrobat/resources/document-files/open-doc/odt-file.html)
+    
+    ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAABxUlEQVR4AYySv2sUQRTHP2/uZncTondBPAgJFhGxs5CICmojp5WFlSdcEAURwUaboH+AYK2NhUjwF0IIClYWNiakSZ2kS6o0lyIkB7eXvc3kzYbk7lhIsrzvzLzvvO97b2bHNAYZ2SjzuVGi1SjjjoWPK/FtPeKckYC3zvEIIeIkn48THtqQd0aFNRVKXuepA+R2xcF9o8J8xY7S6RDiTiO7Q9Ap5NVCaHKsEjI8Snl5iTObmwyvrmJGzyubt7y4DfZOFXO2kkVLqYytVqGZuX2D6fP0IBSFsF5HrCVZWUaMIazVYEDA7/cITM86WxZu3CW4dh0Xt2i+egki2IkJirfvHS2WxBBNTkIY0pqZIf33l/j3LySMiB4/0cuz9H49lUW7ighu3oJOouhgH9SJv37RLmKsdsNASbXavo7euuLYUbxyicLYmJ43YFArnXr/gfT/POnaGoVKheLVy6BxXujRFasn4xfZevH8EM03U8iFcbafPc04KiMa1TWjvcaZq08l+THNzqePfdhdXCBdnMu45Ps0B49YX2bbV57VBPs/QRMQ6bIPmjpQZJzO3hxOhX9M0ua1+j99Jp2PNR+nVzabwtQeAAAA//9C4MWYAAAABklEQVQDAFnonTqldYe7AAAAAElFTkSuQmCC)
+    
+    Adobe
+    
+    Ouvrir, modifier et convertir un fichier ODT - Adobe
+    
+    Vous pouvez aussi ouvrir votre fichier ODT dans Google Docs, puis cliquer sur Fichier > Télécharger > Microsoft Word (. docx) pour...
+    
+    ![](data:image/png;base64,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)
+    
+- [](https://www.microsoft.com/fr-gn/p/pdf-to-markdown-converter-md-factory/9nzvc8jbv556)
+    
+    ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAZElEQVR4AezRrQ2AMBQE4JdThCX4qSQYwhokJOxAwgY4WIBNmIBBcBXMgIZWV5x4qe1LPnfP3OEdK8eca1ZvlzgGEnHpWVkejnI2zN8NTwsxDPZ+scydN8X0iWXSVNqplPkg7gEAAP//2GCf+QAAAAZJREFUAwC+jEz71UObvgAAAABJRU5ErkJggg==)
+    
+    Microsoft
+    
+    PDF to Markdown Converter — MD Factory - Microsoft
+    
+    MD Factory transforme vos PDF et documents en Markdown propre pour les agents. ODS, HTML, CSV, EML,
+    
+    ![](data:image/png;base64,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)
+    
+- [](https://www.ilovepdf.com/fr/pdf-en-markdown)
+    
+    ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAACJ0lEQVR4AaSSz2vScRjHX1+drs25WbnfYzuNJKzBTpmsf2B17NBgHoQOgROCbu0U7R5skARzgzUUERx4MWnYwdKDXtQ8mnjTvDRn4FfNvp8P+IWIguiB58P3836e9/O8n+fzNQz+wwz8xX50Omi1/5ihk0ulEpubm+zs7NBoNGifv6fx6CFfvR6+BQ/5/jHNoNv9pZBOdjqd1Ot1bDYb9vFxLo8O6X+p0C0WuHjxnJGFBS7fJRj0+3oBnTxEzGYzytgYpvV1BmoHFAXFauPiTQD1U5rO5xJD+40sAorRyNWnz7A8fgKikwLqh3NGXW5Gb90WKdJ1spi5WCySzWRoNptaQwWbz8+1g9eM3HRy/egtlvsPJC6Z2iHJYqNzc3Ok02le7u0xpskWGJqCK3fuYn91gPmGQ0tHbl/GtJuhq20wHo+TTCap1WpMTExQqVQ4PT0lGo2SyWZRJydJpVI6FgwG6WjPaDAajbTbbUKhEEtLS2xtbdFqteST2e12jo+P2d/fR1VVdnd3WVxcJJfL0ev1MGjG/Py8LCA6CoJwga+uruLxeMjn80xPTyNUnpyc4PV6sVgsyJk1+VitVlwuF+FwWAYEJlz8MDMzM+KTqakpqWx4lzMXCgXZXSxKJFSrVe5tbBCLxWQxn89HuVxmeXmZSW3+lZUVWcxgMpnw+/0EAgFmZ2cl6Ha7iZ2dybkjkQgOh4Pt7W0SiQRra2syRxy6bHH5V/8JAAD//xj8vqEAAAAGSURBVAMAivAK8igeNVsAAAAASUVORK5CYII=)
+    
+    iLovePDF
+    
+    Convertisseur PDF en Markdown. PDF vers MD en ligne gratuitement
+    
+    Convertissez gratuitement un fichier PDF en Markdown en ligne. Extrayez un texte propre et structuré, en conservant les titres, le...
+    
+
+Tout afficher
+
+Oups pdf en md
+
+18 décembre 2026
+
+Pour convertir un **PDF** en **Markdown (`.md`)**, ==le plus efficace est un outil dédié à la mise en page PDF (comme **Marker** ou **Docling** en local, ou un convertisseur web) plutôt qu’un simple copier-coller qui casse les tableaux et titres==.
+
+1. En local, haute fidélité (recommandé pour tableaux/colonnes)
+
+- Docling (IBM, open source, Python) : très bon sur la structure, titres et tableaux.
+    
+    bash
+    
+    ```
+    pip install docling
+    docling document.pdf --to md
+    ```
+    
+    Utilisez le code avec précaution.
+    
+- [Marker](https://pypi.org/project/marker/) (Python) : rapide et solide pour les PDF complexes (articles, docs techniques), avec option LLM pour affiner les formules/tableaux.
+
+2. En ligne de commande léger (texte simple)
+
+- **pdftotext** (Poppler) pour extraire le texte brut, puis nettoyage manuel ou script.
+- **PyMuPDF / pdfplumber** (Python) si vous voulez garder le contrôle sur l’extraction de blocs et tableaux.
+
+3. Sans installation (en ligne)
+
+- Ouvrir le PDF dans un outil de conversion PDF → Markdown ou **Google Docs** (ouvrir le PDF → corriger la mise en page → exporter si disponible), puis vérifier les sauts de ligne et tableaux.
+
+Points à contrôler après conversion
+
+- **Titres et listes** (niveaux `#` parfois décalés).
+- **Tableaux** (cellules fusionnées souvent à corriger).
+- **Images et formules** (souvent à réexporter séparément).
+- **PDF scanné** : nécessite un **OCR** en amont (sinon le `.md` sera vide ou illisible).
+
+Si vous m'indiquez :
+
+- Le **type de PDF** (texte natif ou scan)
+- La présence de **tableaux, formules ou multi-colonnes**
+- Votre préférence (**en ligne** ou **local / Python**)
+
+Je pourrai vous proposer le réglage ou le petit script le plus adapté.

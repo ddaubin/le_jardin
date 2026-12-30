@@ -1,0 +1,279 @@
+---
+{"dg-publish":true,"permalink":"/prive/09-windows11-aides/01-obsidian/publier-images/","dg-note-properties":{}}
+---
+
+
+<iframe src="https://docs.google.com/gview?url=https://eternel-jardinier.github.io/archives-pdf/pb/bibliothecaire.pdf&embedded=true" width="100%" height="700px" frameborder="0" loading="lazy" title="bibliothecaire"> </iframe> me permet d afficher sur vercel des fichiers pdf placé sur github puis je faire de meme avec des images
+
+18 décembre 2026
+
+**Oui, vous pouvez afficher des images hébergées sur GitHub sur votre site Vercel, mais sans utiliser Google Docs (`gview`) ni de balise .**
+
+Puisque votre dépôt utilise déjà GitHub Pages (`eternel-jardinier.github.io`), vos images sont directement accessibles via une simple balise HTML .
+
+Comment faire
+
+Remplacez votre par le code suivant en indiquant le chemin vers votre image :
+
+html
+
+```
+<img 
+  src="https://github.io" 
+  alt="Description de l'image" 
+  style="width: 100%; height: auto;" 
+  loading="lazy"
+/>
+```
+
+Utilisez le code avec précaution.
+
+Pourquoi ne pas utiliser `gview` pour les images ?
+
+- **Compatibilité native.** Contrairement aux PDF qui nécessitent un lecteur externe sur certains navigateurs, les navigateurs affichent nativement les formats d'images courants (`.jpg`, `.png`, `.webp`, `.svg`).
+- **Performance et fiabilité.** Vous évitez un chargement intermédiaire via les serveurs de Google, ce qui rend l'affichage beaucoup plus rapide et évite les erreurs de chargement fréquentes de `gview`.
+- **Mise en page fluide.** L'attribut `style="width: 100%; height: auto;"` permet à l'image de s'adapter automatiquement à la largeur de votre page Vercel sans barre de défilement inutile.
+
+_(Note : Si vous utilisez le lien brut d'un dépôt GitHub classique plutôt que GitHub Pages, utilisez l'URL commençant par `https://githubusercontent.com...`.)_
+
+Si vous utilisez un framework spécifique sur Vercel (comme **Next.js**, **React** ou du **HTML pur**), dites-le-moi pour que je vous indique la syntaxe la plus optimisée.
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+je peut diminuer l images en mettant 70% ?
+
+18 décembre 2026
+
+==**Oui, tout à fait, remplacer `100%` par `70%` réduira la largeur de l'image à 70 % de l'espace disponible.**==
+
+L'attribut `height: auto;` conservera automatiquement les bonnes proportions pour éviter que l'image ne soit déformée.
+
+html
+
+```
+<img 
+  src="https://github.io" 
+  alt="Description de l'image" 
+  style="width: 70%; height: auto;" 
+  loading="lazy"
+/>
+```
+
+Utilisez le code avec précaution.
+
+Astuce pour centrer l'image
+
+Par défaut, une image réduite à 70 % se placera tout à gauche de votre page. Si vous souhaitez la centrer, ajoutez `display: block; margin: 0 auto;` dans l'attribut `style` :
+
+html
+
+```
+<img 
+  src="https://github.io" 
+  alt="Description de l'image" 
+  style="width: 70%; height: auto; display: block; margin: 0 auto;" 
+  loading="lazy"
+/>
+```
+
+Utilisez le code avec précaution.
+
+Si vous le souhaitez, je peux vous montrer comment :
+
+Garder l'image à **100 % sur mobile** tout en la laissant à **70 % sur ordinateur**Ajouter une **bordure** ou des **coins arrondis** pour l'intégrer à votre design
+
+Dites-moi ce qui vous intéresse.
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+ca reste pleine page :
+
+18 décembre 2026
+
+**Une règle CSS globale de votre site (ou de votre framework) écrase très probablement votre `width: 70%`.**
+
+Voici les trois causes les plus fréquentes et comment les corriger immédiatement :
+
+1. Forcer la taille face aux styles globaux
+
+Beaucoup de thèmes et de frameworks (comme Tailwind CSS ou Next.js) appliquent par défaut une règle `width: 100%` sur toutes les images. Ajoutez `!important` et utilisez `max-width` pour reprendre la priorité :
+
+html
+
+```
+<img 
+  src="https://github.io" 
+  alt="Description de l'image" 
+  style="width: 70% !important; max-width: 70% !important; height: auto !important; display: block; margin: 0 auto;" 
+  loading="lazy"
+/>
+```
+
+Utilisez le code avec précaution.
+
+2. Vérifier la syntaxe HTML vs CSS
+
+- **Ne fonctionne pas toujours.** Écrire `width="70%"` directement en attribut HTML (comme sur votre ancien ) est souvent ignoré par le CSS moderne.
+- **Fonctionne.** Il faut bien le placer à l'intérieur de `style="..."`.
+
+3. Le cache ou le déploiement Vercel
+
+- **Déploiement.** Vérifiez sur votre tableau de bord Vercel que votre dernière modification GitHub a bien fini de compiler (_Ready_).
+- **Cache navigateur.** Rechargez la page en vidant le cache (`Ctrl + F5` sur Windows ou `Cmd + Shift + R` sur Mac).
+
+Si le problème persiste, collez **la ligne de code exacte** que vous avez écrite (ainsi que le **framework** utilisé sur Vercel) afin que je corrige la syntaxe directement.
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+ca ne change rien
+
+18 décembre 2026
+
+**Si rien ne change du tout, c'est généralement parce que le code n'est pas interprété (ou pas déployé) par votre site.**
+
+Voici les 4 raisons principales pour lesquelles votre modification est ignorée :
+
+1. Vous utilisez React / Next.js (JSX)
+
+Si votre fichier se termine par `.jsx` ou `.tsx`, l'attribut `style="..."` entre guillemets **provoque une erreur de compilation**. Vercel bloque alors la mise à jour et continue d'afficher l'ancienne version du site.
+
+En JSX, il faut utiliser des doubles accolades :
+
+jsx
+
+```
+<img 
+  src="https://github.io" 
+  alt="Description" 
+  style={{ width: '70%', height: 'auto', display: 'block', margin: '0 auto' }} 
+/>
+```
+
+Utilisez le code avec précaution.
+
+2. Vous écrivez dans un fichier Markdown (`.md` ou `.mdx`)
+
+De nombreux générateurs de sites (Astro, Nextra, Docusaurus, Hugo, etc.) **suppriment automatiquement l'attribut `style`** pour des raisons de sécurité lors de la transformation du Markdown en page web.
+
+- **Solution rapide.** Utilisez une largeur fixe en pixels avec l'attribut HTML simple : (sans le signe `%`).
+
+3. Le déploiement Vercel a échoué ou n'est pas parti
+
+- **Vérifiez** [GitHub](https://github.com/)**.** Avez-vous bien enregistré (_Commit_ et _Push_) votre fichier ?
+- **Vérifiez** [Vercel](https://vercel.com/)**.** Allez sur votre projet sur [Vercel](https://vercel.com/dashboard). Si le dernier déploiement affiche un point rouge (**Error**), votre nouvelle page n'est pas en ligne.
+
+4. Vous ouvrez directement l'image dans le navigateur
+
+Si vous cliquez sur un lien qui mène directement au fichier `.jpg` ou `.png`, c'est le navigateur seul qui l'affiche (sans votre code HTML). Il l'adapte alors automatiquement à la taille de l'écran.
+
+Pour que je vous donne la solution exacte du premier coup, pouvez-vous me copier-coller :
+
+- **Les 5 à 10 lignes de code** autour de votre image
+- Le **nom ou l'extension du fichier** que vous modifiez (`index.html`, `page.js`, `article.md`, etc.)
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+je suis sur obsidian
+
+18 décembre 2026
+
+**Dans** [Obsidian](https://obsidian.md/fr/help/obsidian)**, l'attribut `style` et les pourcentages (**==**`%`) sont ignorés ; vous devez indiquer la largeur en pixels avec une barre verticale `|` dans la syntaxe Markdown.**==
+
+Syntaxe recommandée pour Obsidian (et Vercel)
+
+Utilisez ce format en remplaçant `500` par la largeur en pixels souhaitée : [[1](https://forum.obsidian.md/t/resize-image/6517), [2](https://medium.com/@xjourney/how-to-adjust-image-size-in-obsidian-fe26985d92e5)]
+
+markdown
+
+```
+![Description|500](https://github.io)
+```
+
+Utilisez le code avec précaution.
+
+Pourquoi ça fonctionne
+
+- **Largeur en pixels.** Obsidian ne gère pas les pourcentages (`70%`) nativement, mais ajuste automatiquement la hauteur si vous indiquez uniquement la largeur en pixels (`300`, `450`, `600`, etc.).
+- **Compatible avec Vercel.** Si vous publiez vos notes Obsidian sur Vercel via un outil comme _Quartz_ ou _Digital Garden_, cette syntaxe `|500` est conservée lors de la mise en ligne.
+- **Alternative HTML.** Si vous tenez à utiliser une balise HTML, retirez `style` et le signe `%` pour ne garder que `width` en pixels : . [[1](https://www.youtube.com/watch?v=RBbyz_bblbk&vl=fr-FR), [2](https://forum.obsidian.md/t/resize-image/6517), [3](https://medium.com/@xjourney/how-to-adjust-image-size-in-obsidian-fe26985d92e5)]
+
+Si vous souhaitez également **centrer l'image** dans Obsidian et sur votre site Vercel, dites-moi quel outil vous utilisez pour publier vos notes (**Quartz**, **Digital Garden**, etc.) afin que je vous donne le bout de code CSS adapté.
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAACWElEQVR4AaSRW0gUYRSAv5nZ3ZltJzV1SQkpRYSoLAvtAlEKERlCPQgRJC0F9R4pIT1GDz6IhQhRFAZlQRcweuhhuwkl0Q2N6GJQyIK1a3nd3HVm+2eG3W3ZtYKGc878/znn//7znyP7/f7E/6rMX76JyTDR2PgfsxaEGIZBaWE1XW2faGnsITo3sSAoJ8QCrCjZRFvgJkV5ZcxEIxxoPEvc+JkTlBOyumIXrYEbKIqX71MhxiIfqa89zPaao/8GmZmL0LAxIJIVoRJPh66yv7ED0zTY03CC8HhY+DMlq5J4XMbnLbSzZFlhkVqE5imw95pHR5GyjpDl0TwwOHQdl2JVAomEaQMsI8sy61bWY5gxa5vSDEh8Pkag6QLbNrTQ238cSUI0cw63y8k3zQTNO06RMEXAcdk2A6J786ld1cTSoipKiit48voawx8ecCvYQejbO6yqlpfWULlsq722CcKkIKY5T3XlbnGrLppoUllWh08r4EjzeTGZQ0R+fOF28LSoTqFuTROx+Wlx3JEUxEgYqKrueIX1aj40TUfz+PCqeVRX7RQVljMyOsjdgTOo7jyR5UgK4lZU7j87x5uRoLhNYnp2WkxmsZMlrPWUzWv30d61hcloSHjSkoJYLpfLTeeVvTx6eYmBV70ULykX7nQTp2bDiBkjS87kRNCWDIgkSaJ0ncv9xxgdG+LOw04ev7jI6NdhYvEo7z8P4POp9sHfTQYkGVBVlVD4LcHn3fTda+Vkz3pa2vPp7juI15N+YjI/JyQZtP6y7Eb3+vEX+9H1dOOtWFJ/AQAA//8erc6jAAAABklEQVQDAOFBxEEHtMmIAAAAAElFTkSuQmCC)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAACKElEQVR4AZxUPYuaQRB+zHFwx915FxJTCX4UfnTaWPkHLARBRRBsIoJgE0EhRQiBFAGRRERII2IKQRC0sLAQCwsRUbFRUTvFr0hUEEQQwews5OXEK3IH+8zOzsw+O+/M8L4CIGb4zPCb4fgM/GGxXxleE8kHpnxheMfwnPWGBX9i+EgkPqaIGF663hOJkIFMJoNGo4Farcbl5eUZqVKp5D7aHznfEolwlkqlqFQqaDQasNvtgp0U8tXrddRqNWi1WjIJOCFZr9cYDoe4vb1FIBDA1dWVEOjxeLDb7XB9fY3FYiHYSTkhubi4gM/nw36/55+lUqkoBg8PD7i5ucFyueRnEvRQKBRCKpXCCQk5CaVSib/o9/vpCIPBgGw2C3qEG5gIh8OwWq1wu93nJBSYSCRYGOByuUDFDgaDaLfb3EaCPsnpdGI8HsNsNp+TUFChUMBsNuMvx+Nx5PN5bDYbcnEoFArc3d2hXC4jk8k8TbLdbhGJRHA8HiGXyxGNRvnlf2K1WnHV4XDw/cmakCedToO6lUwm6XiC+XyOfr8PKnwsFjvNhFLU6/UQiUQYjUbodDrI5XKcgIbv/v4eh8MBYrGYd5Fa7vV6T0mohdVqVZhWm82GbrfLSSQSCSwWC4xGIyaTCaiDOp0OJpOJkwjNpxRpWmlO6ObjoZpOp2g2m2i1Wuj1euTGYDBAsVhcUU1+csvLxS8i+c7uhxjo/8C2/17Uoh8s+ttfAAAA//8aASe+AAAABklEQVQDANUQvS2veg01AAAAAElFTkSuQmCC)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAACQUlEQVR4AaSQzUtUURiHn3Pu3Ln3zv2YcXSmHFoGEhS4S4KCwMUktHJRtCjoD8hIaKMbV9GiXSYtiqBtVhBBBC4Ko1ZKltiiDD/AxEkbR53PO7d7hRkdxqmgc/hxzvue9zzvh0wkEt7/SvKXldnIkC+t/zGqJcR1K3QfTfN4ZInLZx9SrbotQQdC3GqJU93nuX7lLrE2i2OdaboS56hUyweCmiClyg4X0je5cXWUiKWgqILNVUnf8dukYj3/Bsll8/Se7kePSLSIILvmohouhqWSPjFIsZJtAskmj4DO1CHCEXZV3PHQTIlhSxw7Sq7U3FIDxPNcUlYPhW2JFQ2hhgVhTaKbAt2vKpk4DPmmtMhGl+RkaoAnd+YpFosYVohoUqLqgrAhsByTi73DlMsl9i9ZMzw8zFASO9xJiQLjY/NsbxVQI2UUxQdEw0T8Qff1DBB3kn60V/u6V4lbzdMVu4TuD1DV4MdijlvXXjM6MsHL8Te8fzdN0JbpqNj6kToguNQrEUJSqmbRDI9Yh04wA89PZpgaIU1h+dsvPk19Z2F1huWfMwh/B4BAdYgidKbX7rFe+IITM2jrsLEsE8dxaI+3E2+L+6ANBsfOIGX9W8DYayewVMXgxewAC5tvyW+X0cI6lmkSjdq7yhTmiOlmENqgBqQQAjWkMz45xKvZIT5m7vN57Rlb1WUits5S7gOKMBoAgdEACRw1rWxN8TUzwdTiAx5N9jP8tIu5lee154azJWR/lCpt2o2EX4W2312//wYAAP//iRoSogAAAAZJREFUAwCYrbhBMvE5oAAAAABJRU5ErkJggg==)
+
++ 1
+
+- [](https://forum.obsidian.md/t/resize-image/6517)
+    
+    ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAACH0lEQVR4AXSQS0hUURjHf+fOHeehNs4LmRoUKqSgonCXGGRJ2QMkqawgCFpEm4oWkYEtXLqoKCKoaBNia8uC2mi1SIyKckgJC0pKmXJq3q97O3cmbjM6c+75zr33/L/f9/3PUfx+v14t3B637vV5quoKVUY8vcj65u3U2nxoer5iVkU4k86zf+tFTh26y5728zisbjRteYEyWNd1YvE4XW1n6NnZj0WxMvPlJcf3XSEeS2LopRbKYENo39JLT2cfmiw08WGYAzv62bxuLye6r0lYM1LMWAJrBHwtUlRQLSp56TTYuBrD8pqmVnT5UDKWwApfF6aYD88gpGJRbOT/NXPaHOT1bAkKMqX4r0ubsWiKI7sHCH1+QTabJpX5I89t6IIVdUHqahrJa/8LmHAikaC36zJeVxPNgU08e3Wbn5FvPBq/yY/wR6yqk0snH6MIu1GtECbsqvexq+00mWyOhvoAK/0tdHf0sa31GIvR70xOjeB0eFAVtQAaiwlnckneTT+VlRWEkJIOqsUmO9ayYW0HOS3F9eGjJLO/pVicSvGFBHRuPDjIZGiESHQBj2sVYFRB3rqGryHI7NwENWoF20II7DYXQ0/O8vD5oLQ6L886TTz5CyEEodkxeXkWSofZ2dgUQpDOJnj/aZSBW52cG9zI1fuHGRq9wPjrezKl6ER+FGYZXNiRi2qx4/X68Hq8zIXfMPb2DslMpOBAyub8CwAA///UBYWwAAAABklEQVQDAM+7w56mJ74BAAAAAElFTkSuQmCC)
+    
+    Obsidian Forum
+    
+    Resize image - Help
+    
+    You can now downsize images using the new syntax: For markdown images, use ![AltText|100x100](https://url/to/image.png) For embeds...
+    
+    ![](data:image/png;base64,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)
+    
+- [](https://medium.com/@xjourney/how-to-adjust-image-size-in-obsidian-fe26985d92e5)
+    
+    ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAB30lEQVR4AZSTT4ipURjGH5eQq2yUu3BTklKKnYUFG7GXzaW74MbSUt3MRlmytKA0akTTSAxSVnaWskBY2NgJxXxJ/sx5T81M387UeTrnvOf5vec953zfDwC/mPJMB6bbHSLfI/P9JjjFBv+YfjLd08j3lxnTBP9hAwnTdxr5/QRTJlgsFuTzeeRyOfj9flEih8OBbDaLQqEAu93+saYimE8mkwk0Gg2i0ShSqRQf04JUKkUsFkM8HodOp8NwOKQw1ydMs/P5jNFoBIPBAJ/PRyGYTCbe73Y77Pd7KBQKuN1uJJNJiGDapdFoQKVS8dKVSiVcLhdWqxXkcjlP4vF4UC6X0el0xPDtdkO9XsdyuUQgEOCg1+vFbDbjIFUWDAZxOBxgtVrFsEQiwXQ6RbvdxvV6RTqdRqlU4maiZTIZtFotFosFarWaGCYDqVKpQBAErNdrNJtNCnFRwtPpBKfTCaPRKIbpjHTu8XiM+Xz+CdJ5KU479/t9qNVqtFqtL9hsNmOz2cBms4FuNpFIoFgsgiC9Xo+ParrdLkKhELbbLYffqCa6lHA4jMFgQFP0ej0cj0dcLhdkMhlEIhEuespqtUofi0BP9cLc9EOw7u5G/leCHxjyxCQw3dPI98yM/98BAAD//x3+8rEAAAAGSURBVAMAvsm3iepR/PMAAAAASUVORK5CYII=)
+    
+    Medium·Felix X.
+    
+    How to Adjust Image Size in Obsidian | by Felix X.
+    
+    If the image is already in your local Vault, you can use the following format to specify the width and height after the image name...
+    
+    ![](data:image/png;base64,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)
+    
+- [](https://community.obsidian.md/plugins/vercel-publish)
+    
+    ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAACE0lEQVR4AWySz2tTQRDHP7vvPSspTZW2SgkGlYJCohdBKfgDlFz0Ip7UiyL4B/hvePIi6MWLBz0KUhEpevFQkbSeQtOag4k21WhbsNU0ebvr7DNNSMmymezOfL8z35l92g1YxlhXLRv3/P62+1U3ztoBIHFpBqzlecvMoxZr3yzNv47vVTsABX1kqUBxNubdsxilFZNTmuYWvHrcpiGJdmfoI69ULMXXBi3euAVHTwZ8emtob8ObJ21aTdfHF1jvXi07fNiJGR4VWRHUl0Wygq3fsNGQQA/eL1sJKIkJJn1A0ZJ+EadsfFbfQhLvmG7lzQ1HZkqRzWmsIZHupKhvoYNl9Ys4di7y3yXXliwvHrTJTWuC0LG+6ghEtq/u2/C/yoLhz6bIEqLfCVmejM/zhqEUlD9aCrcj8ucDssc0hTshe4ZEtYW1FVgqGnyiLvln3VGvOJQ8T+m9Yf9BxdeSYfZpzOKcZfpqyKlCQBDC4gdLu+U8F+3ftlqyxB2H967LVBs1me4PR6PmmHnYIrUPxjNwJK9FifIwtJZqx09rxrP/B+WHFYaqK00JbmRCM/fScOF6xIlzQUL0RnsznNZcuhkyllGkJxRBL87OMrGcHKRGJJsc/U7I/jA2qbl8N6RwK2RBvqq4LUOSychOVIQRDI/2iJ7TJfuLz3pIJnzmSsC1exEXb0TkzmoimfbhvGZvir71DwAA//85zmPcAAAABklEQVQDAAUF+vGjnpIKAAAAAElFTkSuQmCC)
+    
+    Obsidian Community
+    
+    Vercel Publish - Obsidian Plugin
+    
+    Vercel Publish is an Obsidian plugin that seamlessly transforms your personal knowledge base into a professional website. With a s...
+    
+    ![](data:image/png;base64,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)
+    
+
+Tout afficher
+
+je ne tiens pas au HtML je vais mettre ![Description|500](https://github.io) script complet ?
+
+18 décembre 2026
+
+**Cette seule ligne de Markdown constitue tout le code nécessaire** ; il vous suffit d'y insérer l'adresse complète de votre image sur GitHub Pages.
+
+markdown
+
+```
+![Description de l'image|500](https://github.io)
+```
+
+Utilisez le code avec précaution.
+
+Ce qu'il faut adapter avant de publier
+
+- **Le nom du fichier.** Remplacez `votre-image.jpg` par le nom exact de votre fichier sur GitHub (en respectant les majuscules, les minuscules et l'extension `.jpg`, `.png` ou `.webp`).
+- **La taille.** Modifiez `500` pour ajuster la largeur en pixels (par exemple `350` pour plus petit ou `650` pour plus grand).
+- **Aucune autre balise.** Vous n'avez rien d'autre à ajouter autour de cette ligne dans votre note Obsidian.
+
+Si l'image ne s'affiche pas, partagez **le lien GitHub exact de votre image** pour que je vérifie le chemin d'accès avec vous.
+
+Les réponses de l'IA peuvent contenir des erreurs. [En savoir plus](https://support.google.com/websearch?p=aimode)
+
+![Entete|500]([https://github.io](https://eternel-jardinier.github.io/archives-pdf/pb/entete.webp)
+
+18 décembre 2026
+
+_Un problème a empêché la génération d'une réponse d'IA._
