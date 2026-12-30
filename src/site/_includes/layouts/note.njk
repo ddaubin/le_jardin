@@ -170,5 +170,22 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
   });
 </script>
 
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.querySelector(".filetree-sidebar");
+    if (!sidebar) return;
+    const savedScroll = sessionStorage.getItem("dg-sidebar-scroll");
+    if (savedScroll) {
+      sidebar.scrollTop = parseInt(savedScroll, 10);
+    }
+    window.addEventListener("beforeunload", function () {
+      sessionStorage.setItem("dg-sidebar-scroll", sidebar.scrollTop);
+    });
+  });
+</script>
+
+
+
   </body>
 </html>
