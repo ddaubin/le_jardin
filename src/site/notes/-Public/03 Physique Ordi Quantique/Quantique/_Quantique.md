@@ -17,7 +17,6 @@ xxxxxx
 
 - [[-Public/03 Physique Ordi Quantique/Ordinateur/Quantique Ibm\|Quantique Ibm]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/Darwinisme du désordre\|Darwinisme du désordre]]
-- [[-Public/03 Physique Ordi Quantique/Quantique/hasard quantique\|hasard quantique]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/Information Energie\|Information Energie]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/Lois Information Quantique\|Lois Information Quantique]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/Ontologie Info Nasse Darwinienne\|Ontologie Info Nasse Darwinienne]]
@@ -26,6 +25,7 @@ xxxxxx
 - [[-Public/03 Physique Ordi Quantique/Quantique/Spéculation\|Spéculation]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/Thermodynamique de l'Info Substrat du Réel\|Thermodynamique de l'Info Substrat du Réel]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/Usage Pratique\|Usage Pratique]]
+- [[-Public/03 Physique Ordi Quantique/Quantique/hasard quantique\|hasard quantique]]
 - [[-Public/03 Physique Ordi Quantique/Quantique/zz Concurrents d'IBM\|zz Concurrents d'IBM]]
 
 { .block-language-dataview}
